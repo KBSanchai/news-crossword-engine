@@ -38,10 +38,13 @@ def fake_news(day):
     return arts
 
 
+ASKED = []    # every creator prompt, in order
 SECRET = {}   # clue -> (answer, style); known only to this test
 
 
-def fake_llm(role, system, user):
+def fake_llm(role, system, user, temperature=None):
+    if role == "creator":
+        ASKED.append((system, user))
     if system == creator.WRITE:
         items = []
         parts = re.findall(r"\[article (\d+)\]\nHEADLINE: (.*)\nTEXT: (.*)", user)
@@ -82,6 +85,35 @@ assert not creator.copies_headline("STEEL", "Metal makers want the billions mini
 assert [creator.verdict(n) for n in (3, 5, 6, 7)] == ["TOO HARD by 2", "ON TARGET", "ON TARGET", "TOO EASY by 1"]
 assert news.SKIP.search("Mike Watts obituary") and not news.SKIP.search("Steel industry calls on UK government")
 
+# Leaks and unfair clues are counted by code.
+W = [{"id": "1A", "topic": "sports", "style": "article_direct", "answer": "BALI"},
+     {"id": "2A", "topic": "sports", "style": "headline_direct", "answer": "VILLA"},
+     {"id": "3A", "topic": "entertainment", "style": "article_hint", "answer": "TOSCA"}]
+def tried(persona, *rows):
+    return {"persona": persona, "attempts": [{"word": i, "guess": g, "correct": ok, "why": y} for i, g, ok, y in rows]}
+m = creator.marks(W, [tried("sports_fan", ("1A", "ROME", False, "article"), ("2A", "VILLA", True, "headline")),   # 3A never reached
+                      tried("entertainment_fan", ("1A", "BALI", True, "general"), ("2A", "VILLA", True, "headline"), ("3A", "TOSCA", True, "article")),
+                      tried("current_affairs_fan", ("1A", "", False, ""), ("2A", "", False, ""), ("3A", "TOSCA", True, ""))])
+assert [(x["answer"], x["persona"], x["why"]) for x in m["leaked"]] == [
+    ("BALI", "entertainment_fan", "general"), ("TOSCA", "current_affairs_fan", "not given")]
+assert [(x["answer"], x["persona"], x["guess"]) for x in m["unfair"]] == [("BALI", "sports_fan", "ROME")]
+assert (m["leak_chances"], m["unfair_chances"]) == (4, 3)
+assert player.FINGERPRINT == "8ee3c1bcd8a8", "the player changed"
+
+# The editor sees the whole article, and its corrections are used unless they break a rule.
+long = {"id": 0, "title": "Burnham sets out plan for the coming decade", "body": "Andy Burnham spoke. " + "x " * 600 + "The prime minister agreed."}
+def edited(clue):
+    def ask(role, system, user, temperature=None):
+        assert "The prime minister agreed." in user and temperature == 0
+        return {"clues": [{"id": "1A", "ok": True, "clue": clue}]}
+    words, llm.ask = [{"id": "1A", "article": 0, "answer": "BURNHAM", "style": "headline_direct", "clue": "Mayor with a plan"}], ask
+    n = creator._edit(words, [long])
+    llm.ask = fake_llm
+    return n, words[0]["clue"]
+assert edited("Prime minister with a plan") == (1, "Prime minister with a plan")
+assert edited("Mayor with a plan")[0] == edited("Burnham has a plan")[0] == edited("")[0] == 0
+assert edited("Sets out plan for the coming decade")[0] == 0      # copies the headline
+
 # The player's view must not contain an answer.
 real_ask = player.ask_player
 def spy(persona, articles, sheet, letters, open_ids):
@@ -94,5 +126,17 @@ assert len(set(learning + finals + extra)) == 10 and finals[-1] == "2026-12-30"
 run.learn(learning); run.final(finals); run.compare(finals, extra)
 saved = Policy(__import__("json").loads(run.POLICY.read_text()))
 assert saved.rounds == 5 and saved.lessons
+log = __import__("json").loads((tmp / "improvement_log.json").read_text(encoding="utf-8"))
+first = next(i for i, (s, _) in enumerate(ASKED) if s == creator.REFLECT)
+told = [u for s, u in ASKED if s == creator.REFLECT]
+assert not re.search("leak|unfair", " ".join(s + u for s, u in ASKED[:first]), re.I), "round 1 was given the advice"
+assert all("- none yet" in u for s, u in ASKED[:first] if s == creator.WRITE)
+assert "Use one concrete fact" in next(u for s, u in ASKED[first:] if s == creator.WRITE), "lessons must reach round 2"
+for r, text in zip(log["rounds"], told, strict=True):
+    got = r["marks"]
+    assert f"LEAKED: {len(got['leaked'])} of {got['leak_chances']} " in text and f"UNFAIR: {len(got['unfair'])} of " in text
+    assert text.count(" LEAKED (why: ") == len(got["leaked"]) and len(re.findall(r"\) UNFAIR", text)) == len(got["unfair"])
+assert "| Leaked | Unfair |" in (tmp / "improvement_log.md").read_text(encoding="utf-8")
+assert re.search(r"\| Leaked \| \d+ of \d+ \| \d+ of \d+ \|\n\| Unfair \|", (tmp / "comparison.md").read_text(encoding="utf-8"))
 assert (tmp / "improvement_log.md").exists()
 print("\nOffline test passed. Files are in", tmp)

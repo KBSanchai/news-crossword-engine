@@ -67,17 +67,25 @@ def miss(solved):
     return round(sum(max(lo - v, v - hi, 0) for v in solved.values()) / len(solved), 2)
 
 
+def share(m, kind):
+    """For example "3 of 8": how often it happened, out of how often it could have."""
+    return f"{len(m[kind])} of {m['leak_chances' if kind == 'leaked' else 'unfair_chances']}"
+
+
 def write_log(log):
     write(ROOT / "improvement_log.json", log)
     out = ["# Improvement log", "", "Written by `run.py` after each round. Nobody edits it by hand.", "",
            f"Creator model: {log['creator_model']}. Player model: {log['player_model']}. "
            f"Player fingerprint: `{log['player_fingerprint']}` (the same in every round, so the player did not change).", "",
-           "| Round | News day | Sports | Entertainment | Current affairs | In target | Average miss |",
-           "|---|---|---|---|---|---|---|"]
+           "| Round | News day | Sports | Entertainment | Current affairs | In target | Average miss | Leaked | Unfair |",
+           "|---|---|---|---|---|---|---|---|---|"]
     for r in log["rounds"]:
         s = r["words_solved"]
         out.append(f"| {r['round']} | {r['news_date']} | {s['sports_fan']} | {s['entertainment_fan']} | "
-                   f"{s['current_affairs_fan']} | {r['personas_in_target']}/3 | {r['average_miss']} |")
+                   f"{s['current_affairs_fan']} | {r['personas_in_target']}/3 | {r['average_miss']} | "
+                   f"{share(r['marks'], 'leaked')} | {share(r['marks'], 'unfair')} |")
+    out += ["", "Leaked: an answer found only inside an article, solved by a persona that did not read that topic. "
+            "Unfair: a word tried and missed by the fan who read the full article. Lower is better for both."]
     for r in log["rounds"]:
         c = r["changes"]
         out += ["", f"## Round {r['round']}", "", f"**What the creator saw:** {c['diagnosis']}", "", "**What it changed:**", ""]
@@ -102,7 +110,7 @@ def learn(day_list):
         policy.save(POLICY)
         log["rounds"].append({"round": i, "news_date": day, "words_solved": solved,
                               "personas_in_target": sum(TARGET[0] <= v <= TARGET[1] for v in solved.values()),
-                              "average_miss": miss(solved), "puzzle": info, "changes": changes})
+                              "average_miss": miss(solved), "marks": creator.marks(puzzle["words"], plays), "puzzle": info, "changes": changes})
         write_log(log)
     print("Saved improvement_log.md")
 
@@ -128,23 +136,31 @@ def compare(day_list, extra_days=()):
         if trained["news_date"] != day:
             raise SystemExit("The final puzzles are from other days. Use the same --end as before.")
         after = {p["persona"]: p["words_solved"] for p in trained["plays"]}
-        *_, before = make_and_play(day, Policy(), f"untrained-{i}", RUNS / "compare" / f"untrained-{i}.json")
-        rows.append((day, before, after))
+        d = json.loads((RUNS / "details" / f"final-{i}.json").read_text(encoding="utf-8"))
+        after_marks = creator.marks(d["puzzle"]["words"], d["plays"])
+        words, plays, _, before = make_and_play(day, Policy(), f"untrained-{i}", RUNS / "compare" / f"untrained-{i}.json")
+        rows.append((day, before, after, creator.marks(words["words"], plays), after_marks))
     if extra_days:
         policy = Policy(json.loads(POLICY.read_text(encoding="utf-8")))
         for i, day in enumerate(extra_days, 1):
-            *_, before = make_and_play(day, Policy(), f"extra-{i}-untrained", RUNS / "compare" / f"extra-{i}-untrained.json")
-            *_, after = make_and_play(day, policy, f"extra-{i}-trained", RUNS / "compare" / f"extra-{i}-trained.json")
-            rows.append((day, before, after))
+            p1, plays1, _, before = make_and_play(day, Policy(), f"extra-{i}-untrained", RUNS / "compare" / f"extra-{i}-untrained.json")
+            p2, plays2, _, after = make_and_play(day, policy, f"extra-{i}-trained", RUNS / "compare" / f"extra-{i}-trained.json")
+            rows.append((day, before, after, creator.marks(p1["words"], plays1), creator.marks(p2["words"], plays2)))
     total = 3 * len(rows)
     inside = lambda k: sum(TARGET[0] <= v <= TARGET[1] for r in rows for v in r[k].values())
     avg = lambda k: round(sum(miss(r[k]) for r in rows) / len(rows), 2)
+    both = lambda k, kind: (f"{sum(len(r[k][kind]) for r in rows)} of "
+                            f"{sum(r[k]['leak_chances' if kind == 'leaked' else 'unfair_chances'] for r in rows)}")
     show = lambda s: " / ".join(str(s[p]) for p in PERSONAS)
     out = ["# Did learning help?", "", "Both creators made a puzzle from the same unseen days, for the same player.",
            "Scores are sports / entertainment / current affairs. The target is 5 or 6.", "",
            "| Day | Untrained creator | After 5 rounds |", "|---|---|---|"]
-    out += [f"| {d} | {show(b)} | {show(a)} |" for d, b, a in rows]
-    out += [f"| Scores in target | {inside(1)} of {total} | {inside(2)} of {total} |", f"| Average miss | {avg(1)} | {avg(2)} |", "",
+    out += [f"| {d} | {show(b)} | {show(a)} |" for d, b, a, *_ in rows]
+    out += [f"| Scores in target | {inside(1)} of {total} | {inside(2)} of {total} |", f"| Average miss | {avg(1)} | {avg(2)} |",
+            f"| Leaked | {both(3, 'leaked')} | {both(4, 'leaked')} |",
+            f"| Unfair | {both(3, 'unfair')} | {both(4, 'unfair')} |", "",
+            "Leaked: an answer found only inside an article, solved by a persona that did not read that topic.",
+            "Unfair: a word tried and missed by the fan who read the full article.", "",
             f"{total} scores is a small sample, so a small difference could be luck."]
     (ROOT / "comparison.md").write_text("\n".join(out) + "\n", encoding="utf-8")
     print("\n".join(out[5:]))

@@ -57,11 +57,13 @@ def _read(f):
         return None
 
 
-def ask(role, system, user):
+def ask(role, system, user, temperature=None):
     """role is 'creator' or 'player'. Returns a dict."""
     creator = role == "creator"
     model = config.CREATOR_MODEL if creator else config.PLAYER_MODEL
-    body = {"model": model, "temperature": config.CREATOR_TEMPERATURE if creator else config.PLAYER_TEMPERATURE,
+    if temperature is None:
+        temperature = config.CREATOR_TEMPERATURE if creator else config.PLAYER_TEMPERATURE
+    body = {"model": model, "temperature": temperature,
             "response_format": {"type": "json_object"},
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
     cache = config.RUNS / "cache"

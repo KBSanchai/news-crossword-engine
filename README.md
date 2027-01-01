@@ -5,7 +5,8 @@ personas. After each puzzle the creator reads how they played and updates itself
 
 Play the final puzzles: https://kbsanchai.github.io/news-crossword-game/ (the game's code: https://github.com/KBSanchai/news-crossword-game)
 
-**Status, 1 January 2027:** the puzzles, log and comparison here come from a practice run. The final run is on 3 January and will replace them.
+**Status, 1 January 2027:** the puzzles, log and comparison here come from a practice run with an older version of this code, before leaks
+and unfair clues were counted and before the editor checked facts against whole articles. The final run is on 3 January and will replace them.
 
 ## Run it
 
@@ -43,6 +44,8 @@ solved by everyone, and an answer found only in an article mostly by that topic'
 - *Solve rates.* For four kinds of word (answer in a headline or only in an article, clue direct or indirect), it counts how often fans
   and non-fans solve them. It starts with no opinion, then picks the mix of 8 words most likely to put all three personas at 5 or 6.
 - *Lessons.* It reads the misses and wrong guesses and rewrites its own short list of clue-writing rules, which goes into the next prompt.
+  Code marks two faults for it: *leaked* (an article-only answer solved by someone who did not read that topic) and *unfair* (a word
+  missed by the fan who read the article). The first round's prompt says nothing about them.
 
 **What code does instead of the model:** finds where each answer really appears, rejects answers that are not in the news and clues that
 give the answer away, and builds the grid.

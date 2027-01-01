@@ -22,15 +22,33 @@ Four styles, set by where the answer appears and how plainly the clue points at 
 - article_hint: the answer is ONLY in the article text, in no headline. The clue is indirect.
 Reply with JSON: {"items":[{"article":<id>,"answer":"WORD","clue":"...","style":"..."}]}"""
 
-EDIT = """You are the editor of a news crossword. For each clue, check it against the source text.
-Rewrite it only if it is wrong, vague, has other sensible answers of the same length, gives the answer away, or copies the headline.
+EDIT = """You are the editor and fact checker of a news crossword. Check each clue against its article.
+Trust only the article. What you remember may be out of date, above all people's jobs, titles and teams.
+For each clue, first write down three things:
+- answer_is: who or what the answer is in this article, with the job, title or team the article gives.
+- clue_is: the kind of person or thing the clue's own words name, for example "a manager" or "a city in Spain".
+- proof: a few words copied from the article that support the clue.
+Then compare answer_is with clue_is. Rewrite the clue if any of these is true:
+- answer_is and clue_is are not the same. If the answer is a player, a clue that names a manager is wrong, even if the story is right.
+- It gives a job, title, team, place, number or event that the article does not support. Lasting general knowledge is allowed in a hint.
+- It is vague, has other sensible answers of the same length, gives the answer away, or copies the headline.
+Otherwise repeat the clue exactly, with no small changes.
 Keep the same difficulty style, at most 14 words, in your own words, and never use the answer or a word from the same root.
-Reply with JSON: {"clues":[{"id":"1A","ok":true,"clue":"the clue to use"}]}"""
+Reply with JSON: {"clues":[{"id":"1A","answer_is":"...","clue_is":"...","proof":"...","clue":"the clue to use"}]}"""
 
 REFLECT = """You are a crossword creator improving your own clue writing. Three readers just played your puzzle.
 Each reads full articles on one topic and only headlines on the rest. You want each to solve 5 or 6 of 8 words.
-The mix of word styles is handled separately by statistics. Your job is the WORDING of clues.
-Look at what was missed, what wrong guesses the clues invited, and what was solved. Then rewrite your list of lessons.
+That only works if words behave as intended:
+- A headline word should be solved by everyone.
+- An article word is found only inside an article, so it should be solved by that topic's fan and missed by the other two.
+Two marks show where this went wrong:
+- LEAKED: a reader who did not read that topic still solved an article word. "why" is where that reader says the answer came from.
+- UNFAIR: the fan who read the full article tried the word and missed it.
+The mix of word styles is handled separately by statistics. Your job is which answers to pick and how to word their clues.
+Work out from the marks, the "why" and the wrong guesses what caused each leak and each unfair clue. Then rewrite your list of lessons
+so that the next puzzle has fewer of both. Do not fix a leak by making a clue vague or untrue, because that is unfair to the fan.
+Do not fix a leak with a dull, obscure or vague word either. The best article answer is a name that fans of that topic know and enjoy
+finding, but that other people would not think of. People play this for fun.
 - At most 6 lessons, each one sentence and usable on any day's news. Never mention today's names, stories or answers.
 - Keep lessons that still hold, drop those the results contradict, add only what this round's evidence supports.
 Reply with JSON: {"diagnosis":"two sentences","lessons":["..."]}"""
@@ -101,20 +119,18 @@ def write_candidates(articles, topic, wanted, lessons, avoid=()):
 
 def _edit(words, articles):
     by_id = {a["id"]: a for a in articles}
-    parts = []
-    for w in words:
-        a = by_id[w["article"]]
-        body = a["body"]
-        at = max(0, news.plain(body).upper().find(w["answer"]))
-        parts.append(f"id {w['id']} | answer {w['answer']} | style {w['style']} | clue: {w['clue']}\n"
-                     f"headline: {a['title']}\nsource text: {body[max(0, at - 350):at + 350]}")
-    data = llm.ask("creator", EDIT, "\n\n".join(parts))
+    # The whole article, not an extract: a person's job is often given far from their name.
+    parts = [f"[article {i}]\nHEADLINE: {by_id[i]['title']}\nTEXT: {by_id[i]['body']}" for i in sorted({w["article"] for w in words})]
+    parts.append("CLUES TO CHECK:\n" + "\n".join(
+        f"id {w['id']} | article {w['article']} | answer {w['answer']} | style {w['style']} | clue: {w['clue']}" for w in words))
+    data = llm.ask("creator", EDIT, "\n\n".join(parts), temperature=0)   # checking facts should not be random
     new = {str(c.get("id")): c for c in data.get("clues", []) if isinstance(c, dict)}
     changed = 0
     for w in words:
         c = new.get(w["id"])
         clue = " ".join(str(c.get("clue", "")).split()) if c else ""
-        if (c and not c.get("ok", True) and clue_ok(w["answer"], clue)
+        # The clue itself decides. An "ok" flag was dropped: the model sometimes fixed a clue and still called the old one ok.
+        if (clue and clue != w["clue"] and clue_ok(w["answer"], clue)
                 and not copies_headline(w["answer"], clue, by_id[w["article"]]["title"])):
             w["clue"], changed = clue, changed + 1
     return changed
@@ -160,20 +176,49 @@ def create(day, articles, policy, puzzle_id):
                     "expected_hit_chance": round(policy.score(words), 2)}
 
 
+def marks(words, plays):
+    """Where difficulty control failed. Counted by code, so the log and the model see the same facts.
+
+    leaked: an article-only answer solved by a persona that did not read that topic.
+    unfair: a word tried and missed by the fan, who read the full article. A word never reached is not counted.
+    """
+    out = {"leaked": [], "leak_chances": 0, "unfair": [], "unfair_chances": 0}
+    for play in plays:
+        topic = PERSONAS[play["persona"]][0]
+        tried = {a["word"]: a for a in play["attempts"]}
+        for w in words:
+            a = tried.get(w["id"])
+            found = {"word": w["id"], "answer": w["answer"], "persona": play["persona"]}
+            if w["topic"] == topic:
+                out["unfair_chances"] += 1
+                if a and not a["correct"]:
+                    out["unfair"].append(found | {"guess": a["guess"]})
+            elif w["style"].startswith("article"):
+                out["leak_chances"] += 1
+                if a and a["correct"]:
+                    out["leaked"].append(found | {"why": a["why"] or "not given"})
+    return out
+
+
 def reflect(policy, puzzle, plays):
     """Updates the policy from one played puzzle and returns what changed, for the log."""
     before_rates, before_lessons, before_recipe = policy.rates(), list(policy.lessons), policy.recipe()
     policy.learn(puzzle["words"], plays)
+    found = marks(puzzle["words"], plays)
+    flag = {(x["word"], x["persona"]): f" LEAKED (why: {x['why']})" for x in found["leaked"]}
+    flag |= {(x["word"], x["persona"]): " UNFAIR" for x in found["unfair"]}
     lines = []
     for w in puzzle["words"]:
         seen = []
         for p in plays:
             a = next((x for x in p["attempts"] if x["word"] == w["id"]), None)
             result = "never reached" if a is None else "solved" if a["correct"] else f"missed (guessed {a['guess'] or 'nothing'})"
-            seen.append(f"{p['persona']}: {result}")
+            seen.append(f"{p['persona']}: {result}{flag.get((w['id'], p['persona']), '')}")
         lines.append(f"{w['topic']} | {w['style']} | answer {w['answer']} | clue: {w['clue']} | " + "; ".join(seen))
     totals = ", ".join(f"{p['persona']} {p['words_solved']}/8 {verdict(p['words_solved'])}" for p in plays)
-    data = llm.ask("creator", REFLECT, f"Totals: {totals} (target {TARGET[0]} or {TARGET[1]})\n\n" + "\n".join(lines)
+    data = llm.ask("creator", REFLECT, f"Totals: {totals} (target {TARGET[0]} or {TARGET[1]})\n"
+                   f"LEAKED: {len(found['leaked'])} of {found['leak_chances']} chances. "
+                   f"UNFAIR: {len(found['unfair'])} of {found['unfair_chances']} chances.\n\n" + "\n".join(lines)
                    + "\n\nYour current lessons:\n" + json.dumps(policy.lessons, ensure_ascii=False))
     answers = {w["answer"] for w in puzzle["words"]}
     lessons = []
