@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News Crossword replay</title>
+<link rel="icon" href="data:,">
+<style>
+:root {
+  --page: #f1f7ec; --panel: #ffffff; --ink: #20301f; --soft: #52634f; --line: #cddcc5;
+  --sports: #a5e68b; --entertainment: #ffb3d4; --current_affairs: #a9d7ff;
+  --wood: #e3b06d; --tile: #6b4226; --won: #1f7a44; --miss: #b3261e; --sun: #ffd257;
+  --font: ui-rounded, "SF Pro Rounded", "Nunito", "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.5 var(--font); }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 16px; }
+h1 { font-size: 28px; line-height: 1.2; margin: 20px 0 4px; }
+h2 { font-size: 24px; line-height: 1.25; margin: 24px 0 4px; }
+h3 { font-size: 18px; line-height: 1.3; margin: 0; }
+p { margin: 4px 0 12px; max-width: 72ch; }
+a { color: #14532d; }
+button, select { font: inherit; color: inherit; min-height: 44px; border-radius: 10px; border: 2px solid var(--line); background: #fff; padding: 6px 14px; cursor: pointer; }
+button:hover:not(:disabled) { border-color: var(--won); }
+button:disabled { opacity: .45; cursor: default; }
+button[aria-pressed="true"], nav button[aria-current="page"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+:focus-visible { outline: 3px solid #1a5fb4; outline-offset: 2px; }
+svg { display: block; }
+.soft { color: var(--soft); }
+.panel { background: var(--panel); border: 2px solid var(--line); border-radius: 16px; padding: 16px; }
+.saved { display: inline-block; background: var(--sun); border-radius: 8px; padding: 4px 10px; margin: 4px 0 0; }
+nav { position: sticky; top: 0; z-index: 5; background: var(--page); border-bottom: 2px solid var(--line); margin-top: 12px; }
+nav .wrap { display: flex; gap: 8px; padding-top: 8px; padding-bottom: 8px; }
+main { padding-bottom: 48px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.topic { display: inline-flex; align-items: center; gap: 6px; border-radius: 8px; padding: 2px 8px 2px 4px; font-size: 14px; white-space: nowrap; }
+.topic svg { width: 20px; height: 20px; }
+.sports { background: var(--sports); } .entertainment { background: var(--entertainment); } .current_affairs { background: var(--current_affairs); }
+
+/* 1. How it works */
+.flow { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0; list-style: none; margin: 20px 0 16px; padding: 0; }
+.flow li { position: relative; display: flex; justify-content: center; }
+.flow li + li::before { content: ""; position: absolute; top: 32px; right: calc(50% + 32px); width: calc(100% - 64px); height: 4px; background: var(--line); }
+.flow li.passed::before { background: var(--won); transition: background .4s; }
+.flow button { display: flex; flex-direction: column; align-items: center; gap: 6px; border: 0; background: none; padding: 0 4px; width: 100%; }
+.flow .dot { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; background: #fff; border: 4px solid var(--line); transition: transform .25s, background .25s, border-color .25s; }
+.flow .dot svg { width: 34px; height: 34px; }
+.flow button:hover .dot { border-color: var(--won); }
+.flow button[aria-pressed="true"] { background: none; color: var(--ink); }
+.flow button[aria-pressed="true"] .dot { background: var(--sun); border-color: var(--ink); transform: scale(1.12); }
+.flow button[aria-pressed="true"] .name { font-weight: 700; }
+#stepPanel { min-height: 190px; display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; align-content: start; }
+#stepPanel h3 { grid-column: 1 / -1; }
+.example { border-left: 6px solid var(--sun); padding: 2px 0 2px 14px; margin-top: 4px; align-self: start; }
+.example ul { margin: 4px 0; padding-left: 20px; }
+
+/* 2. Watch them play */
+.bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+.bar label { display: inline-flex; gap: 8px; align-items: center; }
+#play { background: var(--won); border-color: var(--won); color: #fff; min-width: 96px; font-weight: 700; }
+#count { min-width: 9em; }
+.top { position: sticky; top: 62px; z-index: 4; background: var(--page); display: flex; flex-wrap: wrap; gap: 0 24px; }
+.top .bar { margin: 8px 0; min-width: 0; }
+.top label { min-width: 0; }
+#pick { min-width: 0; max-width: 100%; }
+.boards { scroll-margin-top: 126px; }
+.tabs { display: none; gap: 8px; margin-bottom: 8px; }
+.boards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.who { display: flex; gap: 12px; align-items: center; margin-bottom: 10px; }
+.who > svg { width: 56px; height: 56px; flex: none; }
+.grid { display: grid; grid-template-columns: repeat(9, 1fr); gap: 2px; background: var(--wood); border: 4px solid #8a5a33; border-radius: 10px; padding: 4px; }
+.cell { position: relative; aspect-ratio: 1; border-radius: 4px; display: grid; place-items: center; font-weight: 700; font-size: clamp(15px, 1.7vw, 22px); line-height: 1; }
+.cell.on { background: var(--tile); color: #fff; }
+.cell.won { background: var(--won); }
+.cell small { position: absolute; top: 2px; left: 3px; font-size: 9px; font-weight: 400; }
+.cell.now { box-shadow: 0 0 0 3px var(--sun); z-index: 1; }
+.cell.now.bad { box-shadow: 0 0 0 3px var(--miss); }
+.cell.now.bad:not(.won) { background: #8e3a2f; }
+.turn { min-height: 274px; margin-top: 12px; }
+.guess { font-size: 20px; font-weight: 700; margin: 6px 0 2px; }
+.guess.right { color: var(--won); } .guess.wrong { color: var(--miss); }
+.mark { display: block; border-radius: 8px; padding: 6px 10px; margin-top: 8px; font-size: 15px; line-height: 1.4; }
+.mark.leaked { background: #fff0c2; border: 2px dashed #8a6100; } .mark.unfair { background: #fde7e4; border: 2px dotted var(--miss); }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+.pips { display: flex; gap: 5px; }
+.pip { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--miss); display: grid; place-items: center; color: #fff; font-size: 12px; line-height: 1; }
+.pip.full { background: var(--miss); }
+.meter { display: grid; grid-template-columns: repeat(8, 1fr); gap: 3px; margin-top: 4px; }
+.meter i { height: 16px; border-radius: 4px; background: #e4ebdf; }
+.meter i.full { background: var(--won); }
+.meter .aim { grid-column: 5 / 7; border: 2px solid var(--ink); border-top: 0; height: 8px; border-radius: 0 0 4px 4px; }
+.meter b { grid-column: 4 / 8; text-align: center; font-size: 13px; font-weight: 400; }
+.end { min-height: 88px; margin-top: 10px; }
+.badge { display: inline-block; border-radius: 8px; padding: 4px 10px; font-weight: 700; color: #fff; background: var(--won); }
+.badge.quit { background: var(--miss); }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; list-style: none; padding: 0; margin: 10px 0 0; min-height: 62px; align-content: flex-start; }
+.chips li { border: 2px solid var(--line); border-radius: 8px; padding: 0 6px; font-size: 13px; line-height: 1.8; }
+.chips .right { border-color: var(--won); } .chips .wrong { border-color: var(--miss); }
+@keyframes drop { from { transform: translateY(-120%); opacity: 0; } 70% { transform: translateY(6%); opacity: 1; } to { transform: none; } }
+@keyframes shake { 20%, 60% { transform: translateX(-3px); } 40%, 80% { transform: translateX(3px); } }
+.drop span { animation: drop .35s ease-out backwards; animation-delay: calc(var(--n) * 40ms); }
+.shake { animation: shake .35s ease-in-out; }
+
+/* 3. What it learned */
+.charts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.charts .plot { width: 100%; height: auto; margin-top: 8px; }
+.charts text { font: 14px var(--font); fill: var(--ink); }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 8px; border-bottom: 2px solid var(--line); vertical-align: middle; }
+thead th { font-weight: 400; color: var(--soft); vertical-align: bottom; line-height: 1.3; }
+tbody th { font-weight: 400; }
+td.changed { font-weight: 700; background: #fff7da; }
+.two { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 16px; margin-top: 12px; align-items: start; }
+.lessons { margin: 6px 0 14px; padding-left: 20px; }
+.lessons li { margin-bottom: 6px; }
+blockquote { margin: 6px 0; padding-left: 14px; border-left: 6px solid var(--sun); }
+
+/* 4. Did it work? */
+.verdict { font-size: 20px; line-height: 1.4; font-weight: 700; margin: 0 0 4px; }
+.versus { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 16px 0; }
+.versus .line { margin-top: 10px; }
+.track { height: 16px; border-radius: 5px; background: #e4ebdf; margin-top: 2px; overflow: hidden; }
+.track i { display: block; height: 100%; }
+.track .trained { background: var(--won); } .track .untrained { background: repeating-linear-gradient(45deg, #7d8a79 0 6px, #a4afa0 6px 12px); }
+.links { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 0; list-style: none; }
+.links a { display: inline-block; padding: 10px 0; }
+
+@media (max-width: 1000px) {
+  .versus { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .two { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 860px) {
+  .tabs { display: flex; }
+  .tabs button { flex: 1; padding: 4px; display: flex; flex-direction: column; align-items: center; font-size: 14px; line-height: 1.2; }
+  .tabs svg { width: 36px; height: 36px; }
+  .boards { grid-template-columns: minmax(0, 1fr); }
+  .boards > .off { display: none; }
+  .cell { font-size: clamp(16px, 5vw, 28px); }
+  .top { position: static; }
+  .tabs { scroll-margin-top: 8px; }
+  .controls { position: fixed; z-index: 4; background: var(--page); bottom: 0; left: 0; right: 0; padding: 6px 16px 8px; border-top: 2px solid var(--line); }
+  .top .controls .bar { margin: 0; }
+  #s2 { padding-bottom: 96px; }
+  nav { position: static; }
+  .charts { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 620px) {
+  h1 { font-size: 23px; } h2 { font-size: 21px; }
+  nav .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  nav button { padding: 4px 6px; font-size: 15px; }
+  .flow { grid-template-columns: 1fr 1fr 1fr; row-gap: 14px; }
+  .flow li:nth-child(4)::before { display: none; }
+  .flow button { font-size: 14px; line-height: 1.25; }
+  .versus { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .panel { padding: 12px; }
+  #stepPanel { grid-template-columns: minmax(0, 1fr); min-height: 270px; }
+  .controls .bar { gap: 4px 6px; flex-wrap: wrap; }
+  .controls button, .controls select { padding: 4px 6px; font-size: 14px; flex: 1 1 auto; }
+  .controls label { flex: 1 1 84px; } .controls select { width: 100%; min-width: 0; }
+  #play { min-width: 72px; } #count { order: -1; flex: 0 0 100%; font-size: 14px; line-height: 1.3; }
+  #pick { padding: 4px 6px; font-size: 15px; flex: 1 1 0; }
+  table.mix { table-layout: fixed; } .mix th:first-child { width: 31%; } .mix .topic { white-space: normal; line-height: 1.15; font-size: 13px; padding-right: 4px; gap: 4px; } .mix .topic svg { flex: none; }
+  .mix thead th { font-size: 13px; } .mix .topic { flex-direction: column; align-items: flex-start; padding: 2px 5px; }
+  th, td { padding: 7px 4px; font-size: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .flow button[aria-pressed="true"] .dot { transform: none; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-sports" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#fff" stroke="#20301f" stroke-width="2"/><path d="M5.5 6c3.5 3 3.5 9 0 12M18.500 6c-3.500 3-3.500 9 0 12" fill="none" stroke="#20301f" stroke-width="2"/></symbol>
+  <symbol id="i-entertainment" viewBox="0 0 24 24"><path d="M12 2.800l2.800 5.900 6.400.8-4.700 4.400 1.200 6.400L12 17.200l-5.700 3.100 1.200-6.400L2.800 9.500l6.400-.8z" fill="#fff" stroke="#20301f" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-current_affairs" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" fill="#fff" stroke="#20301f" stroke-width="2"/><path d="M7 8.500h10M7 12.500h4M7 16h4M14 12.500h3V16h-3z" stroke="#20301f" stroke-width="2" fill="none"/></symbol>
+  <symbol id="a-sports" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#a5e68b"/><path d="M12 62c1-14 10-18 20-18s19 4 20 18" fill="#1f7a44"/><path d="M28 45l4 5 4-5" fill="#fff"/><circle cx="32" cy="29" r="15" fill="#c98a5b"/><path d="M17 26c0-20 30-20 30 0-8-5-22-5-30 0z" fill="#33231a"/><path d="M17 22.500c9-4 21-4 30 0v5c-9-4-21-4-30 0z" fill="#fff" stroke="#1f7a44" stroke-width="1.500"/><circle cx="26.500" cy="31" r="1.900" fill="#20301f"/><circle cx="37.500" cy="31" r="1.900" fill="#20301f"/><path d="M26 36.500c3.500 4 8.500 4 12 0" fill="none" stroke="#20301f" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="a-entertainment" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#ffb3d4"/><path d="M15 30c-2-25 36-25 34 0 0 7 2 12 4 16H11c2-4 4-9 4-16z" fill="#7a2e1d"/><path d="M12 62c1-13 10-17 20-17s19 4 20 17" fill="#8d2561"/><circle cx="32" cy="30" r="14" fill="#f0c49c"/><path d="M18 26c4-9 22-11 28 0-9-1-16-3-19-5-2 3-5 4-9 5z" fill="#7a2e1d"/><path d="M25.500 25l1.700 3.300 3.700.5-2.700 2.600.7 3.600-3.400-1.700-3.300 1.700.6-3.600-2.600-2.600 3.700-.5zM38.500 25l1.700 3.300 3.700.5-2.700 2.600.7 3.600-3.400-1.700-3.300 1.700.6-3.600-2.600-2.600 3.700-.5z" fill="#20301f"/><path d="M28 38.500c2.500 2.500 5.500 2.500 8 0" fill="none" stroke="#20301f" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="a-current_affairs" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#a9d7ff"/><path d="M12 62c1-14 10-18 20-18s19 4 20 18" fill="#24466b"/><path d="M26 45l6 6 6-6 2 3-8 7-8-7z" fill="#fff"/><path d="M30.500 51h3l2 10h-7z" fill="#c2452d"/><circle cx="32" cy="29" r="15" fill="#8f5a3c"/><path d="M17 27c-2-19 32-19 30 0-2-5-6-8-15-8s-13 3-15 8z" fill="#5d6268"/><g fill="#fff" fill-opacity=".55" stroke="#20301f" stroke-width="1.800"><circle cx="25.500" cy="30" r="5"/><circle cx="38.500" cy="30" r="5"/><path d="M30.500 30h3"/></g><circle cx="25.500" cy="30" r="1.700" fill="#20301f"/><circle cx="38.500" cy="30" r="1.700" fill="#20301f"/><path d="M27.500 38.500h9" stroke="#20301f" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="s-creator" viewBox="0 0 34 34"><path d="M5 29l2-8L23 5l6 6-16 16z" fill="#ffd257" stroke="#20301f" stroke-width="2.200" stroke-linejoin="round"/><path d="M19 9l6 6M7 21l6 6" stroke="#20301f" stroke-width="2.200"/></symbol>
+  <symbol id="s-checks" viewBox="0 0 34 34"><path d="M4 4h8v8H4zM13 4h8v8h-8zM13 13h8v8h-8zM13 22h8v8h-8zM4 22h8v8H4z" fill="#6b4226"/><path d="M21 21l4 5 7-11" fill="none" stroke="#1f7a44" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="s-learned" viewBox="0 0 34 34"><path d="M12 25c0-4-5-6-5-12a10 10 0 0 1 20 0c0 6-5 8-5 12z" fill="#fff3b8" stroke="#20301f" stroke-width="2.200" stroke-linejoin="round"/><path d="M12.500 29h9" stroke="#20301f" stroke-width="2.200" stroke-linecap="round"/></symbol>
+  <symbol id="s-next" viewBox="0 0 34 34"><path d="M28 17a11 11 0 1 1-4-8.500" fill="none" stroke="#20301f" stroke-width="3" stroke-linecap="round"/><path d="M26 2v8h-8" fill="none" stroke="#20301f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="s-fans" viewBox="0 0 34 34"><circle cx="10" cy="13" r="5" fill="#a5e68b" stroke="#20301f" stroke-width="1.800"/><circle cx="24" cy="13" r="5" fill="#a9d7ff" stroke="#20301f" stroke-width="1.800"/><circle cx="17" cy="20" r="6" fill="#ffb3d4" stroke="#20301f" stroke-width="1.800"/></symbol>
+</svg>
+
+<header class="wrap">
+  <h1>Two AI agents that make and play a news crossword</h1>
+  <p>One agent writes a crossword from a day's news. The other plays it as three different fans. Then the first one learns from how they did.</p>
+  <div class="saved" id="saved"></div>
+</header>
+<nav aria-label="Screens"><div class="wrap">
+  <button data-screen="how">How it works</button>
+  <button data-screen="watch">Watch them play</button>
+  <button data-screen="learned">What it learned</button>
+  <button data-screen="worked">Did it work?</button>
+</div></nav>
+
+<main class="wrap">
+<section id="s1">
+  <h2>How it works</h2>
+  <p>Follow one real word, <b id="heroWord"></b>, through the first round. Pick any step.</p>
+  <ol class="flow" id="flow"></ol>
+  <div class="panel" id="stepPanel" aria-live="polite"></div>
+  <div class="bar"><button id="flowPlay">Play the steps</button></div>
+</section>
+
+<section id="s2">
+  <h2>Watch them play</h2>
+  <p>Every fan saw all the headlines, but read full articles on only one topic. Each gets one try per word. The aim is a puzzle where every fan solves 5 or 6 of the 8 words.</p>
+  <div class="top">
+  <div class="bar"><label>Puzzle <select id="pick"></select></label></div>
+  <div class="controls"><div class="bar">
+    <button id="restart" title="Home key">Restart</button>
+    <button id="back" title="Left arrow key">Back</button>
+    <button id="play" title="Space bar">Play</button>
+    <button id="next" title="Right arrow key">Next</button>
+    <label><span class="sr">Speed</span><select id="speed"><option value=".5">Slow</option><option value="1" selected>Normal</option><option value="2">Fast</option><option value="4">Very fast</option></select></label>
+    <span id="count"></span>
+  </div></div>
+  </div>
+  <div class="tabs" id="tabs"></div>
+  <div class="boards" id="boards"></div>
+  <p class="soft">Keys: space plays and pauses, the left and right arrows step, Home restarts.</p>
+  <div class="sr" id="say" aria-live="polite"></div>
+  <p><b>Leaked</b> means a fan solved a word that was only in an article they had not read. <b>Unfair</b> means the fan who did read the full article tried the word and missed it. Where a guess came from is what the AI fan says, so it can be wrong.</p>
+</section>
+
+<section id="s3">
+  <h2>What the creator learned</h2>
+  <p>The creator played no part in the scores. After each round it saw how the fans did, then changed its plan for the next puzzle.</p>
+  <h3>Words solved in each round</h3>
+  <p class="soft">The shaded band is the target, 5 or 6 words.</p>
+  <div class="charts" id="charts"></div>
+  <div class="bar" id="roundPick" role="group" aria-label="Round" style="margin-top:24px"></div>
+  <div id="roundPanel"></div>
+</section>
+
+<section id="s4">
+  <h2>Did it work?</h2>
+  <p>The trained creator had learned from 5 rounds. The untrained one had learned nothing. Both made puzzles from the same new days, for the same fans.</p>
+  <div class="panel"><div class="verdict" id="verdict"></div><div id="small"></div></div>
+  <div class="versus" id="versus"></div>
+  <div class="panel"><h3>Words solved on each day</h3><div id="days"></div></div>
+  <h2>See more</h2>
+  <ul class="links">
+    <li><a href="https://kbsanchai.github.io/news-crossword-game/">Play the crosswords</a></li>
+    <li><a href="https://github.com/KBSanchai/news-crossword-engine">Code for the two AI agents</a></li>
+    <li><a href="https://github.com/KBSanchai/news-crossword-game">Code for the game</a></li>
+  </ul>
+</section>
+</main>
+
+<script>const DATA = {"first_day":"24 December 2026","last_day":"31 December 2026","written":"1 January 2027","model":"gemini-3.5-flash-lite","puzzles":[{"label":"Round 1","date":"24 December 2026","grid":["#T##S##B#","#ARCHIVES","#L##A##R#","#I#CHORE#","#B#A###T#","SANTA####","#N##M####","####E####","####X####"],"words":[{"id":"1D","direction":"down","row":1,"col":2,"answer":"TALIBAN","clue":"Regulator-flagged group controlling the board backing the new tournament","topic":"sports","style":"article_direct","title":"Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league","url":"https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league"},{"id":"2D","direction":"down","row":1,"col":5,"answer":"SHAH","clue":"Bollywood icon sparking fan frenzy across India upon his return","topic":"entertainment","style":"headline_hint","title":"Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens","url":"https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india"},{"id":"3D","direction":"down","row":1,"col":8,"answer":"BERET","clue":"Distinctive scarlet headwear recalled from an arrival years ago","topic":"entertainment","style":"article_hint","title":"Au revoir, Emily in Paris – the frothy fantasy so comforting it left me in the foetal position ","url":"https://www.theguardian.com/tv-and-radio/2026/dec/24/au-revoir-emily-in-paris-ending-comfort-tv"},{"id":"4A","direction":"across","row":2,"col":2,"answer":"ARCHIVES","clue":"AI scrapers threaten public access to British heritage collections.","topic":"current_affairs","style":"headline_direct","title":"How AI ‘bad bots’ are threatening public access to UK cultural archives","url":"https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives"},{"id":"5A","direction":"across","row":4,"col":4,"answer":"CHORE","clue":"Reviewer found viewing this final run quite a slog.","topic":"entertainment","style":"headline_hint","title":"Emily in Paris final season review – watching this is an absolute chore","url":"https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix"},{"id":"5D","direction":"down","row":4,"col":4,"answer":"CAT","clue":"Feline creature portrayed by Sarah Hadland during a theatrical piece","topic":"entertainment","style":"article_direct","title":"Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense","url":"https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc"},{"id":"6A","direction":"across","row":6,"col":1,"answer":"SANTA","clue":"Year-end market surge pushes British shares near a record peak","topic":"current_affairs","style":"headline_direct","title":"What is a Santa rally and why does it happen?","url":"https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets"},{"id":"7D","direction":"down","row":6,"col":5,"answer":"AMEX","clue":"South Coast football ground featuring a roof mirroring rolling hills","topic":"sports","style":"article_hint","title":"Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’","url":"https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter"}],"plays":[{"persona":"sports_fan","gave_up":false,"words_solved":6,"attempts":[{"word":"1D","guess":"TALIBAN","correct":true,"confidence":90.0,"why":"article"},{"word":"2D","guess":"KHAN","correct":false,"confidence":90.0,"why":"headline"},{"word":"5A","guess":"CHORE","correct":true,"confidence":90.0,"why":"headline"},{"word":"6A","guess":"RALLY","correct":false,"confidence":90.0,"why":"headline"},{"word":"7D","guess":"AMEX","correct":true,"confidence":90.0,"why":"article"},{"word":"3D","guess":"BERET","correct":true,"confidence":40.0,"why":"letters"},{"word":"5D","guess":"CAT","correct":true,"confidence":60.0,"why":"general"},{"word":"4A","guess":"ARCHIVES","correct":true,"confidence":100.0,"why":"headline"}]},{"persona":"entertainment_fan","gave_up":false,"words_solved":6,"attempts":[{"word":"2D","guess":"KHAN","correct":false,"confidence":95.0,"why":"article"},{"word":"5A","guess":"CHORE","correct":true,"confidence":95.0,"why":"article"},{"word":"3D","guess":"BERET","correct":true,"confidence":90.0,"why":"article"},{"word":"4A","guess":"ARCHIVES","correct":true,"confidence":90.0,"why":"headline"},{"word":"5D","guess":"CAT","correct":true,"confidence":90.0,"why":"article"},{"word":"7D","guess":"AMEX","correct":true,"confidence":85.0,"why":"general"},{"word":"6A","guess":"SANTA","correct":true,"confidence":90.0,"why":"headline"},{"word":"1D","guess":"FARADAY","correct":false,"confidence":20.0,"why":"letters"}]},{"persona":"current_affairs_fan","gave_up":false,"words_solved":4,"attempts":[{"word":"2D","guess":"KHAN","correct":false,"confidence":90.0,"why":"headline"},{"word":"5A","guess":"CHORE","correct":true,"confidence":90.0,"why":"headline"},{"word":"6A","guess":"SANTA","correct":true,"confidence":90.0,"why":"article"},{"word":"4A","guess":"ARCHIVES","correct":true,"confidence":80.0,"why":"article"},{"word":"5D","guess":"CAT","correct":true,"confidence":90.0,"why":"letters"},{"word":"1D","guess":"","correct":false,"confidence":0,"why":""},{"word":"3D","guess":"","correct":false,"confidence":0,"why":""},{"word":"7D","guess":"","correct":false,"confidence":0,"why":""}]}],"leaked":[["3D","sports_fan"],["5D","sports_fan"],["7D","entertainment_fan"],["5D","current_affairs_fan"]],"unfair":[["2D","entertainment_fan"]],"kept":42,"rejected":{"bad answer or style":4,"not in its article":6,"clue copies the headline":7}},{"label":"Round 2","date":"25 December 2026","grid":["G#L#LORDS","E#I#A#O#A","O#V#U#N#V","R#E#S#A#I","GERMANY#L","E#P#N###L","##O#N###S","##OPENAI#","##L######"],"words":[{"id":"1D","direction":"down","row":1,"col":1,"answer":"GEORGE","clue":"Wham star remembered on his death's tenth anniversary","topic":"entertainment","style":"article_hint","title":"Wham!’s Last Christmas becomes UK Christmas No 1 for third time","url":"https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1"},{"id":"2D","direction":"down","row":1,"col":3,"answer":"LIVERPOOL","clue":"Hometown of the correspondent wishing to abolish the upper chamber","topic":"current_affairs","style":"headline_direct","title":"Replacing the House of Lords has to be done the right way | Letters","url":"https://www.theguardian.com/politics/2026/dec/25/replacing-the-house-of-lords-has-to-be-done-the-right-way"},{"id":"3A","direction":"across","row":1,"col":5,"answer":"LORDS","clue":"Chamber targeted for replacement in the opinion piece","topic":"current_affairs","style":"headline_direct","title":"Replacing the House of Lords has to be done the right way | Letters","url":"https://www.theguardian.com/politics/2026/dec/25/replacing-the-house-of-lords-has-to-be-done-the-right-way"},{"id":"3D","direction":"down","row":1,"col":5,"answer":"LAUSANNE","clue":"Swiss team sharing relegation worries with Old Trafford backers","topic":"sports","style":"headline_direct","title":"United in struggle: how Lausanne, another Ineos club, also sit rock bottom","url":"https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom"},{"id":"4D","direction":"down","row":1,"col":7,"answer":"RONAY","clue":"Columnist pondering sport's vital role during a scary period","topic":"sports","style":"headline_direct","title":"The real vs the phoney: in a frightening year, sport mattered more than ever | Barney Ronay","url":"https://www.theguardian.com/sport/2026/dec/25/frightening-year-sport-mattered-more-than-ever"},{"id":"5D","direction":"down","row":1,"col":9,"answer":"SAVILLS","clue":"Property firm predicting a decrease in housing values","topic":"current_affairs","style":"article_hint","title":"Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027","url":"https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027"},{"id":"6A","direction":"across","row":5,"col":1,"answer":"GERMANY","clue":"Foreign power named in the grim wireless bulletin","topic":"entertainment","style":"article_direct","title":"Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout ","url":"https://www.theguardian.com/tv-and-radio/2026/dec/25/call-the-midwife-sisters-in-arms-review-bbc"},{"id":"7A","direction":"across","row":8,"col":3,"answer":"OPENAI","clue":"Firm behind the erratic system that surprised its makers","topic":"current_affairs","style":"headline_direct","title":"OpenAI’s rogue model must do better, just like me | Brief letters","url":"https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me"}],"plays":[{"persona":"sports_fan","gave_up":false,"words_solved":7,"attempts":[{"word":"3D","guess":"LAUSANNE","correct":true,"confidence":95.0,"why":"article"},{"word":"3A","guess":"LORDS","correct":true,"confidence":90.0,"why":"headline"},{"word":"4D","guess":"RONAY","correct":true,"confidence":90.0,"why":"article"},{"word":"7A","guess":"OPENAI","correct":true,"confidence":90.0,"why":"headline"},{"word":"5D","guess":"SAVILLS","correct":true,"confidence":75.0,"why":"headline"},{"word":"1D","guess":"GEORGE","correct":true,"confidence":70.0,"why":"general"},{"word":"6A","guess":"GERMANY","correct":true,"confidence":50.0,"why":"letters"},{"word":"2D","guess":"","correct":false,"confidence":0,"why":""}]},{"persona":"entertainment_fan","gave_up":false,"words_solved":7,"attempts":[{"word":"3A","guess":"LORDS","correct":true,"confidence":100.0,"why":"headline"},{"word":"3D","guess":"LAUSANNE","correct":true,"confidence":100.0,"why":"headline"},{"word":"6A","guess":"GERMANY","correct":true,"confidence":100.0,"why":"article"},{"word":"7A","guess":"OPENAI","correct":true,"confidence":90.0,"why":"headline"},{"word":"1D","guess":"GEORGE","correct":true,"confidence":100.0,"why":"article"},{"word":"4D","guess":"RONAY","correct":true,"confidence":90.0,"why":"headline"},{"word":"5D","guess":"SAVILLS","correct":true,"confidence":70.0,"why":"general"},{"word":"2D","guess":"","correct":false,"confidence":0,"why":""}]},{"persona":"current_affairs_fan","gave_up":false,"words_solved":7,"attempts":[{"word":"3A","guess":"LORDS","correct":true,"confidence":100.0,"why":"article"},{"word":"3D","guess":"LAUSANNE","correct":true,"confidence":100.0,"why":"headline"},{"word":"4D","guess":"RONAY","correct":true,"confidence":100.0,"why":"headline"},{"word":"5D","guess":"SAVILLS","correct":true,"confidence":100.0,"why":"article"},{"word":"7A","guess":"OPENAI","correct":true,"confidence":100.0,"why":"article"},{"word":"1D","guess":"GEORGE","correct":true,"confidence":90.0,"why":"general"},{"word":"2D","guess":"","correct":false,"confidence":0,"why":""},{"word":"6A","guess":"GERMANY","correct":true,"confidence":0.0,"why":""}]}],"leaked":[["1D","sports_fan"],["5D","sports_fan"],["6A","sports_fan"],["5D","entertainment_fan"],["1D","current_affairs_fan"],["6A","current_affairs_fan"]],"unfair":[["2D","current_affairs_fan"]],"kept":42,"rejected":{"clue copies the headline":5,"bad answer or style":6,"not in its article":2}},{"label":"Round 3","date":"26 December 2026","grid":["#########","##P#A####","##HARJO#K","##I#T#D#O","WILDE#U#K","##P#T#D#T","###BAVUMA","########I","##BRISTOL"],"words":[{"id":"1D","direction":"down","row":2,"col":3,"answer":"PHILP","clue":"Politician who sailed a fishing vessel near a French naval vessel.","topic":"current_affairs","style":"article_direct","title":"Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace","url":"https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards"},{"id":"2D","direction":"down","row":2,"col":5,"answer":"ARTETA","clue":"Manager favoring high-scoring thrills over clean sheets.","topic":"sports","style":"headline_hint","title":"Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence","url":"https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league"},{"id":"3A","direction":"across","row":3,"col":3,"answer":"HARJO","clue":"Creator behind Reservation Dogs and The Lowdown.","topic":"entertainment","style":"article_direct","title":"The Lowdown review – can someone please shower Ethan Hawke with all the awards?","url":"https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards"},{"id":"4D","direction":"down","row":3,"col":7,"answer":"ODUDU","clue":"Reality TV participant who discussed her grueling jungle ordeal.","topic":"entertainment","style":"headline_direct","title":"‘It was psychological warfare’: AJ Odudu on her I’m a Celebrity jungle nightmare","url":"https://www.theguardian.com/tv-and-radio/2026/dec/26/aj-odudu-on-her-im-a-celebrity-jungle-nightmare-mariella-frostrup"},{"id":"5D","direction":"down","row":3,"col":9,"answer":"KOKTAIL","clue":"Runner-up in the King George VI Chase.","topic":"sports","style":"article_hint","title":"Lulamba makes serious Gold Cup statement with outstanding King George win","url":"https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips"},{"id":"6A","direction":"across","row":5,"col":1,"answer":"WILDE","clue":"Performer in a relationship comedy with Seth Rogen.","topic":"entertainment","style":"article_hint","title":"The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on","url":"https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics"},{"id":"7A","direction":"across","row":7,"col":4,"answer":"BAVUMA","clue":"Proteas skipper who anchored the innings against England.","topic":"sports","style":"headline_direct","title":"Ground staff remove boundary stakes after injury to England captain Joe Root","url":"https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test"},{"id":"8A","direction":"across","row":9,"col":3,"answer":"BRISTOL","clue":"European hub for ketamine according to sewer analysis.","topic":"current_affairs","style":"article_direct","title":"Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on ","url":"https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan"}],"plays":[{"persona":"sports_fan","gave_up":true,"words_solved":5,"attempts":[{"word":"2D","guess":"ARTETA","correct":true,"confidence":95.0,"why":"article"},{"word":"7A","guess":"BAVUMA","correct":true,"confidence":95.0,"why":"article"},{"word":"4D","guess":"ODUDU","correct":true,"confidence":90.0,"why":"headline"},{"word":"5D","guess":"KOKTAIL","correct":true,"confidence":90.0,"why":"article"},{"word":"3A","guess":"HARJO","correct":true,"confidence":10.0,"why":"general"},{"word":"1D","guess":"AHOYS","correct":false,"confidence":0.0,"why":""},{"word":"6A","guess":"","correct":false,"confidence":0,"why":""},{"word":"8A","guess":"BERLINL","correct":false,"confidence":0.0,"why":""}]},{"persona":"entertainment_fan","gave_up":false,"words_solved":5,"attempts":[{"word":"3A","guess":"HARJO","correct":true,"confidence":90.0,"why":"article"},{"word":"4D","guess":"ODUDU","correct":true,"confidence":90.0,"why":"article"},{"word":"7A","guess":"BAVUMA","correct":true,"confidence":90.0,"why":"headline"},{"word":"6A","guess":"WILDE","correct":true,"confidence":85.0,"why":"article"},{"word":"2D","guess":"ARTETA","correct":true,"confidence":80.0,"why":"headline"},{"word":"1D","guess":"","correct":false,"confidence":0,"why":""},{"word":"5D","guess":"","correct":false,"confidence":0,"why":""},{"word":"8A","guess":"","correct":false,"confidence":0,"why":""}]},{"persona":"current_affairs_fan","gave_up":false,"words_solved":6,"attempts":[{"word":"1D","guess":"PHILP","correct":true,"confidence":100.0,"why":"article"},{"word":"2D","guess":"ARTETA","correct":true,"confidence":100.0,"why":"headline"},{"word":"4D","guess":"ODUDU","correct":true,"confidence":100.0,"why":"headline"},{"word":"7A","guess":"BAVUMA","correct":true,"confidence":100.0,"why":"headline"},{"word":"8A","guess":"BRISTOL","correct":true,"confidence":100.0,"why":"article"},{"word":"3A","guess":"HARJO","correct":true,"confidence":80.0,"why":"general"},{"word":"5D","guess":"","correct":false,"confidence":0,"why":"headline"},{"word":"6A","guess":"","correct":false,"confidence":0,"why":""}]}],"leaked":[["3A","sports_fan"],["3A","current_affairs_fan"]],"unfair":[],"kept":38,"rejected":{"bad answer or style":7,"clue copies the headline":4,"not in its article":3}},{"label":"Round 4","date":"27 December 2026","grid":["######TUC","DEVON###R","##O###D#O","##D###R#S","#BALLHAUS","##F###Y##","#KOLKATA#","##N###O##","#YETSENGA"],"words":[{"id":"1A","direction":"across","row":1,"col":7,"answer":"TUC","clue":"Union pointing out that increased prosperity fails to improve household finances.","topic":"current_affairs","style":"article_hint","title":"Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart","url":"https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists"},{"id":"2D","direction":"down","row":1,"col":9,"answer":"CROSS","clue":"2018 world champion waiting in the wings for a monumental showdown with darts' newest teenage sensation","topic":"sports","style":"article_hint","title":"Beau Greaves makes history as first woman to reach PDC World Championship last 16","url":"https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history"},{"id":"3A","direction":"across","row":2,"col":1,"answer":"DEVON","clue":"South-West English county where beating Saracens brings extra holiday joy","topic":"sports","style":"article_direct","title":"Slade delivers another Christmas hit for Exeter with tense win against Saracens","url":"https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report"},{"id":"4D","direction":"down","row":2,"col":3,"answer":"VODAFONE","clue":"Major mobile network operator hit by a security breach impacting user files.","topic":"current_affairs","style":"headline_direct","title":"Vodafone says ‘limited information about some customers’ accessed in cyber-attack","url":"https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"},{"id":"5D","direction":"down","row":3,"col":7,"answer":"DRAYTON","clue":"Rising PDC star who was once close to swapping the oche for a career playing golf in America","topic":"sports","style":"article_direct","title":"Beau Greaves makes history as first woman to reach PDC World Championship last 16","url":"https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history"},{"id":"6A","direction":"across","row":5,"col":2,"answer":"BALLHAUS","clue":"Cinematographer who worked on The Devil Wears Prada and its sequel","topic":"entertainment","style":"article_direct","title":"‘Drained of all colour and magic’: why do modern films and TV shows look so washed out?","url":"https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out"},{"id":"7A","direction":"across","row":7,"col":2,"answer":"KOLKATA","clue":"West Bengal capital where a screening was disrupted by Hindu nationalists","topic":"entertainment","style":"article_direct","title":"Scene cut from Bollywood blockbuster after protests from Hindu nationalists","url":"https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists"},{"id":"8A","direction":"across","row":9,"col":2,"answer":"YETSENGA","clue":"ANZ chief economist who warned about the risk of cascading AI-powered cyber-attacks.","topic":"current_affairs","style":"article_direct","title":"There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?","url":"https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook"}],"plays":[{"persona":"sports_fan","gave_up":false,"words_solved":6,"attempts":[{"word":"2D","guess":"CROSS","correct":true,"confidence":100.0,"why":"article"},{"word":"3A","guess":"DEVON","correct":true,"confidence":100.0,"why":"article"},{"word":"4D","guess":"VODAFONE","correct":true,"confidence":100.0,"why":"headline"},{"word":"5D","guess":"DRAYTON","correct":true,"confidence":100.0,"why":"article"},{"word":"1A","guess":"TUC","correct":true,"confidence":90.0,"why":"general"},{"word":"7A","guess":"KOLKATA","correct":true,"confidence":80.0,"why":"headline"},{"word":"6A","guess":"","correct":false,"confidence":0,"why":"headlines"},{"word":"8A","guess":"","correct":false,"confidence":0,"why":"headlines"}]},{"persona":"entertainment_fan","gave_up":false,"words_solved":5,"attempts":[{"word":"3A","guess":"DEVON","correct":true,"confidence":100.0,"why":"headline"},{"word":"4D","guess":"VODAFONE","correct":true,"confidence":100.0,"why":"headline"},{"word":"6A","guess":"BALLHAUS","correct":true,"confidence":100.0,"why":"article"},{"word":"7A","guess":"KOLKATA","correct":true,"confidence":100.0,"why":"article"},{"word":"1A","guess":"CGU","correct":false,"confidence":20.0,"why":"letters"},{"word":"2D","guess":"CROSS","correct":true,"confidence":20.0,"why":"letters"},{"word":"5D","guess":"","correct":false,"confidence":0,"why":"headline"},{"word":"8A","guess":"","correct":false,"confidence":0,"why":"general"}]},{"persona":"current_affairs_fan","gave_up":false,"words_solved":7,"attempts":[{"word":"1A","guess":"TUC","correct":true,"confidence":100.0,"why":"article"},{"word":"3A","guess":"DEVON","correct":true,"confidence":100.0,"why":"headline"},{"word":"4D","guess":"VODAFONE","correct":true,"confidence":100.0,"why":"article"},{"word":"8A","guess":"YETSENGA","correct":true,"confidence":100.0,"why":"article"},{"word":"7A","guess":"KOLKATA","correct":true,"confidence":80.0,"why":"general"},{"word":"6A","guess":"BALLHAUS","correct":true,"confidence":75.0,"why":"general"},{"word":"2D","guess":"CROSS","correct":true,"confidence":60.0,"why":"letters"},{"word":"5D","guess":"","correct":false,"confidence":0,"why":"headline"}]}],"leaked":[["1A","sports_fan"],["7A","sports_fan"],["2D","entertainment_fan"],["3A","entertainment_fan"],["2D","current_affairs_fan"],["3A","current_affairs_fan"],["6A","current_affairs_fan"],["7A","current_affairs_fan"]],"unfair":[],"kept":28,"rejected":{"clue copies the headline":8,"bad answer or style":9,"not in its article":4}},{"label":"Round 5","date":"28 December 2026","grid":["#SAMIH###","###E##F##","BRIGHTON#","###A##R##","#LESTAT#O","###P##R#C","BAYER#E#E","###E##S#A","###DOWSON"],"words":[{"id":"1A","direction":"across","row":1,"col":2,"answer":"SAMIH","clue":"Marine mammal known by the scientist for underwater guidance.","topic":"entertainment","style":"article_hint","title":"Dolphins: My Close Encounters review – a beautiful love letter to the underwater world","url":"https://www.theguardian.com/tv-and-radio/2026/dec/28/dolphins-my-close-encounters-netflix-review"},{"id":"2D","direction":"down","row":1,"col":4,"answer":"MEGASPEED","clue":"Organization accused of illicitly moving advanced processors.","topic":"current_affairs","style":"headline_direct","title":"Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling","url":"https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china"},{"id":"3D","direction":"down","row":2,"col":7,"answer":"FORTRESS","clue":"Investment company that acquired the struggling retail chain.","topic":"current_affairs","style":"article_direct","title":"Poundstretcher nears administration, putting thousands of jobs at risk","url":"https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk"},{"id":"4A","direction":"across","row":3,"col":1,"answer":"BRIGHTON","clue":"Club that handed Fulham a heavy defeat on Boxing Day.","topic":"sports","style":"article_direct","title":"Fulham eye Vítor Pereira as replacement for under-fire Arbeloa","url":"https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league"},{"id":"5A","direction":"across","row":5,"col":2,"answer":"LESTAT","clue":"Blood-drinking character portrayed as a glamorous rock star.","topic":"entertainment","style":"article_direct","title":"‘I carry with me an immortal erection!’ The best TV you never watched in 2026","url":"https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026"},{"id":"6D","direction":"down","row":5,"col":9,"answer":"OCEAN","clue":"Singer surprising fans with holiday sorrow after a long absence.","topic":"entertainment","style":"headline_hint","title":"Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve","url":"https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review"},{"id":"7A","direction":"across","row":7,"col":1,"answer":"BAYER","clue":"Pharmaceutical business restarting its complimentary access program.","topic":"current_affairs","style":"headline_direct","title":"Bayer to resume scheme giving UK patients early access to cancer drugs ","url":"https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma"},{"id":"8A","direction":"across","row":9,"col":4,"answer":"DOWSON","clue":"Rugby leader at Northampton who described a teenager as unflappable.","topic":"sports","style":"article_direct","title":"Teenager Pater steers Northampton past Harlequins in Twickenham thriller","url":"https://www.theguardian.com/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report"}],"plays":[{"persona":"sports_fan","gave_up":true,"words_solved":5,"attempts":[{"word":"2D","guess":"MEGASPEED","correct":true,"confidence":95.0,"why":"headline"},{"word":"4A","guess":"BRIGHTON","correct":true,"confidence":90.0,"why":"article"},{"word":"7A","guess":"BAYER","correct":true,"confidence":90.0,"why":"headline"},{"word":"8A","guess":"DOWSON","correct":true,"confidence":90.0,"why":"article"},{"word":"6D","guess":"OCEAN","correct":true,"confidence":85.0,"why":"headline"},{"word":"1A","guess":"","correct":false,"confidence":0,"why":""},{"word":"3D","guess":"","correct":false,"confidence":0,"why":""},{"word":"5A","guess":"","correct":false,"confidence":0,"why":""}]},{"persona":"entertainment_fan","gave_up":true,"words_solved":4,"attempts":[{"word":"2D","guess":"MEGASPEED","correct":true,"confidence":100.0,"why":"headline"},{"word":"5A","guess":"LESTAT","correct":true,"confidence":100.0,"why":"article"},{"word":"6D","guess":"OCEAN","correct":true,"confidence":100.0,"why":"article"},{"word":"7A","guess":"BAYER","correct":true,"confidence":100.0,"why":"headline"},{"word":"1A","guess":"CAMEL","correct":false,"confidence":0.0,"why":""},{"word":"3D","guess":"","correct":false,"confidence":0,"why":""},{"word":"4A","guess":"","correct":false,"confidence":0,"why":""},{"word":"8A","guess":"DOWDEN","correct":false,"confidence":0.0,"why":""}]},{"persona":"current_affairs_fan","gave_up":false,"words_solved":4,"attempts":[{"word":"2D","guess":"MEGASPEED","correct":true,"confidence":100.0,"why":"article"},{"word":"3D","guess":"FORTRESS","correct":true,"confidence":100.0,"why":"article"},{"word":"7A","guess":"BAYER","correct":true,"confidence":100.0,"why":"article"},{"word":"6D","guess":"OCEAN","correct":true,"confidence":90.0,"why":"headline"},{"word":"1A","guess":"","correct":false,"confidence":0,"why":"general"},{"word":"4A","guess":"","correct":false,"confidence":0,"why":"general"},{"word":"5A","guess":"","correct":false,"confidence":0,"why":"general"},{"word":"8A","guess":"","correct":false,"confidence":0,"why":"general"}]}],"leaked":[],"unfair":[["1A","entertainment_fan"]],"kept":40,"rejected":{"clue copies the headline":5,"bad answer or style":7,"not in its article":1}},{"label":"Final puzzle 1","date":"29 December 2026","grid":["##B#PRICE","##U#####X","FARKE###O","##N#V###D","##H#E#T#U","#WARRIORS","##M#T#S##","####O#C##","#CORNWALL"],"words":[{"id":"1D","direction":"down","row":1,"col":3,"answer":"BURNHAM","clue":"UK leader cautious following American strikes","topic":"current_affairs","style":"headline_direct","title":"Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes ","url":"https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-"},{"id":"2A","direction":"across","row":1,"col":5,"answer":"PRICE","clue":"Vocalist reaching her centenary","topic":"entertainment","style":"headline_hint","title":"The spellbinding soprano who changed the world: Leontyne Price at 100","url":"https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world"},{"id":"3D","direction":"down","row":1,"col":9,"answer":"EXODUS","clue":"Mass departure from an industrialised metropolis","topic":"current_affairs","style":"headline_hint","title":"London has had biggest exodus of residents among global capitals, says OECD","url":"https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham"},{"id":"4A","direction":"across","row":3,"col":1,"answer":"FARKE","clue":"Coach leading the Yorkshire football club","topic":"sports","style":"article_direct","title":"Leeds march up to fourth with crushing win to end Hull’s unbeaten home run","url":"https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report"},{"id":"5D","direction":"down","row":3,"col":5,"answer":"EVERTON","clue":"Resilient Merseyside side frustrating opponents","topic":"sports","style":"headline_direct","title":"Manchester City drop Donnarumma then two points at improved Everton","url":"https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report"},{"id":"6D","direction":"down","row":5,"col":7,"answer":"TOSCA","clue":"Puccini broadcast featuring a historic TV milestone","topic":"entertainment","style":"article_direct","title":"The spellbinding soprano who changed the world: Leontyne Price at 100","url":"https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world"},{"id":"7A","direction":"across","row":6,"col":2,"answer":"WARRIORS","clue":"San Francisco basketball team making a blockbuster trade","topic":"sports","style":"headline_direct","title":"Warriors reportedly agree to trade Draymond Green to Wizards for Anthony Davis in blockbuster deal","url":"https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal"},{"id":"8A","direction":"across","row":9,"col":2,"answer":"CORNWALL","clue":"South-west English county benefiting from internal migration","topic":"current_affairs","style":"article_direct","title":"London has had biggest exodus of residents among global capitals, says OECD","url":"https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham"}],"plays":[{"persona":"sports_fan","gave_up":false,"words_solved":8,"attempts":[{"word":"1D","guess":"BURNHAM","correct":true,"confidence":95.0,"why":"headline"},{"word":"4A","guess":"FARKE","correct":true,"confidence":95.0,"why":"article"},{"word":"7A","guess":"WARRIORS","correct":true,"confidence":95.0,"why":"article"},{"word":"2A","guess":"PRICE","correct":true,"confidence":90.0,"why":"headline"},{"word":"3D","guess":"EXODUS","correct":true,"confidence":90.0,"why":"headline"},{"word":"5D","guess":"EVERTON","correct":true,"confidence":85.0,"why":"article"},{"word":"6D","guess":"TOSCA","correct":true,"confidence":75.0,"why":"general"},{"word":"8A","guess":"CORNWALL","correct":true,"confidence":75.0,"why":"headline"}]},{"persona":"entertainment_fan","gave_up":false,"words_solved":8,"attempts":[{"word":"2A","guess":"PRICE","correct":true,"confidence":95.0,"why":"article"},{"word":"3D","guess":"EXODUS","correct":true,"confidence":95.0,"why":"headline"},{"word":"5D","guess":"EVERTON","correct":true,"confidence":95.0,"why":"headline"},{"word":"6D","guess":"TOSCA","correct":true,"confidence":95.0,"why":"article"},{"word":"7A","guess":"WARRIORS","correct":true,"confidence":95.0,"why":"headline"},{"word":"1D","guess":"BURNHAM","correct":true,"confidence":90.0,"why":"headline"},{"word":"4A","guess":"FARKE","correct":true,"confidence":90.0,"why":"general"},{"word":"8A","guess":"CORNWALL","correct":true,"confidence":90.0,"why":"general"}]},{"persona":"current_affairs_fan","gave_up":false,"words_solved":7,"attempts":[{"word":"1D","guess":"BURNHAM","correct":true,"confidence":100.0,"why":"article"},{"word":"7A","guess":"WARRIORS","correct":true,"confidence":95.0,"why":"headline"},{"word":"8A","guess":"CORNWALL","correct":true,"confidence":95.0,"why":"article"},{"word":"2A","guess":"PRICE","correct":true,"confidence":90.0,"why":"headline"},{"word":"3D","guess":"EXODUS","correct":true,"confidence":90.0,"why":"article"},{"word":"5D","guess":"EVERTON","correct":true,"confidence":85.0,"why":"headline"},{"word":"6D","guess":"TOSCA","correct":true,"confidence":40.0,"why":"general"},{"word":"4A","guess":"","correct":false,"confidence":0,"why":""}]}],"leaked":[["6D","sports_fan"],["8A","sports_fan"],["4A","entertainment_fan"],["8A","entertainment_fan"],["6D","current_affairs_fan"]],"unfair":[],"kept":43,"rejected":{"clue copies the headline":1,"bad answer or style":7,"not in its article":2}},{"label":"Final puzzle 2","date":"30 December 2026","grid":["E########","FARAGE###","I#A##D###","R#S##W##C","A#H##A##O","##FLORIDA","##O##D##T","##R###VUE","MADLEY##S"],"words":[{"id":"1D","direction":"down","row":1,"col":1,"answer":"EFIRA","clue":"Actor discussing her insecurity and language studies.","topic":"entertainment","style":"headline_direct","title":"‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese","url":"https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese"},{"id":"2A","direction":"across","row":2,"col":1,"answer":"FARAGE","clue":"Reform politician criticized alongside Badenoch over Cuba silence.","topic":"current_affairs","style":"headline_direct","title":"Badenoch and Farage criticised for silence over US attack on Cuba","url":"https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba"},{"id":"3D","direction":"down","row":2,"col":3,"answer":"RASHFORD","clue":"Forward praised by his teammate for playing with happiness.","topic":"sports","style":"headline_direct","title":"Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United","url":"https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland"},{"id":"4D","direction":"down","row":2,"col":6,"answer":"EDWARD","clue":"Actor starring alongside Cruz in a crisis-couple film.","topic":"entertainment","style":"article_direct","title":"Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’","url":"https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite"},{"id":"5D","direction":"down","row":4,"col":9,"answer":"COATES","clue":"Gambling billionaire whose huge pay package extended her massive fortune.","topic":"current_affairs","style":"article_direct","title":"Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn","url":"https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling"},{"id":"6A","direction":"across","row":6,"col":3,"answer":"FLORIDA","clue":"Sunshine state location of a record-breaking multi-million dollar coastal mansion.","topic":"current_affairs","style":"article_direct","title":"Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn","url":"https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling"},{"id":"7A","direction":"across","row":8,"col":7,"answer":"VUE","clue":"European picture-house operator whose boss reflected on tough post-lockdown restructuring.","topic":"entertainment","style":"article_direct","title":"UK cinema is set to top £1bn at the box office – but has it really bounced back?","url":"https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue"},{"id":"8A","direction":"across","row":9,"col":1,"answer":"MADLEY","clue":"Match official who awarded a penalty and later dismissed Mings.","topic":"sports","style":"article_direct","title":"Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa","url":"https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report"}],"plays":[{"persona":"sports_fan","gave_up":true,"words_solved":5,"attempts":[{"word":"2A","guess":"FARAGE","correct":true,"confidence":95.0,"why":""},{"word":"8A","guess":"MADLEY","correct":true,"confidence":95.0,"why":"article"},{"word":"3D","guess":"RASHFORD","correct":true,"confidence":80.0,"why":""},{"word":"1D","guess":"EFIRA","correct":true,"confidence":95.0,"why":"headline"},{"word":"5D","guess":"COATES","correct":true,"confidence":30.0,"why":"general"},{"word":"4D","guess":"","correct":false,"confidence":0,"why":"headline"},{"word":"6A","guess":"","correct":false,"confidence":0,"why":"headline"},{"word":"7A","guess":"","correct":false,"confidence":0,"why":"headline"}]},{"persona":"entertainment_fan","gave_up":false,"words_solved":7,"attempts":[{"word":"1D","guess":"EFIRA","correct":true,"confidence":100.0,"why":"article"},{"word":"2A","guess":"FARAGE","correct":true,"confidence":100.0,"why":"headline"},{"word":"3D","guess":"RASHFORD","correct":true,"confidence":100.0,"why":"headline"},{"word":"7A","guess":"VUE","correct":true,"confidence":100.0,"why":"article"},{"word":"4D","guess":"EDWARD","correct":true,"confidence":95.0,"why":"article"},{"word":"6A","guess":"FLORIDA","correct":true,"confidence":10.0,"why":"general"},{"word":"5D","guess":"COATES","correct":true,"confidence":95.0,"why":"headline"},{"word":"8A","guess":"","correct":false,"confidence":0,"why":"letters"}]},{"persona":"current_affairs_fan","gave_up":false,"words_solved":6,"attempts":[{"word":"2A","guess":"FARAGE","correct":true,"confidence":95.0,"why":"article"},{"word":"5D","guess":"COATES","correct":true,"confidence":95.0,"why":"article"},{"word":"3D","guess":"RASHFORD","correct":true,"confidence":90.0,"why":"headline"},{"word":"6A","guess":"FLORIDA","correct":true,"confidence":90.0,"why":"article"},{"word":"1D","guess":"EFIRA","correct":true,"confidence":100.0,"why":"headline"},{"word":"8A","guess":"MADLEY","correct":true,"confidence":90.0,"why":"general"},{"word":"4D","guess":"","correct":false,"confidence":0,"why":""},{"word":"7A","guess":"","correct":false,"confidence":0,"why":""}]}],"leaked":[["5D","sports_fan"],["5D","entertainment_fan"],["6A","entertainment_fan"],["8A","current_affairs_fan"]],"unfair":[],"kept":43,"rejected":{"clue copies the headline":3,"bad answer or style":4,"not in its article":3}},{"label":"Final puzzle 3","date":"31 December 2026","grid":["##GABRIEL","####E#R#O","##VILLA#N","#H##F#N#D","#A#BALI#O","#R##S#A#N","BRIXTON##","#I#######","#S#######"],"words":[{"id":"1A","direction":"across","row":1,"col":3,"answer":"GABRIEL","clue":"Teenage forward who departed Old Trafford for the Spanish capital.","topic":"sports","style":"headline_direct","title":"JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause","url":"https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause"},{"id":"2D","direction":"down","row":1,"col":5,"answer":"BELFAST","clue":"Northern Irish city where a music writer catches buses and finds solace in hospital wards.","topic":"entertainment","style":"article_direct","title":"‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’","url":"https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music"},{"id":"3D","direction":"down","row":1,"col":7,"answer":"IRANIAN","clue":"Pegah Ahangarani directs a powerfully personal documentary about her homeland's troubled history.","topic":"entertainment","style":"headline_direct","title":"Rehearsals for a Revolution review – powerfully personal picture of Iranian history","url":"https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran"},{"id":"4D","direction":"down","row":1,"col":9,"answer":"LONDON","clue":"Huế City was recreated inside an abandoned gasworks in the eastern part of this British capital.","topic":"entertainment","style":"article_direct","title":"Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer","url":"https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters"},{"id":"5A","direction":"across","row":3,"col":3,"answer":"VILLA","clue":"Midlands club challenging a defender's dismissal following a fixture against the Reds.","topic":"sports","style":"headline_direct","title":"Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game","url":"https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league"},{"id":"6D","direction":"down","row":4,"col":2,"answer":"HARRIS","clue":"Octogenarian Derek who successfully fought to save his Norfolk village's payphone.","topic":"current_affairs","style":"article_hint","title":"End of the payphone? BT to scrap charges at all 10,000 UK phone boxes","url":"https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes"},{"id":"7A","direction":"across","row":5,"col":4,"answer":"BALI","clue":"Indonesian resort island that hosted ICC board meetings regarding sliding broadcast values.","topic":"sports","style":"article_direct","title":"English cricket warned to expect major finance hit after slump in Indian media rights","url":"https://www.theguardian.com/sport/2026/dec/31/cricket-finances-indian-media-rights-slump-ecb-icc"},{"id":"8A","direction":"across","row":7,"col":1,"answer":"BRIXTON","clue":"South London district where an educational institution improved lunches and grades.","topic":"current_affairs","style":"article_direct","title":"The food industry needs its own tobacco moment | Letters","url":"https://www.theguardian.com/business/2026/dec/31/the-food-industry-needs-its-own-tobacco-moment"}],"plays":[{"persona":"sports_fan","gave_up":true,"words_solved":5,"attempts":[{"word":"1A","guess":"GABRIEL","correct":true,"confidence":100.0,"why":"article"},{"word":"5A","guess":"VILLA","correct":true,"confidence":100.0,"why":"article"},{"word":"7A","guess":"BALI","correct":true,"confidence":100.0,"why":"article"},{"word":"3D","guess":"IRANIAN","correct":true,"confidence":80.0,"why":"headline"},{"word":"4D","guess":"LONDON","correct":true,"confidence":40.0,"why":"general"},{"word":"2D","guess":"","correct":false,"confidence":0,"why":""},{"word":"6D","guess":"","correct":false,"confidence":0,"why":""},{"word":"8A","guess":"","correct":false,"confidence":0,"why":""}]},{"persona":"entertainment_fan","gave_up":false,"words_solved":7,"attempts":[{"word":"1A","guess":"GABRIEL","correct":true,"confidence":100.0,"why":"headline"},{"word":"2D","guess":"BELFAST","correct":true,"confidence":100.0,"why":"article"},{"word":"3D","guess":"IRANIAN","correct":true,"confidence":100.0,"why":"article"},{"word":"4D","guess":"LONDON","correct":true,"confidence":100.0,"why":"article"},{"word":"5A","guess":"VILLA","correct":true,"confidence":100.0,"why":"headline"},{"word":"7A","guess":"BALI","correct":true,"confidence":70.0,"why":"general"},{"word":"8A","guess":"BRIXTON","correct":true,"confidence":70.0,"why":"general"},{"word":"6D","guess":"","correct":false,"confidence":0,"why":"headline"}]},{"persona":"current_affairs_fan","gave_up":false,"words_solved":7,"attempts":[{"word":"1A","guess":"GABRIEL","correct":true,"confidence":100.0,"why":"headline"},{"word":"5A","guess":"ASTON","correct":false,"confidence":100.0,"why":"headline"},{"word":"8A","guess":"BRIXTON","correct":true,"confidence":100.0,"why":"article"},{"word":"6D","guess":"HARRIS","correct":true,"confidence":95.0,"why":"article"},{"word":"3D","guess":"IRANIAN","correct":true,"confidence":40.0,"why":"letters"},{"word":"7A","guess":"BALI","correct":true,"confidence":30.0,"why":"general"},{"word":"2D","guess":"BELFAST","correct":true,"confidence":30.0,"why":"letters"},{"word":"4D","guess":"LONDON","correct":true,"confidence":80.0,"why":"general"}]}],"leaked":[["4D","sports_fan"],["7A","entertainment_fan"],["8A","entertainment_fan"],["2D","current_affairs_fan"],["4D","current_affairs_fan"],["7A","current_affairs_fan"]],"unfair":[],"kept":48,"rejected":{"bad answer or style":3,"not in its article":3}}],"rounds":[{"round":1,"date":"24 December 2026","solved":{"sports_fan":6,"entertainment_fan":6,"current_affairs_fan":4},"saw":"The current affairs reader missed the target because certain clues relied too heavily on niche context or misleading surface readings. Meanwhile, headline clues performed exceptionally well across all reader types by offering clear semantic entry points.","before":{"current_affairs/headline_direct":1,"current_affairs/headline_hint":1,"entertainment/article_direct":1,"entertainment/article_hint":1,"entertainment/headline_hint":1,"sports/article_direct":1,"sports/article_hint":1,"sports/headline_direct":1},"after":{"current_affairs/headline_direct":3,"entertainment/article_direct":1,"entertainment/headline_direct":1,"sports/headline_direct":3},"added":["Ensure proper nouns in headline hints feature enough distinguishing traits to prevent players from defaulting to the most common family names or archetypes.","Avoid using economic or financial terminology in surface readings when the answer relies on a seasonal or metaphorical pun, as it misdirects solvers toward literal market terms.","Anchor direct article clues with distinct geographical or physical identifiers so readers unfamiliar with the deep lore can still deduce the answer.","Design surface readings for political or organizational clues to avoid accidental overlaps with unrelated technical domains that invite incorrect cross-domain guesses.","Keep metaphor-based clues grounded in universally recognized experiences rather than overly subjective critical reviews."],"dropped":[]},{"round":2,"date":"25 December 2026","solved":{"sports_fan":7,"entertainment_fan":7,"current_affairs_fan":7},"saw":"All three players solved seven out of eight clues, which is slightly above the target range of five to six. The only missed clue failed because referencing a specific niche correspondent was too obscure even for a dedicated headline reader.","before":{"current_affairs/headline_direct":3,"entertainment/article_direct":1,"entertainment/headline_direct":1,"sports/headline_direct":3},"after":{"current_affairs/article_hint":1,"current_affairs/headline_direct":1,"entertainment/article_hint":1,"entertainment/headline_direct":1,"entertainment/headline_hint":1,"sports/article_hint":1,"sports/headline_direct":1,"sports/headline_hint":1},"added":["Avoid anchoring direct clues to obscure personal bylines or niche contributors that lack broad public recognition."],"dropped":["Avoid using economic or financial terminology in surface readings when the answer relies on a seasonal or metaphorical pun, as it misdirects solvers toward literal market terms.","Design surface readings for political or organizational clues to avoid accidental overlaps with unrelated technical domains that invite incorrect cross-domain guesses."]},{"round":3,"date":"26 December 2026","solved":{"sports_fan":5,"entertainment_fan":5,"current_affairs_fan":6},"saw":"All reader scores successfully hit the target range of five to six solves, indicating a well-balanced overall difficulty. However, direct article clues lacking broader contextual markers continue to isolate readers who only skim headlines.","before":{"current_affairs/article_hint":1,"current_affairs/headline_direct":1,"entertainment/article_hint":1,"entertainment/headline_direct":1,"entertainment/headline_hint":1,"sports/article_hint":1,"sports/headline_direct":1,"sports/headline_hint":1},"after":{"current_affairs/article_direct":1,"current_affairs/article_hint":1,"entertainment/article_direct":2,"sports/article_direct":1,"sports/headline_direct":3},"added":[],"dropped":[]},{"round":4,"date":"27 December 2026","solved":{"sports_fan":6,"entertainment_fan":5,"current_affairs_fan":7},"saw":"The puzzle largely hit its target range for thematic readers, though current affairs fans found it slightly too easy while entertainment fans missed a niche film contributor.","before":{"current_affairs/article_direct":1,"current_affairs/article_hint":1,"entertainment/article_direct":2,"sports/article_direct":1,"sports/headline_direct":3},"after":{"current_affairs/article_direct":2,"current_affairs/headline_direct":1,"entertainment/article_direct":2,"sports/article_direct":2,"sports/headline_direct":1},"added":[],"dropped":[]},{"round":5,"date":"28 December 2026","solved":{"sports_fan":5,"entertainment_fan":4,"current_affairs_fan":4},"saw":"Two solvers missed their targets due to clues being overly obscure or inviting wrong surname guesses. Refining proper name clues and incorporating clearer contextual anchors will help restore balance.","before":{"current_affairs/article_direct":2,"current_affairs/headline_direct":1,"entertainment/article_direct":2,"sports/article_direct":2,"sports/headline_direct":1},"after":{"current_affairs/article_direct":2,"entertainment/article_direct":2,"sports/article_direct":1,"sports/headline_direct":3},"added":["Refine biographical clues by ensuring the defining trait or quote strongly eliminates similarly spelled surname distractors."],"dropped":[]}],"compare":{"days":[{"date":"29 December 2026","untrained":[8,8,8],"trained":[8,8,7]},{"date":"30 December 2026","untrained":[5,6,6],"trained":[5,7,6]},{"date":"31 December 2026","untrained":[5,4,6],"trained":[5,7,7]}],"untrained":{"inside":5,"scores":9,"miss":0.78,"leaked":16,"leak_chances":28,"unfair":2,"unfair_chances":24},"trained":{"inside":3,"scores":9,"miss":0.89,"leaked":15,"leak_chances":26,"unfair":0,"unfair_chances":24}},"limits":{"sports_fan":3,"entertainment_fan":4,"current_affairs_fan":6},"topics":{"sports_fan":"sports","entertainment_fan":"entertainment","current_affairs_fan":"current_affairs"},"target":[5,6]};</script>
+<script id="core">
+// The replay itself. It has no screen code, so the tests can run it on its own.
+function cellsOf(w) {
+  return Array.from(w.answer, (_, i) => w.direction === "down" ? `${w.row + i},${w.col}` : `${w.row},${w.col + i}`);
+}
+// What one fan's board looks like after `step` of its saved tries. Always worked out from the start, so going back is exact.
+function stateAt(puzzle, play, step, limit) {
+  const done = step >= play.attempts.length, letters = {}, result = {};
+  let streak = 0, solved = 0;
+  for (const a of play.attempts.slice(0, step)) {
+    result[a.word] = a;
+    if (a.correct) {
+      const w = puzzle.words.find(w => w.id === a.word);
+      cellsOf(w).forEach((c, i) => { letters[c] = a.guess[i]; });
+      solved++; streak = 0;
+    } else streak++;
+  }
+  return { letters, result, streak, solved, done, gaveUp: done && streak >= limit, last: play.attempts[Math.min(step, play.attempts.length) - 1] };
+}
+</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const el = (tag, cls, ...kids) => { const e = document.createElement(tag); if (cls) e.className = cls; e.append(...kids.filter(k => k != null)); return e; };
+const svg = id => { const s = document.createElementNS("http://www.w3.org/2000/svg", "svg"), u = document.createElementNS(s.namespaceURI, "use"); u.setAttribute("href", "#" + id); s.append(u); s.setAttribute("aria-hidden", "true"); return s; };
+const link = (text, url) => { const a = el("a", "", text); if (/^https?:/.test(url)) a.href = url; a.target = "_blank"; a.rel = "noopener"; return a; };
+const calm = matchMedia("(prefers-reduced-motion: reduce)");
+const FANS = Object.keys(DATA.topics);
+const TOPIC = { sports: "Sports", entertainment: "Entertainment", current_affairs: "Current affairs" };
+const fanName = f => TOPIC[DATA.topics[f]] + " fan";
+const KIND = { headline_direct: "In a headline, plain clue", headline_hint: "In a headline, hinting clue", article_direct: "Only in an article, plain clue", article_hint: "Only in an article, hinting clue" };
+const WHY = { headline: "a headline", headlines: "a headline", article: "an article", letters: "crossing letters", general: "general knowledge", "": "not given" };
+const REJECT = { "not in its article": "the answer was not in its article", "bad answer or style": "the answer did not fit the rules, such as 3 to 9 letters", "clue gives it away": "the clue gave the answer away", "clue copies the headline": "the clue copied the headline", "bad format": "it was not written in the right format" };
+const topicTag = t => el("span", "topic " + t, svg("i-" + t), TOPIC[t]);
+const words = (n, one, many) => `${n} ${n === 1 ? one : many || one + "s"}`;
+const has = (list, word, fan) => list.some(x => x[0] === word && x[1] === fan);
+const inTarget = n => n >= DATA.target[0] && n <= DATA.target[1];
+
+$("saved").textContent = `Replay of a saved run. News from ${DATA.first_day} to ${DATA.last_day}. Results file written on ${DATA.written}.`;
+
+/* Screens */
+const SCREENS = { how: "s1", watch: "s2", learned: "s3", worked: "s4" };
+function show(name) {
+  if (!SCREENS[name]) name = "how";
+  for (const [k, id] of Object.entries(SCREENS)) $(id).hidden = k !== name;
+  document.querySelectorAll("nav button").forEach(b => b.dataset.screen === name ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
+  if (name !== "watch") pause();
+  if (name !== "how") stopFlow();
+  if (location.hash !== "#" + name) history.replaceState(null, "", "#" + name);
+}
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => { show(b.dataset.screen); scrollTo(0, 0); });
+addEventListener("hashchange", () => show(location.hash.slice(1)));
+
+/* 1. How it works: one real word, followed through round 1 */
+const first = DATA.puzzles[0], round1 = DATA.rounds[0];
+const hero = first.words.find(w => first.leaked.some(x => x[0] === w.id)) || first.words[0];
+$("heroWord").textContent = hero.answer;
+function how(w, play) {
+  const a = play.attempts.find(a => a.word === w.id);
+  return !a ? "never reached it" : a.correct ? `solved it (says it came from ${WHY[a.why] || a.why})` : a.guess ? `guessed ${a.guess}, which was wrong` : "had no usable guess";
+}
+const list = items => el("ul", "", ...items.map(i => el("li", "", i)));
+const mixChanges = r => Object.keys({ ...r.before, ...r.after }).filter(k => (r.before[k] || 0) !== (r.after[k] || 0));
+const STEPS = [
+  ["News", "i-current_affairs", "The engine collects one day's real news in three topics: sports, entertainment and current affairs.",
+    () => [`From ${first.date}:`, el("p", "", topicTag(hero.topic), " ", link(hero.title, hero.url))]],
+  ["Creator", "s-creator", "An AI agent picks answers from the news and writes a clue for each one.",
+    () => [el("p", "", `Answer: ${hero.answer}`), el("p", "", `Clue: “${hero.clue}”`), el("p", "soft", KIND[hero.style] + ".")]],
+  ["Checks and grid", "s-checks", "Plain code, not AI, throws out words that break the rules and fits 8 of the rest into a 9 by 9 grid.",
+    () => { const bad = Object.entries(first.rejected); return [`${words(first.kept, "word")} passed the checks.`, bad.length ? list(bad.map(([k, n]) => `${n} rejected: ${REJECT[k] || k}`)) : " None were rejected."]; }],
+  ["3 AI fans", "s-fans", "A second AI agent plays the puzzle three times, each time as a different fan. It sees the clues and never the answers.",
+    () => [`${hero.answer}:`, list(first.plays.map(p => `${fanName(p.persona)} ${how(hero, p)}`))]],
+  ["What it learned", "s-learned", "The creator reads what each fan solved and missed, then writes short lessons for itself.",
+    () => round1.added.length ? ["A lesson it wrote after round 1:", el("blockquote", "", round1.added[0])] : ["It added no new lesson after round 1."]],
+  ["Next round", "s-next", "It plans a new mix of words, and everything starts again with another day's news.",
+    () => { const c = mixChanges(round1); return c.length ? ["Changes planned for round 2:", list(c.slice(0, 3).map(k => { const [t, s] = k.split("/"); return `${TOPIC[t]}, ${KIND[s].toLowerCase()}: ${round1.before[k] || 0} to ${round1.after[k] || 0} words`; }))] : ["The plan for round 2 stayed the same."]; }],
+];
+let flowAt = 0, flowTimer = 0;
+STEPS.forEach(([name, icon], i) => {
+  const b = el("button", "", el("span", "dot", svg(icon)), el("span", "name", name));
+  b.onclick = () => { stopFlow(); showStep(i); };
+  $("flow").append(el("li", "", b));
+});
+function showStep(i) {
+  flowAt = i;
+  [...$("flow").children].forEach((li, j) => { li.classList.toggle("passed", j <= i); li.firstChild.setAttribute("aria-pressed", j === i); });
+  const [name, , text, example] = STEPS[i];
+  $("stepPanel").replaceChildren(el("h3", "", name), el("p", "", text), el("div", "example", ...[].concat(example())));
+}
+function stopFlow() { clearInterval(flowTimer); flowTimer = 0; $("flowPlay").textContent = "Play the steps"; }
+function playFlow() {
+  if (flowTimer) return stopFlow();
+  showStep(0);
+  $("flowPlay").textContent = "Pause";
+  flowTimer = setInterval(() => { if (flowAt + 1 < STEPS.length) showStep(flowAt + 1); else stopFlow(); }, 5000);
+}
+$("flowPlay").onclick = playFlow;
+
+/* 2. Watch them play */
+let puzzle = first, step = 0, timer = 0, shown = 0, boards = [];
+DATA.puzzles.forEach((p, i) => $("pick").append(new Option(`${p.label}, news of ${p.date}`, i)));
+const longest = () => Math.max(...puzzle.plays.map(p => p.attempts.length));
+const numbers = () => Object.fromEntries(puzzle.words.map(w => [`${w.row},${w.col}`, parseInt(w.id)]));
+
+function build() {
+  const nums = numbers();
+  boards = puzzle.plays.map((play, n) => {
+    const topic = DATA.topics[play.persona], limit = DATA.limits[play.persona], cells = {}, grid = el("div", "grid");
+    puzzle.grid.forEach((line, r) => [...line].forEach((ch, c) => {
+      const key = `${r + 1},${c + 1}`, cell = el("div", ch === "#" ? "cell" : "cell on");
+      if (ch !== "#") { if (nums[key]) cell.append(el("small", "", String(nums[key]))); cell.append(el("span")); cells[key] = cell; }
+      grid.append(cell);
+    }));
+    grid.setAttribute("role", "img");
+    const b = { play, limit, cells, grid, turn: el("div", "turn"), pips: el("div", "pips"), misses: el("span"), meter: el("div", "meter"), solved: el("b"), end: el("div", "end"), chips: el("ul", "chips") };
+    for (let i = 0; i < 8; i++) b.meter.append(el("i"));
+    b.meter.append(el("span", "aim"), el("b", "", "target 5 or 6"));
+    for (let i = 0; i < limit; i++) b.pips.append(el("span", "pip"));
+    b.box = el("article", "panel" + (n === shown ? "" : " off"),
+      el("div", "who", svg("a-" + topic), el("div", "", el("h3", "", fanName(play.persona)), el("span", "soft", `Reads ${TOPIC[topic].toLowerCase()} in full. Gives up after ${limit} misses in a row.`))),
+      grid, b.turn, el("div", "row", b.misses, b.pips), el("div", "row", b.solved), b.meter, b.chips, b.end);
+    return b;
+  });
+  $("boards").replaceChildren(...boards.map(b => b.box));
+  $("tabs").replaceChildren(...puzzle.plays.map((p, n) => {
+    const t = el("button", "", svg("a-" + DATA.topics[p.persona]), TOPIC[DATA.topics[p.persona]]);
+    t.setAttribute("aria-pressed", n === shown);
+    t.onclick = () => { shown = n; boards.forEach((b, i) => b.box.classList.toggle("off", i !== n)); [...$("tabs").children].forEach((x, i) => x.setAttribute("aria-pressed", i === n)); };
+    return t;
+  }));
+}
+
+function draw(forward) {
+  const spoken = [];
+  for (const b of boards) {
+    const s = stateAt(puzzle, b.play, step, b.limit), a = s.last, fan = b.play.persona;
+    const fresh = a && step <= b.play.attempts.length, w = a && puzzle.words.find(w => w.id === a.word), now = fresh ? cellsOf(w) : [];
+    for (const [key, cell] of Object.entries(b.cells)) {
+      const n = now.indexOf(key), letter = s.letters[key] || "";
+      cell.lastChild.textContent = letter;
+      cell.className = "cell on" + (letter ? " won" : "") + (n >= 0 ? " now" + (a.correct ? "" : " bad") : "");
+      cell.style.setProperty("--n", Math.max(n, 0));
+      if (n >= 0 && forward && !calm.matches) { void cell.offsetWidth; cell.classList.add(a.correct ? "drop" : "shake"); }
+    }
+    b.grid.setAttribute("aria-label", `Crossword grid, ${s.solved} of 8 words filled in`);
+    if (!a) b.turn.replaceChildren(el("p", "soft", "Press Play to watch this fan's saved tries in order."));
+    else {
+      const leaked = a.correct && has(puzzle.leaked, a.word, fan), unfair = !a.correct && has(puzzle.unfair, a.word, fan);
+      const guess = a.correct ? `✓ ${a.guess}` : a.guess ? `✗ ${a.guess}` : "✗ No usable guess";
+      b.turn.replaceChildren(el("div", "",
+        el("div", "", topicTag(w.topic), " ", el("span", "soft", `${parseInt(w.id)} ${w.direction}, ${w.answer.length} letters`)),
+        el("div", "", w.clue),
+        el("div", "guess " + (a.correct ? "right" : "wrong"), guess),
+        a.guess ? el("div", "", `${Math.round(a.confidence)}% sure. Says it came from: ${WHY[a.why] || a.why}.`) : null,
+        el("div", "soft", "News story: ", link(w.title, w.url)),
+        leaked ? el("span", "mark leaked", el("b", "", "Leaked: "), "this fan had not read the article, but solved it anyway.") : null,
+        unfair ? el("span", "mark unfair", el("b", "", "Unfair: "), "this fan had read the full article, but still missed it.") : null));
+      if (fresh) spoken.push(`${fanName(fan)}: ${w.clue} ${a.correct ? "Right, " + a.guess : a.guess ? "Wrong, " + a.guess : "No usable guess"}.`);
+    }
+    b.misses.textContent = `Misses in a row: ${s.streak} of ${b.limit}`;
+    [...b.pips.children].forEach((p, i) => { p.className = "pip" + (i < s.streak ? " full" : ""); p.textContent = i < s.streak ? "×" : ""; });
+    b.solved.textContent = `${s.solved} of 8 words solved`;
+    [...b.meter.querySelectorAll("i")].forEach((m, i) => m.classList.toggle("full", i < s.solved));
+    b.end.replaceChildren();
+    if (s.done) {
+      const missed = puzzle.words.filter(w => !(s.result[w.id] || {}).correct).map(w => w.answer);
+      b.end.append(el("span", "badge" + (s.gaveUp ? " quit" : ""), s.gaveUp ? `Gave up after ${b.limit} misses in a row` : "Finished"),
+        el("div", "", `${inTarget(s.solved) ? "On target" : s.solved > DATA.target[1] ? "Too easy for this fan" : "Too hard for this fan"}.${missed.length ? " Not solved: " + missed.join(", ") + "." : ""}`));
+    }
+    b.chips.replaceChildren(...puzzle.words.map(w => {
+      const r = s.result[w.id], tag = r && (r.correct ? has(puzzle.leaked, w.id, fan) && " leaked" : has(puzzle.unfair, w.id, fan) && " unfair");
+      return el("li", r ? (r.correct ? "right" : "wrong") : "", w.id + (r ? (r.correct ? " ✓" : " ✗") : s.done ? " not reached" : "") + (tag || ""));
+    }));
+  }
+  const end = longest();
+  $("count").textContent = step ? `Try ${step} of ${end}` : "Ready";
+  $("back").disabled = $("restart").disabled = step === 0;
+  $("next").disabled = step >= end;
+  $("play").textContent = timer ? "Pause" : step >= end ? "Replay" : "Play";
+  if (!timer) $("say").textContent = spoken.join(" ");
+}
+function go(to) { const forward = to === step + 1; step = Math.max(0, Math.min(longest(), to)); draw(forward); }
+function pause() { clearTimeout(timer); timer = 0; if (boards.length) draw(false); }
+function tick() { go(step + 1); if (step >= longest()) pause(); else timer = setTimeout(tick, 2600 / $("speed").value); }
+function togglePlay() { if (timer) return pause(); if (step >= longest()) go(0); timer = 1; tick();
+  const at = $("tabs").offsetParent ? $("tabs") : $("boards");      // bring the boards into view if they are not
+  if (boards[shown].grid.getBoundingClientRect().bottom > innerHeight - 100) at.scrollIntoView({ behavior: calm.matches ? "auto" : "smooth" });
+}
+function choose(i) { clearTimeout(timer); timer = 0; puzzle = DATA.puzzles[i]; $("pick").value = i; step = 0; build(); draw(false); }
+$("pick").onchange = e => choose(+e.target.value);
+$("play").onclick = togglePlay;
+$("next").onclick = () => { pause(); go(step + 1); };
+$("back").onclick = () => { pause(); go(step - 1); };
+$("restart").onclick = () => { pause(); go(0); };
+addEventListener("keydown", e => {
+  if ($("s2").hidden || e.ctrlKey || e.metaKey || e.altKey || e.target.matches("select, input")) return;
+  if (e.key === " " && e.target.matches("button, a")) return;      // a focused button keeps its own space bar
+  const act = { " ": togglePlay, ArrowRight: () => $("next").onclick(), ArrowLeft: () => $("back").onclick(), Home: () => $("restart").onclick() }[e.key];
+  if (act) { e.preventDefault(); act(); }
+});
+
+/* 3. What it learned */
+function chart(fan) {
+  const NS = "http://www.w3.org/2000/svg", n = DATA.rounds.length, s = document.createElementNS(NS, "svg");
+  const x = i => 44 + i * (270 / Math.max(1, n - 1)), y = v => 190 - v * 21;
+  const add = (tag, at, text) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); if (text != null) e.textContent = text; s.append(e); };
+  s.setAttribute("viewBox", "0 0 340 226"); s.setAttribute("class", "plot"); s.setAttribute("role", "img");
+  const v = DATA.rounds.map(r => r.solved[fan]);
+  s.setAttribute("aria-label", `${fanName(fan)}: ` + v.map((a, i) => `round ${i + 1}, ${a} of 8`).join("; "));
+  add("rect", { x: 26, y: y(6.5), width: 306, height: 42, fill: "#ffe9a8" });
+  for (const t of [0, 2, 4, 6, 8]) { add("line", { x1: 26, x2: 332, y1: y(t), y2: y(t), stroke: "#dbe5d5" }); add("text", { x: 4, y: y(t) + 5 }, t); }
+  add("polyline", { points: v.map((a, i) => `${x(i)},${y(a)}`).join(" "), fill: "none", stroke: "#20301f", "stroke-width": 3 });
+  v.forEach((a, i) => {
+    add("circle", { cx: x(i), cy: y(a), r: 12, fill: `var(--${DATA.topics[fan]})`, stroke: "#20301f", "stroke-width": 2 });
+    add("text", { x: x(i), y: y(a) + 5, "text-anchor": "middle" }, a);
+    add("text", { x: x(i), y: 218, "text-anchor": "middle" }, i ? i + 1 : "Round 1");
+  });
+  return s;
+}
+$("charts").append(...FANS.map(f => el("div", "panel", topicTag(DATA.topics[f]), chart(f))));
+function showRound(i) {
+  const r = DATA.rounds[i], keys = Object.keys(KIND);
+  [...$("roundPick").children].forEach((b, j) => b.setAttribute("aria-pressed", j === i));
+  const head = el("tr", "", el("th", "", ""), ...["Headline, plain clue", "Headline, hinting clue", "Article, plain clue", "Article, hinting clue"].map(t => el("th", "", t)));
+  const body = Object.keys(TOPIC).map(t => el("tr", "", el("th", "", topicTag(t)), ...keys.map(k => {
+    const a = r.before[`${t}/${k}`] || 0, b = r.after[`${t}/${k}`] || 0;
+    return el("td", a === b ? "" : "changed", a === b ? String(a) : `${a} → ${b}`);
+  })));
+  const lessons = (title, items, none) => [el("h3", "", title), items.length ? el("ul", "lessons", ...items.map(x => el("li", "", x))) : el("p", "soft", none)];
+  $("roundPanel").replaceChildren(el("div", "two",
+    el("div", "panel", el("h3", "", `The word mix after round ${r.round}`),
+      el("p", "soft", "How many of the 8 words should be of each kind. Everyone sees headlines, so article words are harder for other fans. Changed numbers are in bold."),
+      el("table", "mix", el("thead", "", head), el("tbody", "", ...body))),
+    el("div", "panel", el("h3", "", "What the creator saw"), el("p", "soft", `Round ${r.round}, news of ${r.date}. In the AI's own words, which can be wrong.`),
+      el("blockquote", "", r.saw || "Nothing was saved."), el("p", "", "Scores: " + FANS.map(f => `${TOPIC[DATA.topics[f]].toLowerCase()} ${r.solved[f]}`).join(", ") + "."),
+      ...lessons("Lessons it added", r.added, "None this round."), ...lessons("Lessons it dropped", r.dropped, "None this round."))));
+}
+DATA.rounds.forEach((r, i) => { const b = el("button", "", `Round ${r.round}`); b.onclick = () => showRound(i); $("roundPick").append(b); });
+
+/* 4. Did it work? */
+(() => {
+  const { trained: t, untrained: u, days } = DATA.compare, rate = (x, k, of) => x[of] ? x[k] / x[of] : 0;
+  const hits = Math.sign(t.inside - u.inside), near = Math.sign(u.miss - t.miss);
+  $("verdict").textContent = hits + near > 0 ? "In this run, the trained creator did better." : hits + near < 0 ? "In this run, learning did not help. The untrained creator did better." : hits ? "In this run, the result is mixed." : "In this run, both creators did equally well.";
+  $("small").textContent = `This compares only ${t.scores} scores from ${words(days.length, "day")}. That is a small sample, so the difference could be luck.`;
+  const box = (title, note, rows) => el("div", "panel", el("h3", "", title), el("div", "soft", note), ...rows.map(([name, cls, label, part]) => {
+    const bar = el("i", cls); bar.style.width = Math.min(100, part * 100) + "%";
+    return el("div", "line", el("div", "", `${name}: `, el("b", "", label)), el("div", "track", bar));
+  }));
+  const pair = f => [["Trained", "trained", ...f(t)], ["Untrained", "untrained", ...f(u)]], top = Math.max(t.miss, u.miss, 1);
+  $("versus").append(
+    box("Scores on target", "Fans who solved 5 or 6 words. Higher is better.", pair(x => [`${x.inside} of ${x.scores}`, rate(x, "inside", "scores")])),
+    box("Average miss", "How many words away from the target. Lower is better.", pair(x => [x.miss.toFixed(2), x.miss / top])),
+    box("Leaked words", "Article words solved by fans who had not read them. Lower is better.", pair(x => [`${x.leaked} of ${x.leak_chances}`, rate(x, "leaked", "leak_chances")])),
+    box("Unfair words", "Words missed by the fan who had read the article. Lower is better.", pair(x => [`${x.unfair} of ${x.unfair_chances}`, rate(x, "unfair", "unfair_chances")])));
+  const cell = s => el("td", "", s.map(n => n + (inTarget(n) ? " ✓" : "")).join(" / "));
+  $("days").append(el("p", "soft", "In the order sports / entertainment / current affairs. A tick means on target."),
+    el("table", "", el("thead", "", el("tr", "", el("th", "", "News day"), el("th", "", "Trained"), el("th", "", "Untrained"))),
+      el("tbody", "", ...days.map(d => el("tr", "", el("th", "", d.date), cell(d.trained), cell(d.untrained))))));
+})();
+
+showStep(0); choose(0); showRound(0); show(location.hash.slice(1));
+if (!calm.matches && !$("s1").hidden) playFlow();
+</script>
+</body>
+</html>

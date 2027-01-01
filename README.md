@@ -5,6 +5,8 @@ personas. After each puzzle the creator reads how they played and updates itself
 
 Play the final puzzles: https://kbsanchai.github.io/news-crossword-game/ (the game's code: https://github.com/KBSanchai/news-crossword-game)
 
+Watch a replay of a saved run, with the three AI fans playing side by side: https://kbsanchai.github.io/news-crossword-engine/
+
 **Status, 1 January 2027:** the puzzles, log and comparison here come from a practice run with an older version of this code, before leaks
 and unfair clues were counted and before the editor checked facts against whole articles. The final run is on 2 January 2027 and will
 replace them.
@@ -24,6 +26,8 @@ python run.py final                   # 3 unseen days
 python run.py compare --extra 4       # trained and untrained creators on 7 unseen days
 python check_puzzle.py final/final-1.json final/final-2.json final/final-3.json
 python preview.py final/final-1.json  # playable page
+python visualize.py                   # rebuilds the replay page, docs/index.html
+python tests/test_visualize.py        # checks the replay against the saved files, needs Node
 ```
 
 If a quota runs out, run the same command again. Finished calls are cached in `runs/cache`. Delete that folder for a fresh run.
@@ -62,3 +66,4 @@ is fixed, and its fingerprint is in the log. It gets one try per word, surest fi
 | `engine/player.py` | personas and referee |
 | `engine/grid.py` | grid search |
 | `engine/news.py`, `engine/llm.py` | news and model calls |
+| `visualize.py`, `visualize_page.html` | replay page, made only from saved files, no AI or news calls |
