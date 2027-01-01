@@ -1,0 +1,321 @@
+{
+  "puzzle": {
+    "puzzle_id": "final-3",
+    "news_date": "2026-12-31",
+    "grid": [
+      "##GABRIEL",
+      "####E#R#O",
+      "##VILLA#N",
+      "#H##F#N#D",
+      "#A#BALI#O",
+      "#R##S#A#N",
+      "BRIXTON##",
+      "#I#######",
+      "#S#######"
+    ],
+    "words": [
+      {
+        "answer": "GABRIEL",
+        "clue": "Teenage forward who departed Old Trafford for the Spanish capital.",
+        "topic": "sports",
+        "article": 5,
+        "style": "headline_direct",
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 3
+      },
+      {
+        "answer": "BELFAST",
+        "clue": "Northern Irish city where a music writer catches buses and finds solace in hospital wards.",
+        "topic": "entertainment",
+        "article": 9,
+        "style": "article_direct",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 5
+      },
+      {
+        "answer": "IRANIAN",
+        "clue": "Pegah Ahangarani directs a powerfully personal documentary about her homeland's troubled history.",
+        "topic": "entertainment",
+        "article": 13,
+        "style": "headline_direct",
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 7
+      },
+      {
+        "answer": "LONDON",
+        "clue": "Huế City was recreated inside an abandoned gasworks in the eastern part of this British capital.",
+        "topic": "entertainment",
+        "article": 8,
+        "style": "article_direct",
+        "id": "4D",
+        "direction": "down",
+        "row": 1,
+        "col": 9
+      },
+      {
+        "answer": "VILLA",
+        "clue": "Midlands club challenging a defender's dismissal following a fixture against the Reds.",
+        "topic": "sports",
+        "article": 7,
+        "style": "headline_direct",
+        "id": "5A",
+        "direction": "across",
+        "row": 3,
+        "col": 3
+      },
+      {
+        "answer": "HARRIS",
+        "clue": "Octogenarian Derek who successfully fought to save his Norfolk village's payphone.",
+        "topic": "current_affairs",
+        "article": 17,
+        "style": "article_hint",
+        "id": "6D",
+        "direction": "down",
+        "row": 4,
+        "col": 2
+      },
+      {
+        "answer": "BALI",
+        "clue": "Indonesian resort island that hosted ICC board meetings regarding sliding broadcast values.",
+        "topic": "sports",
+        "article": 6,
+        "style": "article_direct",
+        "id": "7A",
+        "direction": "across",
+        "row": 5,
+        "col": 4
+      },
+      {
+        "answer": "BRIXTON",
+        "clue": "South London district where an educational institution improved lunches and grades.",
+        "topic": "current_affairs",
+        "article": 23,
+        "style": "article_direct",
+        "id": "8A",
+        "direction": "across",
+        "row": 7,
+        "col": 1
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GABRIEL",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "5A",
+          "guess": "VILLA",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "BALI",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "IRANIAN",
+          "correct": true,
+          "confidence": 80.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "LONDON",
+          "correct": true,
+          "confidence": 40.0,
+          "why": "general"
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "6D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "8A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GABRIEL",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "2D",
+          "guess": "BELFAST",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "IRANIAN",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "4D",
+          "guess": "LONDON",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "5A",
+          "guess": "VILLA",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "BALI",
+          "correct": true,
+          "confidence": 70.0,
+          "why": "general"
+        },
+        {
+          "word": "8A",
+          "guess": "BRIXTON",
+          "correct": true,
+          "confidence": 70.0,
+          "why": "general"
+        },
+        {
+          "word": "6D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GABRIEL",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "5A",
+          "guess": "ASTON",
+          "correct": false,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "8A",
+          "guess": "BRIXTON",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "6D",
+          "guess": "HARRIS",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "IRANIAN",
+          "correct": true,
+          "confidence": 40.0,
+          "why": "letters"
+        },
+        {
+          "word": "7A",
+          "guess": "BALI",
+          "correct": true,
+          "confidence": 30.0,
+          "why": "general"
+        },
+        {
+          "word": "2D",
+          "guess": "BELFAST",
+          "correct": true,
+          "confidence": 30.0,
+          "why": "letters"
+        },
+        {
+          "word": "4D",
+          "guess": "LONDON",
+          "correct": true,
+          "confidence": 80.0,
+          "why": "general"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/article_direct": 2,
+      "entertainment/article_direct": 2,
+      "sports/article_direct": 1,
+      "sports/headline_direct": 3
+    },
+    "recipe_used": {
+      "current_affairs/article_direct": 1,
+      "current_affairs/article_hint": 1,
+      "entertainment/article_direct": 2,
+      "entertainment/headline_direct": 1,
+      "sports/article_direct": 1,
+      "sports/headline_direct": 2
+    },
+    "candidates": 48,
+    "rejected_by_code": {
+      "bad answer or style": 3,
+      "not in its article": 3
+    },
+    "clues_edited": 5,
+    "expected_hit_chance": 0.62
+  }
+}

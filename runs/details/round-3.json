@@ -1,0 +1,327 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-3",
+    "news_date": "2026-12-26",
+    "grid": [
+      "#########",
+      "##P#A####",
+      "##HARJO#K",
+      "##I#T#D#O",
+      "WILDE#U#K",
+      "##P#T#D#T",
+      "###BAVUMA",
+      "########I",
+      "##BRISTOL"
+    ],
+    "words": [
+      {
+        "answer": "PHILP",
+        "clue": "Politician who sailed a fishing vessel near a French naval vessel.",
+        "topic": "current_affairs",
+        "article": 16,
+        "style": "article_direct",
+        "id": "1D",
+        "direction": "down",
+        "row": 2,
+        "col": 3
+      },
+      {
+        "answer": "ARTETA",
+        "clue": "Manager favoring high-scoring thrills over clean sheets.",
+        "topic": "sports",
+        "article": 1,
+        "style": "headline_hint",
+        "id": "2D",
+        "direction": "down",
+        "row": 2,
+        "col": 5
+      },
+      {
+        "answer": "HARJO",
+        "clue": "Creator behind Reservation Dogs and The Lowdown.",
+        "topic": "entertainment",
+        "article": 13,
+        "style": "article_direct",
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 3
+      },
+      {
+        "answer": "ODUDU",
+        "clue": "Reality TV participant who discussed her grueling jungle ordeal.",
+        "topic": "entertainment",
+        "article": 15,
+        "style": "headline_direct",
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 7
+      },
+      {
+        "answer": "KOKTAIL",
+        "clue": "Runner-up in the King George VI Chase.",
+        "topic": "sports",
+        "article": 4,
+        "style": "article_hint",
+        "id": "5D",
+        "direction": "down",
+        "row": 3,
+        "col": 9
+      },
+      {
+        "answer": "WILDE",
+        "clue": "Performer in a relationship comedy with Seth Rogen.",
+        "topic": "entertainment",
+        "article": 8,
+        "style": "article_hint",
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "answer": "BAVUMA",
+        "clue": "Proteas skipper who anchored the innings against England.",
+        "topic": "sports",
+        "article": 2,
+        "style": "headline_direct",
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 4
+      },
+      {
+        "answer": "BRISTOL",
+        "clue": "European hub for ketamine according to sewer analysis.",
+        "topic": "current_affairs",
+        "article": 17,
+        "style": "article_direct",
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 3
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ARTETA",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "BAVUMA",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "4D",
+          "guess": "ODUDU",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "5D",
+          "guess": "KOKTAIL",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "3A",
+          "guess": "HARJO",
+          "correct": true,
+          "confidence": 10.0,
+          "why": "general"
+        },
+        {
+          "word": "1D",
+          "guess": "AHOYS",
+          "correct": false,
+          "confidence": 0.0,
+          "why": ""
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "8A",
+          "guess": "BERLINL",
+          "correct": false,
+          "confidence": 0.0,
+          "why": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "HARJO",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "4D",
+          "guess": "ODUDU",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "BAVUMA",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "WILDE",
+          "correct": true,
+          "confidence": 85.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "ARTETA",
+          "correct": true,
+          "confidence": 80.0,
+          "why": "headline"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "5D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "8A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PHILP",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "ARTETA",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "ODUDU",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "BAVUMA",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "8A",
+          "guess": "BRISTOL",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3A",
+          "guess": "HARJO",
+          "correct": true,
+          "confidence": 80.0,
+          "why": "general"
+        },
+        {
+          "word": "5D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_direct": 1,
+      "entertainment/headline_hint": 1,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 1,
+      "sports/headline_hint": 1
+    },
+    "recipe_used": {
+      "current_affairs/article_direct": 2,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_direct": 1,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 1,
+      "sports/headline_hint": 1
+    },
+    "candidates": 38,
+    "rejected_by_code": {
+      "bad answer or style": 7,
+      "clue copies the headline": 4,
+      "not in its article": 3
+    },
+    "clues_edited": 8,
+    "expected_hit_chance": 0.56
+  }
+}

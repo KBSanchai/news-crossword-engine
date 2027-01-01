@@ -1,0 +1,323 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-5",
+    "news_date": "2026-12-28",
+    "grid": [
+      "#SAMIH###",
+      "###E##F##",
+      "BRIGHTON#",
+      "###A##R##",
+      "#LESTAT#O",
+      "###P##R#C",
+      "BAYER#E#E",
+      "###E##S#A",
+      "###DOWSON"
+    ],
+    "words": [
+      {
+        "answer": "SAMIH",
+        "clue": "Marine mammal known by the scientist for underwater guidance.",
+        "topic": "entertainment",
+        "article": 10,
+        "style": "article_hint",
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 2
+      },
+      {
+        "answer": "MEGASPEED",
+        "clue": "Organization accused of illicitly moving advanced processors.",
+        "topic": "current_affairs",
+        "article": 18,
+        "style": "headline_direct",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 4
+      },
+      {
+        "answer": "FORTRESS",
+        "clue": "Investment company that acquired the struggling retail chain.",
+        "topic": "current_affairs",
+        "article": 17,
+        "style": "article_direct",
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 7
+      },
+      {
+        "answer": "BRIGHTON",
+        "clue": "Club that handed Fulham a heavy defeat on Boxing Day.",
+        "topic": "sports",
+        "article": 1,
+        "style": "article_direct",
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 1
+      },
+      {
+        "answer": "LESTAT",
+        "clue": "Blood-drinking character portrayed as a glamorous rock star.",
+        "topic": "entertainment",
+        "article": 13,
+        "style": "article_direct",
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 2
+      },
+      {
+        "answer": "OCEAN",
+        "clue": "Singer surprising fans with holiday sorrow after a long absence.",
+        "topic": "entertainment",
+        "article": 12,
+        "style": "headline_hint",
+        "id": "6D",
+        "direction": "down",
+        "row": 5,
+        "col": 9
+      },
+      {
+        "answer": "BAYER",
+        "clue": "Pharmaceutical business restarting its complimentary access program.",
+        "topic": "current_affairs",
+        "article": 20,
+        "style": "headline_direct",
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 1
+      },
+      {
+        "answer": "DOWSON",
+        "clue": "Rugby leader at Northampton who described a teenager as unflappable.",
+        "topic": "sports",
+        "article": 0,
+        "style": "article_direct",
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 4
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MEGASPEED",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "4A",
+          "guess": "BRIGHTON",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "BAYER",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "8A",
+          "guess": "DOWSON",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "6D",
+          "guess": "OCEAN",
+          "correct": true,
+          "confidence": 85.0,
+          "why": "headline"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "5A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MEGASPEED",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "5A",
+          "guess": "LESTAT",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "6D",
+          "guess": "OCEAN",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "BAYER",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "1A",
+          "guess": "CAMEL",
+          "correct": false,
+          "confidence": 0.0,
+          "why": ""
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "4A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "8A",
+          "guess": "DOWDEN",
+          "correct": false,
+          "confidence": 0.0,
+          "why": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MEGASPEED",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "FORTRESS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "BAYER",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "6D",
+          "guess": "OCEAN",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        },
+        {
+          "word": "4A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        },
+        {
+          "word": "5A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        },
+        {
+          "word": "8A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/article_direct": 2,
+      "current_affairs/headline_direct": 1,
+      "entertainment/article_direct": 2,
+      "sports/article_direct": 2,
+      "sports/headline_direct": 1
+    },
+    "recipe_used": {
+      "current_affairs/article_direct": 1,
+      "current_affairs/headline_direct": 2,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_hint": 1,
+      "sports/article_direct": 2
+    },
+    "candidates": 40,
+    "rejected_by_code": {
+      "clue copies the headline": 5,
+      "bad answer or style": 7,
+      "not in its article": 1
+    },
+    "clues_edited": 8,
+    "expected_hit_chance": 0.59
+  }
+}

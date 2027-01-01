@@ -1,0 +1,326 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-1",
+    "news_date": "2026-12-24",
+    "grid": [
+      "#T##S##B#",
+      "#ARCHIVES",
+      "#L##A##R#",
+      "#I#CHORE#",
+      "#B#A###T#",
+      "SANTA####",
+      "#N##M####",
+      "####E####",
+      "####X####"
+    ],
+    "words": [
+      {
+        "answer": "TALIBAN",
+        "clue": "Regulator-flagged group controlling the board backing the new tournament",
+        "topic": "sports",
+        "article": 4,
+        "style": "article_direct",
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2
+      },
+      {
+        "answer": "SHAH",
+        "clue": "Bollywood icon sparking fan frenzy across India upon his return",
+        "topic": "entertainment",
+        "article": 14,
+        "style": "headline_hint",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 5
+      },
+      {
+        "answer": "BERET",
+        "clue": "Distinctive scarlet headwear recalled from an arrival years ago",
+        "topic": "entertainment",
+        "article": 13,
+        "style": "article_hint",
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 8
+      },
+      {
+        "answer": "ARCHIVES",
+        "clue": "AI scrapers threaten public access to British heritage collections.",
+        "topic": "current_affairs",
+        "article": 18,
+        "style": "headline_direct",
+        "id": "4A",
+        "direction": "across",
+        "row": 2,
+        "col": 2
+      },
+      {
+        "answer": "CHORE",
+        "clue": "Reviewer found viewing this final run quite a slog.",
+        "topic": "entertainment",
+        "article": 15,
+        "style": "headline_hint",
+        "id": "5A",
+        "direction": "across",
+        "row": 4,
+        "col": 4
+      },
+      {
+        "answer": "CAT",
+        "clue": "Feline creature portrayed by Sarah Hadland during a theatrical piece",
+        "topic": "entertainment",
+        "article": 10,
+        "style": "article_direct",
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 4
+      },
+      {
+        "answer": "SANTA",
+        "clue": "Year-end market surge pushes British shares near a record peak",
+        "topic": "current_affairs",
+        "article": 23,
+        "style": "headline_direct",
+        "id": "6A",
+        "direction": "across",
+        "row": 6,
+        "col": 1
+      },
+      {
+        "answer": "AMEX",
+        "clue": "South Coast football ground featuring a roof mirroring rolling hills",
+        "topic": "sports",
+        "article": 7,
+        "style": "article_hint",
+        "id": "7D",
+        "direction": "down",
+        "row": 6,
+        "col": 5
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TALIBAN",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "KHAN",
+          "correct": false,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "5A",
+          "guess": "CHORE",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "RALLY",
+          "correct": false,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "7D",
+          "guess": "AMEX",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "BERET",
+          "correct": true,
+          "confidence": 40.0,
+          "why": "letters"
+        },
+        {
+          "word": "5D",
+          "guess": "CAT",
+          "correct": true,
+          "confidence": 60.0,
+          "why": "general"
+        },
+        {
+          "word": "4A",
+          "guess": "ARCHIVES",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "KHAN",
+          "correct": false,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "5A",
+          "guess": "CHORE",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "BERET",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "4A",
+          "guess": "ARCHIVES",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "5D",
+          "guess": "CAT",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "7D",
+          "guess": "AMEX",
+          "correct": true,
+          "confidence": 85.0,
+          "why": "general"
+        },
+        {
+          "word": "6A",
+          "guess": "SANTA",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "1D",
+          "guess": "FARADAY",
+          "correct": false,
+          "confidence": 20.0,
+          "why": "letters"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "KHAN",
+          "correct": false,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "5A",
+          "guess": "CHORE",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "SANTA",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "4A",
+          "guess": "ARCHIVES",
+          "correct": true,
+          "confidence": 80.0,
+          "why": "article"
+        },
+        {
+          "word": "5D",
+          "guess": "CAT",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "letters"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "7D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/headline_direct": 1,
+      "current_affairs/headline_hint": 1,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_hint": 1,
+      "sports/article_direct": 1,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 1
+    },
+    "recipe_used": {
+      "current_affairs/headline_direct": 2,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_hint": 2,
+      "sports/article_direct": 1,
+      "sports/article_hint": 1
+    },
+    "candidates": 42,
+    "rejected_by_code": {
+      "bad answer or style": 4,
+      "not in its article": 6,
+      "clue copies the headline": 7
+    },
+    "clues_edited": 8,
+    "expected_hit_chance": 0.33
+  }
+}

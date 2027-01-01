@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "untrained-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##W##B###",
+    "#DOWMAN##",
+    "H#M##C###",
+    "A#BARKLEY",
+    "V#A##R###",
+    "ANTHROPIC",
+    "N####O###",
+    "A#DOOM###",
+    "#####SKIN"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "WOMBAT",
+      "clue": "Surgeon Colin's preserved marsupial exhibit",
+      "topic": "entertainment",
+      "source": {
+        "title": "A book bound in human skin and a dog that convicted a killer: tell us about Australia’s strangest museum exhibits",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/a-book-bound-in-human-skin-and-a-dog-that-convicted-a-killer-tell-us-about-australias-strangest-museum-exhibits",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "BACKROOMS",
+      "clue": "Liminal-spaces horror project by Kane Parsons",
+      "topic": "entertainment",
+      "source": {
+        "title": "Why 2026 was the best year for gamer cinema yet",
+        "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "DOWMAN",
+      "clue": "Arsenal's rising youngster nearing seventeen",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+        "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "HAVANA",
+      "clue": "Capital targeted by recent American missile attacks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "BARKLEY",
+      "clue": "Analyst who dubbed Davis 'Street Clothes'",
+      "topic": "sports",
+      "source": {
+        "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "ANTHROPIC",
+      "clue": "Firm that disabled its Umber Finch scanning tool",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "DOOM",
+      "clue": "2005 movie starring Dwayne Johnson based on a franchise",
+      "topic": "entertainment",
+      "source": {
+        "title": "Why 2026 was the best year for gamer cinema yet",
+        "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "SKIN",
+      "clue": "Unique binding material used on a 1599 religious tome",
+      "topic": "entertainment",
+      "source": {
+        "title": "A book bound in human skin and a dog that convicted a killer: tell us about Australia’s strangest museum exhibits",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/a-book-bound-in-human-skin-and-a-dog-that-convicted-a-killer-tell-us-about-australias-strangest-museum-exhibits",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "DOWMAN"
+        },
+        {
+          "word": "5A",
+          "guess": "BARKLEY"
+        },
+        {
+          "word": "6A",
+          "guess": "ANTHROPIC"
+        },
+        {
+          "word": "8A",
+          "guess": "SKIN"
+        },
+        {
+          "word": "4D",
+          "guess": "HAVANA"
+        },
+        {
+          "word": "1D",
+          "guess": "WOMBAT"
+        },
+        {
+          "word": "2D",
+          "guess": "BACKROOMS"
+        },
+        {
+          "word": "7A",
+          "guess": "DOOM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "WOMBAT"
+        },
+        {
+          "word": "2D",
+          "guess": "BACKROOMS"
+        },
+        {
+          "word": "3A",
+          "guess": "DOWMAN"
+        },
+        {
+          "word": "6A",
+          "guess": "ANTHROPIC"
+        },
+        {
+          "word": "7A",
+          "guess": "DOOM"
+        },
+        {
+          "word": "8A",
+          "guess": "SKIN"
+        },
+        {
+          "word": "4D",
+          "guess": "HAVANA"
+        },
+        {
+          "word": "5A",
+          "guess": "BARKLEY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "DOWMAN"
+        },
+        {
+          "word": "4D",
+          "guess": "HAVANA"
+        },
+        {
+          "word": "6A",
+          "guess": "ANTHROPIC"
+        },
+        {
+          "word": "8A",
+          "guess": "SKIN"
+        },
+        {
+          "word": "2D",
+          "guess": "BACKROOMS"
+        },
+        {
+          "word": "7A",
+          "guess": "DOOM"
+        },
+        {
+          "word": "1D",
+          "guess": "WOMBAT"
+        },
+        {
+          "word": "5A",
+          "guess": "BARKLEY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

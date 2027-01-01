@@ -1,0 +1,321 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-2",
+    "news_date": "2026-12-25",
+    "grid": [
+      "G#L#LORDS",
+      "E#I#A#O#A",
+      "O#V#U#N#V",
+      "R#E#S#A#I",
+      "GERMANY#L",
+      "E#P#N###L",
+      "##O#N###S",
+      "##OPENAI#",
+      "##L######"
+    ],
+    "words": [
+      {
+        "answer": "GEORGE",
+        "clue": "Wham star remembered on his death's tenth anniversary",
+        "topic": "entertainment",
+        "article": 8,
+        "style": "article_hint",
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 1
+      },
+      {
+        "answer": "LIVERPOOL",
+        "clue": "Hometown of the correspondent wishing to abolish the upper chamber",
+        "topic": "current_affairs",
+        "article": 16,
+        "style": "headline_direct",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 3
+      },
+      {
+        "answer": "LORDS",
+        "clue": "Chamber targeted for replacement in the opinion piece",
+        "topic": "current_affairs",
+        "article": 16,
+        "style": "headline_direct",
+        "id": "3A",
+        "direction": "across",
+        "row": 1,
+        "col": 5
+      },
+      {
+        "answer": "LAUSANNE",
+        "clue": "Swiss team sharing relegation worries with Old Trafford backers",
+        "topic": "sports",
+        "article": 3,
+        "style": "headline_direct",
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 5
+      },
+      {
+        "answer": "RONAY",
+        "clue": "Columnist pondering sport's vital role during a scary period",
+        "topic": "sports",
+        "article": 0,
+        "style": "headline_direct",
+        "id": "4D",
+        "direction": "down",
+        "row": 1,
+        "col": 7
+      },
+      {
+        "answer": "SAVILLS",
+        "clue": "Property firm predicting a decrease in housing values",
+        "topic": "current_affairs",
+        "article": 17,
+        "style": "article_hint",
+        "id": "5D",
+        "direction": "down",
+        "row": 1,
+        "col": 9
+      },
+      {
+        "answer": "GERMANY",
+        "clue": "Foreign power named in the grim wireless bulletin",
+        "topic": "entertainment",
+        "article": 11,
+        "style": "article_direct",
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "answer": "OPENAI",
+        "clue": "Firm behind the erratic system that surprised its makers",
+        "topic": "current_affairs",
+        "article": 18,
+        "style": "headline_direct",
+        "id": "7A",
+        "direction": "across",
+        "row": 8,
+        "col": 3
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "LAUSANNE",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "3A",
+          "guess": "LORDS",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "RONAY",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "OPENAI",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "5D",
+          "guess": "SAVILLS",
+          "correct": true,
+          "confidence": 75.0,
+          "why": "headline"
+        },
+        {
+          "word": "1D",
+          "guess": "GEORGE",
+          "correct": true,
+          "confidence": 70.0,
+          "why": "general"
+        },
+        {
+          "word": "6A",
+          "guess": "GERMANY",
+          "correct": true,
+          "confidence": 50.0,
+          "why": "letters"
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "LORDS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "3D",
+          "guess": "LAUSANNE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "GERMANY",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "OPENAI",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "1D",
+          "guess": "GEORGE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "4D",
+          "guess": "RONAY",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "5D",
+          "guess": "SAVILLS",
+          "correct": true,
+          "confidence": 70.0,
+          "why": "general"
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "LORDS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "LAUSANNE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "RONAY",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "5D",
+          "guess": "SAVILLS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "OPENAI",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "1D",
+          "guess": "GEORGE",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "general"
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "6A",
+          "guess": "GERMANY",
+          "correct": true,
+          "confidence": 0.0,
+          "why": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/headline_direct": 3,
+      "entertainment/article_direct": 1,
+      "entertainment/headline_direct": 1,
+      "sports/headline_direct": 3
+    },
+    "recipe_used": {
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 3,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 1,
+      "sports/headline_direct": 2
+    },
+    "candidates": 42,
+    "rejected_by_code": {
+      "clue copies the headline": 5,
+      "bad answer or style": 6,
+      "not in its article": 2
+    },
+    "clues_edited": 8,
+    "expected_hit_chance": 0.55
+  }
+}

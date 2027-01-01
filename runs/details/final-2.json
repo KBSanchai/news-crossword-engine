@@ -1,0 +1,322 @@
+{
+  "puzzle": {
+    "puzzle_id": "final-2",
+    "news_date": "2026-12-30",
+    "grid": [
+      "E########",
+      "FARAGE###",
+      "I#A##D###",
+      "R#S##W##C",
+      "A#H##A##O",
+      "##FLORIDA",
+      "##O##D##T",
+      "##R###VUE",
+      "MADLEY##S"
+    ],
+    "words": [
+      {
+        "answer": "EFIRA",
+        "clue": "Actor discussing her insecurity and language studies.",
+        "topic": "entertainment",
+        "article": 8,
+        "style": "headline_direct",
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 1
+      },
+      {
+        "answer": "FARAGE",
+        "clue": "Reform politician criticized alongside Badenoch over Cuba silence.",
+        "topic": "current_affairs",
+        "article": 16,
+        "style": "headline_direct",
+        "id": "2A",
+        "direction": "across",
+        "row": 2,
+        "col": 1
+      },
+      {
+        "answer": "RASHFORD",
+        "clue": "Forward praised by his teammate for playing with happiness.",
+        "topic": "sports",
+        "article": 1,
+        "style": "headline_direct",
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 3
+      },
+      {
+        "answer": "EDWARD",
+        "clue": "Actor starring alongside Cruz in a crisis-couple film.",
+        "topic": "entertainment",
+        "article": 14,
+        "style": "article_direct",
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 6
+      },
+      {
+        "answer": "COATES",
+        "clue": "Gambling billionaire whose huge pay package extended her massive fortune.",
+        "topic": "current_affairs",
+        "article": 23,
+        "style": "article_direct",
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 9
+      },
+      {
+        "answer": "FLORIDA",
+        "clue": "Sunshine state location of a record-breaking multi-million dollar coastal mansion.",
+        "topic": "current_affairs",
+        "article": 23,
+        "style": "article_direct",
+        "id": "6A",
+        "direction": "across",
+        "row": 6,
+        "col": 3
+      },
+      {
+        "answer": "VUE",
+        "clue": "European picture-house operator whose boss reflected on tough post-lockdown restructuring.",
+        "topic": "entertainment",
+        "article": 11,
+        "style": "article_direct",
+        "id": "7A",
+        "direction": "across",
+        "row": 8,
+        "col": 7
+      },
+      {
+        "answer": "MADLEY",
+        "clue": "Match official who awarded a penalty and later dismissed Mings.",
+        "topic": "sports",
+        "article": 3,
+        "style": "article_direct",
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 1
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "FARAGE",
+          "correct": true,
+          "confidence": 95.0,
+          "why": ""
+        },
+        {
+          "word": "8A",
+          "guess": "MADLEY",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "RASHFORD",
+          "correct": true,
+          "confidence": 80.0,
+          "why": ""
+        },
+        {
+          "word": "1D",
+          "guess": "EFIRA",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "5D",
+          "guess": "COATES",
+          "correct": true,
+          "confidence": 30.0,
+          "why": "general"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "EFIRA",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "2A",
+          "guess": "FARAGE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "3D",
+          "guess": "RASHFORD",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "VUE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "4D",
+          "guess": "EDWARD",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "6A",
+          "guess": "FLORIDA",
+          "correct": true,
+          "confidence": 10.0,
+          "why": "general"
+        },
+        {
+          "word": "5D",
+          "guess": "COATES",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "8A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "letters"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "FARAGE",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "5D",
+          "guess": "COATES",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "RASHFORD",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "FLORIDA",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "1D",
+          "guess": "EFIRA",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "8A",
+          "guess": "MADLEY",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "general"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/article_direct": 2,
+      "entertainment/article_direct": 2,
+      "sports/article_direct": 1,
+      "sports/headline_direct": 3
+    },
+    "recipe_used": {
+      "current_affairs/article_direct": 2,
+      "current_affairs/headline_direct": 1,
+      "entertainment/article_direct": 2,
+      "entertainment/headline_direct": 1,
+      "sports/article_direct": 1,
+      "sports/headline_direct": 1
+    },
+    "candidates": 43,
+    "rejected_by_code": {
+      "clue copies the headline": 3,
+      "bad answer or style": 4,
+      "not in its article": 3
+    },
+    "clues_edited": 8,
+    "expected_hit_chance": 0.62
+  }
+}

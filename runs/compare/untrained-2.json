@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "untrained-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#BADENOCH",
+    "#A###E###",
+    "KRAFTWERK",
+    "#C###C#O#",
+    "#EFIRA#B#",
+    "#L###S#O#",
+    "COVENT#T#",
+    "#N###L###",
+    "CARLSEN##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "BADENOCH",
+      "clue": "UK opposition figure mum on US Caribbean assault",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+        "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "BARCELONA",
+      "clue": "Catalan side where an English forward spent a temporary spell",
+      "topic": "sports",
+      "source": {
+        "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "NEWCASTLE",
+      "clue": "Northern racing venue where a teenage jockey shattered a long-standing record",
+      "topic": "sports",
+      "source": {
+        "title": "Billy Loughnane blasts past AP McCoy’s riding record with four-timer at Newcastle",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "KRAFTWERK",
+      "clue": "German synthesizer pioneers linked to a 1975 Scottish gig memory",
+      "topic": "entertainment",
+      "source": {
+        "title": "Cosmic rockin' around the Christmas tree | Brief letters",
+        "url": "https://www.theguardian.com/music/2026/dec/30/cosmic-rockin-around-the-christmas-tree",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "ROBOT",
+      "clue": "Automated performer that struck a theme park youngster in viral AI imagery",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "EFIRA",
+      "clue": "French-Belgian film star discusses intimate sequences and language learning",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "COVENT",
+      "clue": "Central London area hosting an immersive Highland castle attraction",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "CARLSEN",
+      "clue": "Top-ranked chess grandmaster who claimed victory in a Turkish blitz tournament",
+      "topic": "sports",
+      "source": {
+        "title": "British chess prodigy Bodhana Sivanandan, 11, breaks new ground at world final",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/bodhana-sivanandan-british-chess-prodigy-world-blitz-final",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BADENOCH"
+        },
+        {
+          "word": "1D",
+          "guess": "BARCELONA"
+        },
+        {
+          "word": "2D",
+          "guess": "NEWCASTLE"
+        },
+        {
+          "word": "4D",
+          "guess": "ROBOT"
+        },
+        {
+          "word": "5A",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NEWCASTLE"
+        },
+        {
+          "word": "4D",
+          "guess": "ROBOT"
+        },
+        {
+          "word": "5A",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "1A",
+          "guess": "BADENOCH"
+        },
+        {
+          "word": "3A",
+          "guess": "KRAFTWERK"
+        },
+        {
+          "word": "6A",
+          "guess": "COVENT"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BADENOCH"
+        },
+        {
+          "word": "2D",
+          "guess": "NEWCASTLE"
+        },
+        {
+          "word": "4D",
+          "guess": "ROBOT"
+        },
+        {
+          "word": "5A",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "7A",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "1D",
+          "guess": "BARCELONA"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "untrained-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "##J######",
+    "D#I###A##",
+    "R#O#BALI#",
+    "I#S#U#A##",
+    "VETERAN##",
+    "E#A#N####",
+    "R#REHAYEM",
+    "####A####",
+    "####MUDDE"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "JIOSTAR",
+      "clue": "Corporate entity formed in a 2024 broadcasting consolidation.",
+      "topic": "sports",
+      "source": {
+        "title": "English cricket warned to expect major finance hit after slump in Indian media rights",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/cricket-finances-indian-media-rights-slump-ecb-icc",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "DRIVER",
+      "clue": "Star of a gripping new crime thriller.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Day review – Minnie Driver’s heist thriller is utterly mesmerising … and will leave you agog",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "ALAN",
+      "clue": "Scottish actor starring alongside McGregor on the stage.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rowan Atkinson returns, Quentin Tarantino takes to the stage and Ewan McGregor meets Alan Cumming: theatre, dance and comedy in 2027",
+        "url": "https://www.theguardian.com/stage/2026/dec/31/theatre-dance-and-comedy-in-2027",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "BALI",
+      "clue": "Indonesian resort island hosting sports board meetings.",
+      "topic": "sports",
+      "source": {
+        "title": "English cricket warned to expect major finance hit after slump in Indian media rights",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/cricket-finances-indian-media-rights-slump-ecb-icc",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "BURNHAM",
+      "clue": "Leader pledging to address financial hardships in a new year message.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "VETERAN",
+      "clue": "Former military serviceman who wrote angry letters about a famous filmmaker.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "REHAYEM",
+      "clue": "Lending company boss addressing unauthorized credit checks.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+        "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "MUDDE",
+      "clue": "Writer criticized for seeking political optimism in grim times.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Don’t fight the politics of division with further division | Letter",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/dont-fight-the-politics-of-division-with-further-division",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "JIOSTAR"
+        },
+        {
+          "word": "4A",
+          "guess": "BALI"
+        },
+        {
+          "word": "2D",
+          "guess": "MINNIE"
+        },
+        {
+          "word": "4D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "3D",
+          "guess": "ALAN"
+        },
+        {
+          "word": "5A",
+          "guess": "VETERAN"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ALAN"
+        },
+        {
+          "word": "4D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "2D",
+          "guess": "MINNIE"
+        },
+        {
+          "word": "5A",
+          "guess": "VETERAN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "BALI"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "MILNE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "6A",
+          "guess": "REHAYEM"
+        },
+        {
+          "word": "7A",
+          "guess": "MUDDE"
+        },
+        {
+          "word": "2D",
+          "guess": "MINNIE"
+        },
+        {
+          "word": "4A",
+          "guess": "BALI"
+        },
+        {
+          "word": "3D",
+          "guess": "ALAN"
+        },
+        {
+          "word": "5A",
+          "guess": "VETERAN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

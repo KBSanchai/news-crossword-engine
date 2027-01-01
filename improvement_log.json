@@ -1,0 +1,446 @@
+{
+  "creator_model": "gemini-3.5-flash-lite",
+  "player_model": "gemini-3.5-flash-lite",
+  "player_fingerprint": "8ee3c1bcd8a8",
+  "rounds": [
+    {
+      "round": 1,
+      "news_date": "2026-12-24",
+      "words_solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 4
+      },
+      "personas_in_target": 2,
+      "average_miss": 0.33,
+      "puzzle": {
+        "recipe_wanted": {
+          "current_affairs/headline_direct": 1,
+          "current_affairs/headline_hint": 1,
+          "entertainment/article_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_hint": 1,
+          "sports/article_direct": 1,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 1
+        },
+        "recipe_used": {
+          "current_affairs/headline_direct": 2,
+          "entertainment/article_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_hint": 2,
+          "sports/article_direct": 1,
+          "sports/article_hint": 1
+        },
+        "candidates": 42,
+        "rejected_by_code": {
+          "bad answer or style": 4,
+          "not in its article": 6,
+          "clue copies the headline": 7
+        },
+        "clues_edited": 8,
+        "expected_hit_chance": 0.33
+      },
+      "changes": {
+        "diagnosis": "The current affairs reader missed the target because certain clues relied too heavily on niche context or misleading surface readings. Meanwhile, headline clues performed exceptionally well across all reader types by offering clear semantic entry points.",
+        "solve_rates_before": {
+          "own": {
+            "headline_direct": 0.5,
+            "headline_hint": 0.5,
+            "article_direct": 0.5,
+            "article_hint": 0.5
+          },
+          "other": {
+            "headline_direct": 0.5,
+            "headline_hint": 0.5,
+            "article_direct": 0.5,
+            "article_hint": 0.5
+          }
+        },
+        "solve_rates_after": {
+          "own": {
+            "headline_direct": 0.75,
+            "headline_hint": 0.5,
+            "article_direct": 0.75,
+            "article_hint": 0.75
+          },
+          "other": {
+            "headline_direct": 0.67,
+            "headline_hint": 0.5,
+            "article_direct": 0.5,
+            "article_hint": 0.5
+          }
+        },
+        "recipe_before": {
+          "current_affairs/headline_direct": 1,
+          "current_affairs/headline_hint": 1,
+          "entertainment/article_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_hint": 1,
+          "sports/article_direct": 1,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 1
+        },
+        "recipe_after": {
+          "current_affairs/headline_direct": 3,
+          "entertainment/article_direct": 1,
+          "entertainment/headline_direct": 1,
+          "sports/headline_direct": 3
+        },
+        "lessons_added": [
+          "Ensure proper nouns in headline hints feature enough distinguishing traits to prevent players from defaulting to the most common family names or archetypes.",
+          "Avoid using economic or financial terminology in surface readings when the answer relies on a seasonal or metaphorical pun, as it misdirects solvers toward literal market terms.",
+          "Anchor direct article clues with distinct geographical or physical identifiers so readers unfamiliar with the deep lore can still deduce the answer.",
+          "Design surface readings for political or organizational clues to avoid accidental overlaps with unrelated technical domains that invite incorrect cross-domain guesses.",
+          "Keep metaphor-based clues grounded in universally recognized experiences rather than overly subjective critical reviews."
+        ],
+        "lessons_dropped": []
+      }
+    },
+    {
+      "round": 2,
+      "news_date": "2026-12-25",
+      "words_solved": {
+        "sports_fan": 7,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      },
+      "personas_in_target": 0,
+      "average_miss": 1.0,
+      "puzzle": {
+        "recipe_wanted": {
+          "current_affairs/headline_direct": 3,
+          "entertainment/article_direct": 1,
+          "entertainment/headline_direct": 1,
+          "sports/headline_direct": 3
+        },
+        "recipe_used": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 3,
+          "entertainment/article_direct": 1,
+          "entertainment/article_hint": 1,
+          "sports/headline_direct": 2
+        },
+        "candidates": 42,
+        "rejected_by_code": {
+          "clue copies the headline": 5,
+          "bad answer or style": 6,
+          "not in its article": 2
+        },
+        "clues_edited": 8,
+        "expected_hit_chance": 0.55
+      },
+      "changes": {
+        "diagnosis": "All three players solved seven out of eight clues, which is slightly above the target range of five to six. The only missed clue failed because referencing a specific niche correspondent was too obscure even for a dedicated headline reader.",
+        "solve_rates_before": {
+          "own": {
+            "headline_direct": 0.75,
+            "headline_hint": 0.5,
+            "article_direct": 0.75,
+            "article_hint": 0.75
+          },
+          "other": {
+            "headline_direct": 0.67,
+            "headline_hint": 0.5,
+            "article_direct": 0.5,
+            "article_hint": 0.5
+          }
+        },
+        "solve_rates_after": {
+          "own": {
+            "headline_direct": 0.78,
+            "headline_hint": 0.5,
+            "article_direct": 0.8,
+            "article_hint": 0.83
+          },
+          "other": {
+            "headline_direct": 0.75,
+            "headline_hint": 0.5,
+            "article_direct": 0.62,
+            "article_hint": 0.7
+          }
+        },
+        "recipe_before": {
+          "current_affairs/headline_direct": 3,
+          "entertainment/article_direct": 1,
+          "entertainment/headline_direct": 1,
+          "sports/headline_direct": 3
+        },
+        "recipe_after": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_direct": 1,
+          "entertainment/headline_hint": 1,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 1,
+          "sports/headline_hint": 1
+        },
+        "lessons_added": [
+          "Avoid anchoring direct clues to obscure personal bylines or niche contributors that lack broad public recognition."
+        ],
+        "lessons_dropped": [
+          "Avoid using economic or financial terminology in surface readings when the answer relies on a seasonal or metaphorical pun, as it misdirects solvers toward literal market terms.",
+          "Design surface readings for political or organizational clues to avoid accidental overlaps with unrelated technical domains that invite incorrect cross-domain guesses."
+        ]
+      }
+    },
+    {
+      "round": 3,
+      "news_date": "2026-12-26",
+      "words_solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "personas_in_target": 3,
+      "average_miss": 0.0,
+      "puzzle": {
+        "recipe_wanted": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_direct": 1,
+          "entertainment/headline_hint": 1,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 1,
+          "sports/headline_hint": 1
+        },
+        "recipe_used": {
+          "current_affairs/article_direct": 2,
+          "entertainment/article_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_direct": 1,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 1,
+          "sports/headline_hint": 1
+        },
+        "candidates": 38,
+        "rejected_by_code": {
+          "bad answer or style": 7,
+          "clue copies the headline": 4,
+          "not in its article": 3
+        },
+        "clues_edited": 8,
+        "expected_hit_chance": 0.56
+      },
+      "changes": {
+        "diagnosis": "All reader scores successfully hit the target range of five to six solves, indicating a well-balanced overall difficulty. However, direct article clues lacking broader contextual markers continue to isolate readers who only skim headlines.",
+        "solve_rates_before": {
+          "own": {
+            "headline_direct": 0.78,
+            "headline_hint": 0.5,
+            "article_direct": 0.8,
+            "article_hint": 0.83
+          },
+          "other": {
+            "headline_direct": 0.75,
+            "headline_hint": 0.5,
+            "article_direct": 0.62,
+            "article_hint": 0.7
+          }
+        },
+        "solve_rates_after": {
+          "own": {
+            "headline_direct": 0.82,
+            "headline_hint": 0.6,
+            "article_direct": 0.88,
+            "article_hint": 0.88
+          },
+          "other": {
+            "headline_direct": 0.8,
+            "headline_hint": 0.62,
+            "article_direct": 0.5,
+            "article_hint": 0.5
+          }
+        },
+        "recipe_before": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_direct": 1,
+          "entertainment/headline_hint": 1,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 1,
+          "sports/headline_hint": 1
+        },
+        "recipe_after": {
+          "current_affairs/article_direct": 1,
+          "current_affairs/article_hint": 1,
+          "entertainment/article_direct": 2,
+          "sports/article_direct": 1,
+          "sports/headline_direct": 3
+        },
+        "lessons_added": [],
+        "lessons_dropped": []
+      }
+    },
+    {
+      "round": 4,
+      "news_date": "2026-12-27",
+      "words_solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 7
+      },
+      "personas_in_target": 2,
+      "average_miss": 0.33,
+      "puzzle": {
+        "recipe_wanted": {
+          "current_affairs/article_direct": 1,
+          "current_affairs/article_hint": 1,
+          "entertainment/article_direct": 2,
+          "sports/article_direct": 1,
+          "sports/headline_direct": 3
+        },
+        "recipe_used": {
+          "current_affairs/article_direct": 1,
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_direct": 2,
+          "sports/article_direct": 2,
+          "sports/article_hint": 1
+        },
+        "candidates": 28,
+        "rejected_by_code": {
+          "clue copies the headline": 8,
+          "bad answer or style": 9,
+          "not in its article": 4
+        },
+        "clues_edited": 2,
+        "expected_hit_chance": 0.56
+      },
+      "changes": {
+        "diagnosis": "The puzzle largely hit its target range for thematic readers, though current affairs fans found it slightly too easy while entertainment fans missed a niche film contributor.",
+        "solve_rates_before": {
+          "own": {
+            "headline_direct": 0.82,
+            "headline_hint": 0.6,
+            "article_direct": 0.88,
+            "article_hint": 0.88
+          },
+          "other": {
+            "headline_direct": 0.8,
+            "headline_hint": 0.62,
+            "article_direct": 0.5,
+            "article_hint": 0.5
+          }
+        },
+        "solve_rates_after": {
+          "own": {
+            "headline_direct": 0.83,
+            "headline_hint": 0.6,
+            "article_direct": 0.92,
+            "article_hint": 0.9
+          },
+          "other": {
+            "headline_direct": 0.82,
+            "headline_hint": 0.62,
+            "article_direct": 0.5,
+            "article_hint": 0.56
+          }
+        },
+        "recipe_before": {
+          "current_affairs/article_direct": 1,
+          "current_affairs/article_hint": 1,
+          "entertainment/article_direct": 2,
+          "sports/article_direct": 1,
+          "sports/headline_direct": 3
+        },
+        "recipe_after": {
+          "current_affairs/article_direct": 2,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_direct": 2,
+          "sports/article_direct": 2,
+          "sports/headline_direct": 1
+        },
+        "lessons_added": [],
+        "lessons_dropped": []
+      }
+    },
+    {
+      "round": 5,
+      "news_date": "2026-12-28",
+      "words_solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 4
+      },
+      "personas_in_target": 1,
+      "average_miss": 0.67,
+      "puzzle": {
+        "recipe_wanted": {
+          "current_affairs/article_direct": 2,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_direct": 2,
+          "sports/article_direct": 2,
+          "sports/headline_direct": 1
+        },
+        "recipe_used": {
+          "current_affairs/article_direct": 1,
+          "current_affairs/headline_direct": 2,
+          "entertainment/article_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_hint": 1,
+          "sports/article_direct": 2
+        },
+        "candidates": 40,
+        "rejected_by_code": {
+          "clue copies the headline": 5,
+          "bad answer or style": 7,
+          "not in its article": 1
+        },
+        "clues_edited": 8,
+        "expected_hit_chance": 0.59
+      },
+      "changes": {
+        "diagnosis": "Two solvers missed their targets due to clues being overly obscure or inviting wrong surname guesses. Refining proper name clues and incorporating clearer contextual anchors will help restore balance.",
+        "solve_rates_before": {
+          "own": {
+            "headline_direct": 0.83,
+            "headline_hint": 0.6,
+            "article_direct": 0.92,
+            "article_hint": 0.9
+          },
+          "other": {
+            "headline_direct": 0.82,
+            "headline_hint": 0.62,
+            "article_direct": 0.5,
+            "article_hint": 0.56
+          }
+        },
+        "solve_rates_after": {
+          "own": {
+            "headline_direct": 0.86,
+            "headline_hint": 0.67,
+            "article_direct": 0.94,
+            "article_hint": 0.82
+          },
+          "other": {
+            "headline_direct": 0.85,
+            "headline_hint": 0.7,
+            "article_direct": 0.38,
+            "article_hint": 0.5
+          }
+        },
+        "recipe_before": {
+          "current_affairs/article_direct": 2,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_direct": 2,
+          "sports/article_direct": 2,
+          "sports/headline_direct": 1
+        },
+        "recipe_after": {
+          "current_affairs/article_direct": 2,
+          "entertainment/article_direct": 2,
+          "sports/article_direct": 1,
+          "sports/headline_direct": 3
+        },
+        "lessons_added": [
+          "Refine biographical clues by ensuring the defining trait or quote strongly eliminates similarly spelled surname distractors."
+        ],
+        "lessons_dropped": []
+      }
+    }
+  ]
+}
