@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-17",
+  "grid": [
+    "#########",
+    "#########",
+    "GABLE#D#L",
+    "I##O##O#O",
+    "U#TRIBE#U",
+    "F##D##C#P",
+    "FORSYTH#A",
+    "R#####I#L",
+    "E#RODRIGO"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "GABLE",
+      "clue": "Cinema icon whose image was recently licensed by his son for a digital project.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
+        "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "GIUFFRE",
+      "clue": "Accuser who alleged inappropriate encounters with a royal figure.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Epstein: Secrets, Power and Lies With Emily Maitlis review – she took on Andrew … now she’s digging into the files",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/17/jeffrey-epstein-secrets-power-and-lies-with-emily-maitlis-review-channel-4",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "LORDS",
+      "clue": "Parliament's upper chamber targeted in a sweeping reform proposal.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
+        "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "DOECHII",
+      "clue": "Performer invited to perform at a California charity concert.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
+        "url": "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "LOUPALO",
+      "clue": "Fleetwood player who nearly caught out the England goalkeeper with a swift flank run.",
+      "topic": "sports",
+      "source": {
+        "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
+        "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "TRIBE",
+      "clue": "Cricketer relishing his standout international first appearance.",
+      "topic": "sports",
+      "source": {
+        "title": "Asa Tribe ‘enjoying every minute’ of remarkable England debut in South Africa",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/tribe-enjoying-every-minute-of-remarkable-england-debut-against-south-africa",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "FORSYTH",
+      "clue": "Peer who warned that reform plans could trigger legislative gridlock.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
+        "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "RODRIGO",
+      "clue": "Chart-topping singer who staged an all-female California concert event.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
+        "url": "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music",
+        "published_date": "2026-12-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GABLE"
+        },
+        {
+          "word": "4D",
+          "guess": "LOUPALO"
+        },
+        {
+          "word": "5A",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "2D",
+          "guess": "LORDS"
+        },
+        {
+          "word": "7A",
+          "guess": "RODRIGO"
+        },
+        {
+          "word": "1D",
+          "guess": "GIFFORD"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GABLE"
+        },
+        {
+          "word": "1D",
+          "guess": "GIUFFRE"
+        },
+        {
+          "word": "3D",
+          "guess": "DOECHII"
+        },
+        {
+          "word": "5A",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "7A",
+          "guess": "RODRIGO"
+        },
+        {
+          "word": "2D",
+          "guess": "LORDS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GABLE"
+        },
+        {
+          "word": "2D",
+          "guess": "LORDS"
+        },
+        {
+          "word": "5A",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "6A",
+          "guess": "FORSYTH"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

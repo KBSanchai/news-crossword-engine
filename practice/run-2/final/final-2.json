@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-19",
+  "grid": [
+    "#DOOMSDAY",
+    "#####I##U",
+    "###LEMONS",
+    "##A##P##U",
+    "BURNHAM#F",
+    "##T##T###",
+    "#ZERBI###",
+    "##T##C###",
+    "#GAKPO###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "DOOMSDAY",
+      "clue": "Marvel blockbuster featuring multiversal chaos and a returning villain",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday: deaths, disappointments and doppelgangers – discuss with spoilers",
+        "url": "https://www.theguardian.com/film/2026/dec/19/avengers-doomsday-discuss-with-spoilers",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SIMPATICO",
+      "clue": "Collaborator who adapted Dickens for a festive Opera North production",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bonnets, bells and bah humbugs as Opera North sets Christmas Carol to music",
+        "url": "https://www.theguardian.com/music/2026/dec/19/bonnets-bells-and-bah-humbugs-as-opera-north-sets-christmas-carol-to-music",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "YUSUF",
+      "clue": "Politician scanning the Channel for migrant vessels on Christmas Day",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Thank God for Reform’s very white Christmas",
+        "url": "https://www.theguardian.com/politics/2026/dec/19/thank-god-reform-very-white-christmas",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "LEMONS",
+      "clue": "Fruit truckload suggested to absorb negative energy for United's manager",
+      "topic": "sports",
+      "source": {
+        "title": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
+        "url": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "ARTETA",
+      "clue": "North London boss marking seven years at the helm",
+      "topic": "sports",
+      "source": {
+        "title": "‘I am very grateful’: no seven-year itch for Arsenal’s milestone man Mikel Arteta",
+        "url": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "BURNHAM",
+      "clue": "Greater Manchester mayor demanding an end to leaks regarding the monarch",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+        "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "ZERBI",
+      "clue": "Fuming manager lamenting a denied spot-kick after Anfield defeat",
+      "topic": "sports",
+      "source": {
+        "title": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
+        "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "GAKPO",
+      "clue": "Dutch forward whose brace sank visiting Spurs",
+      "topic": "sports",
+      "source": {
+        "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
+        "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "4A",
+          "guess": "LEMONS"
+        },
+        {
+          "word": "5D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "6A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "8A",
+          "guess": "GAKPO"
+        },
+        {
+          "word": "7A",
+          "guess": "ZERBI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "2D",
+          "guess": "SIMPATICO"
+        },
+        {
+          "word": "5D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "6A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "7A",
+          "guess": "ZERBI"
+        },
+        {
+          "word": "8A",
+          "guess": "GAKPO"
+        },
+        {
+          "word": "4A",
+          "guess": "LEMONS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "1A",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "5D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "8A",
+          "guess": "GAKPO"
+        },
+        {
+          "word": "3D",
+          "guess": "YUSUF"
+        },
+        {
+          "word": "7A",
+          "guess": "ZERBI"
+        },
+        {
+          "word": "4A",
+          "guess": "LEMONS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

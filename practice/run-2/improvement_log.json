@@ -1,0 +1,603 @@
+{
+  "creator_model": "gemini-3.5-flash-lite",
+  "player_model": "gemini-3.5-flash-lite",
+  "player_fingerprint": "8ee3c1bcd8a8",
+  "rounds": [
+    {
+      "round": 1,
+      "news_date": "2026-12-13",
+      "words_solved": {
+        "sports_fan": 8,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 8
+      },
+      "personas_in_target": 1,
+      "average_miss": 1.33,
+      "marks": {
+        "leaked": [
+          {
+            "word": "1D",
+            "answer": "QATAR",
+            "persona": "sports_fan",
+            "why": "general"
+          },
+          {
+            "word": "4A",
+            "answer": "DESIREE",
+            "persona": "sports_fan",
+            "why": "headline"
+          },
+          {
+            "word": "4D",
+            "answer": "DUNE",
+            "persona": "sports_fan",
+            "why": "general"
+          },
+          {
+            "word": "2D",
+            "answer": "HENDERSON",
+            "persona": "entertainment_fan",
+            "why": "general"
+          },
+          {
+            "word": "2D",
+            "answer": "HENDERSON",
+            "persona": "current_affairs_fan",
+            "why": "headlines"
+          },
+          {
+            "word": "4A",
+            "answer": "DESIREE",
+            "persona": "current_affairs_fan",
+            "why": "general"
+          },
+          {
+            "word": "4D",
+            "answer": "DUNE",
+            "persona": "current_affairs_fan",
+            "why": "general"
+          }
+        ],
+        "leak_chances": 8,
+        "unfair": [
+          {
+            "word": "4A",
+            "answer": "DESIREE",
+            "persona": "entertainment_fan",
+            "guess": "DESSIRE"
+          }
+        ],
+        "unfair_chances": 8
+      },
+      "puzzle": {
+        "recipe_wanted": {
+          "current_affairs/headline_direct": 1,
+          "current_affairs/headline_hint": 1,
+          "entertainment/article_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_hint": 1,
+          "sports/article_direct": 1,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 1
+        },
+        "recipe_used": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_direct": 2,
+          "entertainment/headline_hint": 1,
+          "sports/article_direct": 1,
+          "sports/headline_direct": 2
+        },
+        "candidates": 44,
+        "rejected_by_code": {
+          "bad answer or style": 1,
+          "clue copies the headline": 5
+        },
+        "clues_edited": 8,
+        "expected_hit_chance": 0.33
+      },
+      "changes": {
+        "diagnosis": "The puzzle was too easy overall with widespread leaks because article clues relied on widely known proper nouns and general knowledge rather than deep subject-specific facts. Additionally, an article clue became unfair to its target fan due to overly restrictive spelling requirements.",
+        "solve_rates_before": {
+          "own": {
+            "headline_direct": 0.5,
+            "headline_hint": 0.5,
+            "article_direct": 0.5,
+            "article_hint": 0.5
+          },
+          "other": {
+            "headline_direct": 0.5,
+            "headline_hint": 0.5,
+            "article_direct": 0.5,
+            "article_hint": 0.5
+          }
+        },
+        "solve_rates_after": {
+          "own": {
+            "headline_direct": 0.8,
+            "headline_hint": 0.67,
+            "article_direct": 0.6,
+            "article_hint": 0.67
+          },
+          "other": {
+            "headline_direct": 0.88,
+            "headline_hint": 0.75,
+            "article_direct": 0.88,
+            "article_hint": 0.5
+          }
+        },
+        "recipe_before": {
+          "current_affairs/headline_direct": 1,
+          "current_affairs/headline_hint": 1,
+          "entertainment/article_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_hint": 1,
+          "sports/article_direct": 1,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 1
+        },
+        "recipe_after": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 2,
+          "entertainment/article_direct": 1,
+          "entertainment/article_hint": 2,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 1
+        },
+        "lessons_added": [
+          "Ensure article-specific answers rely on obscure details found exclusively within the full text rather than general knowledge known to all readers.",
+          "Avoid using widely recognized global entities or famous franchises as article answers to prevent cross-topic leaks from headlines or general awareness.",
+          "Do not penalize the target fan with overly strict spelling or trivial character variations when they correctly identify the intended article subject."
+        ],
+        "lessons_dropped": []
+      }
+    },
+    {
+      "round": 2,
+      "news_date": "2026-12-14",
+      "words_solved": {
+        "sports_fan": 4,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 4
+      },
+      "personas_in_target": 1,
+      "average_miss": 0.67,
+      "marks": {
+        "leaked": [
+          {
+            "word": "2D",
+            "answer": "OFWAT",
+            "persona": "sports_fan",
+            "why": "general"
+          },
+          {
+            "word": "4A",
+            "answer": "MARIAN",
+            "persona": "sports_fan",
+            "why": "general"
+          },
+          {
+            "word": "2D",
+            "answer": "OFWAT",
+            "persona": "entertainment_fan",
+            "why": "headline"
+          }
+        ],
+        "leak_chances": 12,
+        "unfair": [
+          {
+            "word": "5A",
+            "answer": "TACOS",
+            "persona": "entertainment_fan",
+            "guess": "JAMIE"
+          }
+        ],
+        "unfair_chances": 8
+      },
+      "puzzle": {
+        "recipe_wanted": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 2,
+          "entertainment/article_direct": 1,
+          "entertainment/article_hint": 2,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 1
+        },
+        "recipe_used": {
+          "current_affairs/article_direct": 1,
+          "current_affairs/article_hint": 1,
+          "entertainment/article_direct": 2,
+          "entertainment/article_hint": 2,
+          "sports/headline_direct": 2
+        },
+        "candidates": 46,
+        "rejected_by_code": {
+          "clue copies the headline": 2,
+          "bad answer or style": 3,
+          "not in its article": 1
+        },
+        "clues_edited": 6,
+        "expected_hit_chance": 0.58
+      },
+      "changes": {
+        "diagnosis": "Leaks occurred because several article answers relied on widely known terms or general culture rather than deep article specifics, while one unfair clue misled the genre fan by focusing on a generic food item instead of a unique proper noun.",
+        "solve_rates_before": {
+          "own": {
+            "headline_direct": 0.8,
+            "headline_hint": 0.67,
+            "article_direct": 0.6,
+            "article_hint": 0.67
+          },
+          "other": {
+            "headline_direct": 0.88,
+            "headline_hint": 0.75,
+            "article_direct": 0.88,
+            "article_hint": 0.5
+          }
+        },
+        "solve_rates_after": {
+          "own": {
+            "headline_direct": 0.86,
+            "headline_hint": 0.67,
+            "article_direct": 0.75,
+            "article_hint": 0.67
+          },
+          "other": {
+            "headline_direct": 0.92,
+            "headline_hint": 0.75,
+            "article_direct": 0.71,
+            "article_hint": 0.2
+          }
+        },
+        "recipe_before": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 2,
+          "entertainment/article_direct": 1,
+          "entertainment/article_hint": 2,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 1
+        },
+        "recipe_after": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_direct": 2,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 2
+        },
+        "lessons_added": [
+          "Restrict article answers to distinctive proper nouns and specific names known only to dedicated readers rather than common everyday nouns."
+        ],
+        "lessons_dropped": []
+      }
+    },
+    {
+      "round": 3,
+      "news_date": "2026-12-15",
+      "words_solved": {
+        "sports_fan": 4,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      "personas_in_target": 2,
+      "average_miss": 0.33,
+      "marks": {
+        "leaked": [
+          {
+            "word": "2A",
+            "answer": "DOHA",
+            "persona": "sports_fan",
+            "why": "general"
+          },
+          {
+            "word": "2A",
+            "answer": "DOHA",
+            "persona": "entertainment_fan",
+            "why": "general"
+          }
+        ],
+        "leak_chances": 6,
+        "unfair": [
+          {
+            "word": "6A",
+            "answer": "MANBY",
+            "persona": "sports_fan",
+            "guess": ""
+          }
+        ],
+        "unfair_chances": 8
+      },
+      "puzzle": {
+        "recipe_wanted": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_direct": 2,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 2
+        },
+        "recipe_used": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 2,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_direct": 2,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 1
+        },
+        "candidates": 41,
+        "rejected_by_code": {
+          "clue copies the headline": 4,
+          "clue gives it away": 1,
+          "bad answer or style": 5,
+          "not in its article": 1
+        },
+        "clues_edited": 7,
+        "expected_hit_chance": 0.71
+      },
+      "changes": {
+        "diagnosis": "The puzzle suffered from a leak on a capital city that was too globally recognized, and an unfair article clue where even the target fan missed a niche darts competitor due to insufficient descriptive context. Refining the distinction between general knowledge proper nouns and deep fandom names will improve future target accuracy.",
+        "solve_rates_before": {
+          "own": {
+            "headline_direct": 0.86,
+            "headline_hint": 0.67,
+            "article_direct": 0.75,
+            "article_hint": 0.67
+          },
+          "other": {
+            "headline_direct": 0.92,
+            "headline_hint": 0.75,
+            "article_direct": 0.71,
+            "article_hint": 0.2
+          }
+        },
+        "solve_rates_after": {
+          "own": {
+            "headline_direct": 0.92,
+            "headline_hint": 0.67,
+            "article_direct": 0.75,
+            "article_hint": 0.67
+          },
+          "other": {
+            "headline_direct": 0.77,
+            "headline_hint": 0.75,
+            "article_direct": 0.71,
+            "article_hint": 0.25
+          }
+        },
+        "recipe_before": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_direct": 2,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 2
+        },
+        "recipe_after": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_direct": 2,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 2
+        },
+        "lessons_added": [
+          "Provide sufficient context within article clues so that dedicated fans can successfully identify niche figures without leaving them guessing."
+        ],
+        "lessons_dropped": []
+      }
+    },
+    {
+      "round": 4,
+      "news_date": "2026-12-16",
+      "words_solved": {
+        "sports_fan": 7,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 6
+      },
+      "personas_in_target": 1,
+      "average_miss": 0.67,
+      "marks": {
+        "leaked": [
+          {
+            "word": "2D",
+            "answer": "OLYMPICS",
+            "persona": "sports_fan",
+            "why": "letters"
+          },
+          {
+            "word": "4D",
+            "answer": "CDS",
+            "persona": "sports_fan",
+            "why": "headline"
+          },
+          {
+            "word": "2D",
+            "answer": "OLYMPICS",
+            "persona": "entertainment_fan",
+            "why": "general"
+          },
+          {
+            "word": "4D",
+            "answer": "CDS",
+            "persona": "entertainment_fan",
+            "why": "general"
+          }
+        ],
+        "leak_chances": 8,
+        "unfair": [],
+        "unfair_chances": 8
+      },
+      "puzzle": {
+        "recipe_wanted": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_direct": 2,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 2
+        },
+        "recipe_used": {
+          "current_affairs/article_direct": 1,
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_direct": 2,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 1
+        },
+        "candidates": 44,
+        "rejected_by_code": {
+          "clue copies the headline": 4,
+          "not in its article": 1,
+          "bad answer or style": 2
+        },
+        "clues_edited": 8,
+        "expected_hit_chance": 0.61
+      },
+      "changes": {
+        "diagnosis": "The puzzle suffered from leaks because several article answers relied on widely recognized global events or common acronyms that could be guessed through general knowledge or headline exposure. The existing lessons remain sound but need stricter adherence to selecting niche, highly specific proper nouns for article clues rather than broad concepts.",
+        "solve_rates_before": {
+          "own": {
+            "headline_direct": 0.92,
+            "headline_hint": 0.67,
+            "article_direct": 0.75,
+            "article_hint": 0.67
+          },
+          "other": {
+            "headline_direct": 0.77,
+            "headline_hint": 0.75,
+            "article_direct": 0.71,
+            "article_hint": 0.25
+          }
+        },
+        "solve_rates_after": {
+          "own": {
+            "headline_direct": 0.94,
+            "headline_hint": 0.67,
+            "article_direct": 0.78,
+            "article_hint": 0.75
+          },
+          "other": {
+            "headline_direct": 0.83,
+            "headline_hint": 0.75,
+            "article_direct": 0.75,
+            "article_hint": 0.27
+          }
+        },
+        "recipe_before": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_direct": 2,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 2
+        },
+        "recipe_after": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_direct": 2,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 2
+        },
+        "lessons_added": [],
+        "lessons_dropped": []
+      }
+    },
+    {
+      "round": 5,
+      "news_date": "2026-12-17",
+      "words_solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 4
+      },
+      "personas_in_target": 2,
+      "average_miss": 0.33,
+      "marks": {
+        "leaked": [],
+        "leak_chances": 8,
+        "unfair": [],
+        "unfair_chances": 8
+      },
+      "puzzle": {
+        "recipe_wanted": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_direct": 2,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 2
+        },
+        "recipe_used": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_direct": 2,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 1
+        },
+        "candidates": 40,
+        "rejected_by_code": {
+          "clue copies the headline": 7,
+          "bad answer or style": 6,
+          "not in its article": 1
+        },
+        "clues_edited": 8,
+        "expected_hit_chance": 0.65
+      },
+      "changes": {
+        "diagnosis": "The puzzle achieved zero leaks and zero unfair marks, indicating that article-specific answers successfully targeted fans while headline clues remained accessible to all. However, current affairs fans fell slightly short of the target score, suggesting article clues in that section may need more helpful context for dedicated readers.",
+        "solve_rates_before": {
+          "own": {
+            "headline_direct": 0.94,
+            "headline_hint": 0.67,
+            "article_direct": 0.78,
+            "article_hint": 0.75
+          },
+          "other": {
+            "headline_direct": 0.83,
+            "headline_hint": 0.75,
+            "article_direct": 0.75,
+            "article_hint": 0.27
+          }
+        },
+        "solve_rates_after": {
+          "own": {
+            "headline_direct": 0.95,
+            "headline_hint": 0.67,
+            "article_direct": 0.8,
+            "article_hint": 0.8
+          },
+          "other": {
+            "headline_direct": 0.84,
+            "headline_hint": 0.75,
+            "article_direct": 0.67,
+            "article_hint": 0.21
+          }
+        },
+        "recipe_before": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_direct": 2,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 2
+        },
+        "recipe_after": {
+          "current_affairs/article_hint": 1,
+          "current_affairs/headline_direct": 1,
+          "entertainment/article_hint": 1,
+          "entertainment/headline_direct": 2,
+          "sports/article_hint": 1,
+          "sports/headline_direct": 2
+        },
+        "lessons_added": [],
+        "lessons_dropped": [
+          "Do not penalize the target fan with overly strict spelling or trivial character variations when they correctly identify the intended article subject."
+        ]
+      }
+    }
+  ]
+}

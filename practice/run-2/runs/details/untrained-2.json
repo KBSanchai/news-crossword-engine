@@ -1,0 +1,327 @@
+{
+  "puzzle": {
+    "puzzle_id": "untrained-2",
+    "news_date": "2026-12-19",
+    "grid": [
+      "##CORNISH",
+      "########O",
+      "#O#A##M#L",
+      "#R#REFORM",
+      "#C#T##D#E",
+      "#AVENGERS",
+      "#S#T##L##",
+      "###ASOS##",
+      "#########"
+    ],
+    "words": [
+      {
+        "answer": "CORNISH",
+        "clue": "Cricket executive penalized over misconduct allegations",
+        "topic": "sports",
+        "article": 6,
+        "style": "article_direct",
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 3
+      },
+      {
+        "answer": "HOLMES",
+        "clue": "Disgraced tech founder attempting a comeback following prison",
+        "topic": "entertainment",
+        "article": 8,
+        "style": "headline_direct",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 9
+      },
+      {
+        "answer": "ORCAS",
+        "clue": "Sea park captives featured in a famous documentary",
+        "topic": "entertainment",
+        "article": 8,
+        "style": "article_hint",
+        "id": "3D",
+        "direction": "down",
+        "row": 3,
+        "col": 2
+      },
+      {
+        "answer": "ARTETA",
+        "clue": "Gunners boss marking a significant anniversary in charge",
+        "topic": "sports",
+        "article": 1,
+        "style": "headline_direct",
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 4
+      },
+      {
+        "answer": "MODELS",
+        "clue": "Agencies demand transparency regarding synthetic digital figures in advertising",
+        "topic": "current_affairs",
+        "article": 21,
+        "style": "headline_direct",
+        "id": "5D",
+        "direction": "down",
+        "row": 3,
+        "col": 7
+      },
+      {
+        "answer": "REFORM",
+        "clue": "Right-wing UK party whose holiday message sparked debate",
+        "topic": "current_affairs",
+        "article": 19,
+        "style": "headline_hint",
+        "id": "6A",
+        "direction": "across",
+        "row": 4,
+        "col": 4
+      },
+      {
+        "answer": "AVENGERS",
+        "clue": "Marvel franchise heading toward an apocalyptic cinematic event",
+        "topic": "entertainment",
+        "article": 13,
+        "style": "headline_hint",
+        "id": "7A",
+        "direction": "across",
+        "row": 6,
+        "col": 2
+      },
+      {
+        "answer": "ASOS",
+        "clue": "Online clothing seller using unannounced synthetic lookalikes",
+        "topic": "current_affairs",
+        "article": 21,
+        "style": "article_direct",
+        "id": "8A",
+        "direction": "across",
+        "row": 8,
+        "col": 4
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CORNISH",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "HOLMES",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "ARTETA",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "6A",
+          "guess": "REFORM",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "AVENGERS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "5D",
+          "guess": "MODELS",
+          "correct": true,
+          "confidence": 80.0,
+          "why": "headline"
+        },
+        {
+          "word": "3D",
+          "guess": "ORCAS",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "general"
+        },
+        {
+          "word": "8A",
+          "guess": "ASOS",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HOLMES",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "ORCAS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "AVENGERS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "4D",
+          "guess": "ARTETA",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "REFORM",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "5D",
+          "guess": "MODELS",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "8A",
+          "guess": "ASOS",
+          "correct": true,
+          "confidence": 80.0,
+          "why": "general"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HOLMES",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "ARTETA",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "5D",
+          "guess": "MODELS",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "6A",
+          "guess": "REFORM",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "AVENGERS",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "8A",
+          "guess": "ASOS",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "ORCAS",
+          "correct": true,
+          "confidence": 70.0,
+          "why": "general"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/headline_direct": 1,
+      "current_affairs/headline_hint": 1,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_hint": 1,
+      "sports/article_direct": 1,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 1
+    },
+    "recipe_used": {
+      "current_affairs/article_direct": 1,
+      "current_affairs/headline_direct": 1,
+      "current_affairs/headline_hint": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_direct": 1,
+      "entertainment/headline_hint": 1,
+      "sports/article_direct": 1,
+      "sports/headline_direct": 1
+    },
+    "candidates": 41,
+    "rejected_by_code": {
+      "bad answer or style": 5,
+      "not in its article": 5
+    },
+    "clues_edited": 8,
+    "expected_hit_chance": 0.33
+  }
+}

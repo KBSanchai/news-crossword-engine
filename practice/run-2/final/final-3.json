@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-20",
+  "grid": [
+    "#MINOGUE#",
+    "#####L###",
+    "###TZOLIS",
+    "##J##B##T",
+    "MBAPPE##E",
+    "##G#####V",
+    "#QUORN##E",
+    "##A#####N",
+    "#KRIMCO#S"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "MINOGUE",
+      "clue": "Australian pop star hoping for a festive chart success.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’",
+        "url": "https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "GLOBE",
+      "clue": "New York venue for the 1946 debut of Capra's holiday classic.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Everyone wants to believe in angels’: the making of It’s a Wonderful Life at 80",
+        "url": "https://www.theguardian.com/film/2026/dec/20/its-a-wonderful-life-making-at-80",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "TZOLIS",
+      "clue": "Gunners newcomer who netted his debut score with the right foot.",
+      "topic": "sports",
+      "source": {
+        "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
+        "url": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "STEVENS",
+      "clue": "Music veteran shares personal tracks from Dylan to the Animals.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘The song I want at my funeral? I’ll make my mind up on the day’: Shakin’ Stevens’ honest playlist",
+        "url": "https://www.theguardian.com/music/2026/dec/20/shakin-stevens-honest-playlist-interview-ray-charles-rolling-stones-dylan",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "JAGUAR",
+      "clue": "Luxury SUV drivers face power restrictions due to combustion concerns.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+        "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "MBAPPE",
+      "clue": "French forward nets a brace in a Spanish club victory.",
+      "topic": "sports",
+      "source": {
+        "title": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+        "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "QUORN",
+      "clue": "South Australian town where educator Linly Stowe praised the adaptation.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Fun’ to ‘abysmal’: viewers’ verdicts on the new Pride and Prejudice",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/fun-to-abysmal-viewers-verdicts-on-the-new-pride-and-prejudice",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "KRIMCO",
+      "clue": "Cyber attacker taking credit for recent major corporate breaches.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
+        "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "TZOLIS"
+        },
+        {
+          "word": "5D",
+          "guess": "JAGUAR"
+        },
+        {
+          "word": "6A",
+          "guess": "MBAPPE"
+        },
+        {
+          "word": "4D",
+          "guess": "SHAKINS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "GLOBE"
+        },
+        {
+          "word": "7A",
+          "guess": "BURRA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MINOGUE"
+        },
+        {
+          "word": "4D",
+          "guess": "STEVENS"
+        },
+        {
+          "word": "5D",
+          "guess": "JAGUAR"
+        },
+        {
+          "word": "6A",
+          "guess": "MBAPPE"
+        },
+        {
+          "word": "7A",
+          "guess": "QUORN"
+        },
+        {
+          "word": "2D",
+          "guess": "GLOBE"
+        },
+        {
+          "word": "3A",
+          "guess": "BRONOS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MBAPPE"
+        },
+        {
+          "word": "8A",
+          "guess": "KRIMCO"
+        },
+        {
+          "word": "5D",
+          "guess": "JAGUAR"
+        },
+        {
+          "word": "1A",
+          "guess": "KYLMINO"
+        },
+        {
+          "word": "2D",
+          "guess": "LYCEE"
+        },
+        {
+          "word": "3A",
+          "guess": "STERLI"
+        },
+        {
+          "word": "4D",
+          "guess": "SHAKINV"
+        },
+        {
+          "word": "7A",
+          "guess": "BURRA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

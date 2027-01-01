@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-27",
+  "grid": [
+    "######TUC",
+    "DEVON###R",
+    "##O###D#O",
+    "##D###R#S",
+    "#BALLHAUS",
+    "##F###Y##",
+    "#KOLKATA#",
+    "##N###O##",
+    "#YETSENGA"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 7,
+      "answer": "TUC",
+      "clue": "Union pointing out that increased prosperity fails to improve household finances.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
+        "url": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "CROSS",
+      "clue": "2018 world champion waiting in the wings for a monumental showdown with darts' newest teenage sensation",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "DEVON",
+      "clue": "South-West English county where beating Saracens brings extra holiday joy",
+      "topic": "sports",
+      "source": {
+        "title": "Slade delivers another Christmas hit for Exeter with tense win against Saracens",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "VODAFONE",
+      "clue": "Major mobile network operator hit by a security breach impacting user files.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+        "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "DRAYTON",
+      "clue": "Rising PDC star who was once close to swapping the oche for a career playing golf in America",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "BALLHAUS",
+      "clue": "Cinematographer who worked on The Devil Wears Prada and its sequel",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Drained of all colour and magic’: why do modern films and TV shows look so washed out?",
+        "url": "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "KOLKATA",
+      "clue": "West Bengal capital where a screening was disrupted by Hindu nationalists",
+      "topic": "entertainment",
+      "source": {
+        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+        "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "YETSENGA",
+      "clue": "ANZ chief economist who warned about the risk of cascading AI-powered cyber-attacks.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
+        "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CROSS"
+        },
+        {
+          "word": "3A",
+          "guess": "DEVON"
+        },
+        {
+          "word": "4D",
+          "guess": "VODAFONE"
+        },
+        {
+          "word": "5D",
+          "guess": "DRAYTON"
+        },
+        {
+          "word": "1A",
+          "guess": "TUC"
+        },
+        {
+          "word": "7A",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "DEVON"
+        },
+        {
+          "word": "4D",
+          "guess": "VODAFONE"
+        },
+        {
+          "word": "6A",
+          "guess": "BALLHAUS"
+        },
+        {
+          "word": "7A",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "1A",
+          "guess": "CGU"
+        },
+        {
+          "word": "2D",
+          "guess": "CROSS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "TUC"
+        },
+        {
+          "word": "3A",
+          "guess": "DEVON"
+        },
+        {
+          "word": "4D",
+          "guess": "VODAFONE"
+        },
+        {
+          "word": "8A",
+          "guess": "YETSENGA"
+        },
+        {
+          "word": "7A",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "6A",
+          "guess": "BALLHAUS"
+        },
+        {
+          "word": "2D",
+          "guess": "CROSS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "puzzle": {
+    "puzzle_id": "untrained-2",
+    "news_date": "2026-12-30",
+    "grid": [
+      "#BADENOCH",
+      "#A###E###",
+      "KRAFTWERK",
+      "#C###C#O#",
+      "#EFIRA#B#",
+      "#L###S#O#",
+      "COVENT#T#",
+      "#N###L###",
+      "CARLSEN##"
+    ],
+    "words": [
+      {
+        "answer": "BADENOCH",
+        "clue": "UK opposition figure mum on US Caribbean assault",
+        "topic": "current_affairs",
+        "article": 16,
+        "style": "headline_direct",
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 2
+      },
+      {
+        "answer": "BARCELONA",
+        "clue": "Catalan side where an English forward spent a temporary spell",
+        "topic": "sports",
+        "article": 1,
+        "style": "article_hint",
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2
+      },
+      {
+        "answer": "NEWCASTLE",
+        "clue": "Northern racing venue where a teenage jockey shattered a long-standing record",
+        "topic": "sports",
+        "article": 2,
+        "style": "headline_hint",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 6
+      },
+      {
+        "answer": "KRAFTWERK",
+        "clue": "German synthesizer pioneers linked to a 1975 Scottish gig memory",
+        "topic": "entertainment",
+        "article": 12,
+        "style": "article_hint",
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 1
+      },
+      {
+        "answer": "ROBOT",
+        "clue": "Automated performer that struck a theme park youngster in viral AI imagery",
+        "topic": "current_affairs",
+        "article": 22,
+        "style": "headline_hint",
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 8
+      },
+      {
+        "answer": "EFIRA",
+        "clue": "French-Belgian film star discusses intimate sequences and language learning",
+        "topic": "entertainment",
+        "article": 8,
+        "style": "headline_direct",
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 2
+      },
+      {
+        "answer": "COVENT",
+        "clue": "Central London area hosting an immersive Highland castle attraction",
+        "topic": "entertainment",
+        "article": 10,
+        "style": "article_direct",
+        "id": "6A",
+        "direction": "across",
+        "row": 7,
+        "col": 1
+      },
+      {
+        "answer": "CARLSEN",
+        "clue": "Top-ranked chess grandmaster who claimed victory in a Turkish blitz tournament",
+        "topic": "sports",
+        "article": 4,
+        "style": "article_direct",
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 1
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BADENOCH",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "1D",
+          "guess": "BARCELONA",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "NEWCASTLE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "4D",
+          "guess": "ROBOT",
+          "correct": true,
+          "confidence": 80.0,
+          "why": "headline"
+        },
+        {
+          "word": "5A",
+          "guess": "EFIRA",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "3A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "article"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NEWCASTLE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "ROBOT",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "5A",
+          "guess": "EFIRA",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "1A",
+          "guess": "BADENOCH",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "3A",
+          "guess": "KRAFTWERK",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "6A",
+          "guess": "COVENT",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BADENOCH",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "NEWCASTLE",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "ROBOT",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "5A",
+          "guess": "EFIRA",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "CARLSEN",
+          "correct": true,
+          "confidence": 60.0,
+          "why": "general"
+        },
+        {
+          "word": "1D",
+          "guess": "BARCELONA",
+          "correct": true,
+          "confidence": 50.0,
+          "why": "general"
+        },
+        {
+          "word": "3A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/headline_direct": 1,
+      "current_affairs/headline_hint": 1,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_hint": 1,
+      "sports/article_direct": 1,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 1
+    },
+    "recipe_used": {
+      "current_affairs/headline_direct": 1,
+      "current_affairs/headline_hint": 1,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_direct": 1,
+      "sports/article_direct": 1,
+      "sports/article_hint": 1,
+      "sports/headline_hint": 1
+    },
+    "candidates": 43,
+    "rejected_by_code": {
+      "clue copies the headline": 4,
+      "bad answer or style": 5,
+      "not in its article": 3
+    },
+    "clues_edited": 8,
+    "expected_hit_chance": 0.33
+  }
+}

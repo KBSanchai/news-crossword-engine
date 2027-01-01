@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-13",
+  "grid": [
+    "####Q#H##",
+    "##HEAVEN#",
+    "####T#N##",
+    "####A#D##",
+    "DESIREE##",
+    "U#L###R##",
+    "N#ONDAS##",
+    "E#P###O##",
+    "###TEENS#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "QATAR",
+      "clue": "Peninsular state visited by Healey during recent talks.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Healey indicates UK may seek to redefine defence spending to meet Nato target",
+        "url": "https://www.theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "HENDERSON",
+      "clue": "Palace goalkeeper who thwarted a one-on-one attempt by Zirkzee.",
+      "topic": "sports",
+      "source": {
+        "title": "Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United",
+        "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "HEAVEN",
+      "clue": "United player involved in an accidental collision with Maguire.",
+      "topic": "sports",
+      "source": {
+        "title": "Maguire and Heaven’s clash of heads sums up United’s tragi-comedy | Ed Aarons",
+        "url": "https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-manchester-united-crystal-palace-premier-league",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "DESIREE",
+      "clue": "Armfeldt role played by Gomez in Sondheim's waltz.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Green Wing’s Michelle Gomez dazzles in A Little Night Music, Sondheim’s waltz of sex and power",
+        "url": "https://www.theguardian.com/stage/2026/dec/13/a-little-night-music-royal-exchange-theatre-manchester",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "DUNE",
+      "clue": "Sci-fi franchise with a third film currently in preparation.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Massive screens and gen Z teens: how cinema came back from the brink",
+        "url": "https://www.theguardian.com/film/2026/dec/13/cinema-box-office-odyssey-obsession-dune-three-avengers-doomsday-spider-man",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "SLOP",
+      "clue": "Low-quality automated media clogging up social feeds.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?",
+        "url": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "ONDAS",
+      "clue": "Firm dropped by Aston Martin following employee departures.",
+      "topic": "sports",
+      "source": {
+        "title": "Aston Martin terminate deal with Israeli drone maker Ondas after backlash",
+        "url": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-end-deal-isreali-drone-maker-ondas-backlash-formula-one",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "TEENS",
+      "clue": "Young demographic returning to cinemas for classic screenings.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Massive screens and gen Z teens: how cinema came back from the brink",
+        "url": "https://www.theguardian.com/film/2026/dec/13/cinema-box-office-odyssey-obsession-dune-three-avengers-doomsday-spider-man",
+        "published_date": "2026-12-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HENDERSON"
+        },
+        {
+          "word": "3A",
+          "guess": "HEAVEN"
+        },
+        {
+          "word": "5D",
+          "guess": "SLOP"
+        },
+        {
+          "word": "6A",
+          "guess": "ONDAS"
+        },
+        {
+          "word": "7A",
+          "guess": "TEENS"
+        },
+        {
+          "word": "4A",
+          "guess": "DESIREE"
+        },
+        {
+          "word": "4D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "1D",
+          "guess": "QATAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "HEAVEN"
+        },
+        {
+          "word": "5D",
+          "guess": "SLOP"
+        },
+        {
+          "word": "6A",
+          "guess": "ONDAS"
+        },
+        {
+          "word": "4D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "7A",
+          "guess": "TEENS"
+        },
+        {
+          "word": "1D",
+          "guess": "MALAY"
+        },
+        {
+          "word": "4A",
+          "guess": "DESSIRE"
+        },
+        {
+          "word": "2D",
+          "guess": "HENDERSON"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "QATAR"
+        },
+        {
+          "word": "3A",
+          "guess": "HEAVEN"
+        },
+        {
+          "word": "5D",
+          "guess": "SLOP"
+        },
+        {
+          "word": "6A",
+          "guess": "ONDAS"
+        },
+        {
+          "word": "7A",
+          "guess": "TEENS"
+        },
+        {
+          "word": "4A",
+          "guess": "DESIREE"
+        },
+        {
+          "word": "2D",
+          "guess": "HENDERSON"
+        },
+        {
+          "word": "4D",
+          "guess": "DUNE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

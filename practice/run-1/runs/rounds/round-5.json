@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#SAMIH###",
+    "###E##F##",
+    "BRIGHTON#",
+    "###A##R##",
+    "#LESTAT#O",
+    "###P##R#C",
+    "BAYER#E#E",
+    "###E##S#A",
+    "###DOWSON"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "SAMIH",
+      "clue": "Marine mammal known by the scientist for underwater guidance.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dolphins: My Close Encounters review – a beautiful love letter to the underwater world",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/dolphins-my-close-encounters-netflix-review",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MEGASPEED",
+      "clue": "Organization accused of illicitly moving advanced processors.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "FORTRESS",
+      "clue": "Investment company that acquired the struggling retail chain.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+        "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "BRIGHTON",
+      "clue": "Club that handed Fulham a heavy defeat on Boxing Day.",
+      "topic": "sports",
+      "source": {
+        "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
+        "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "LESTAT",
+      "clue": "Blood-drinking character portrayed as a glamorous rock star.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I carry with me an immortal erection!’ The best TV you never watched in 2026",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "OCEAN",
+      "clue": "Singer surprising fans with holiday sorrow after a long absence.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+        "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BAYER",
+      "clue": "Pharmaceutical business restarting its complimentary access program.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bayer to resume scheme giving UK patients early access to cancer drugs ",
+        "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "DOWSON",
+      "clue": "Rugby leader at Northampton who described a teenager as unflappable.",
+      "topic": "sports",
+      "source": {
+        "title": "Teenager Pater steers Northampton past Harlequins in Twickenham thriller",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MEGASPEED"
+        },
+        {
+          "word": "4A",
+          "guess": "BRIGHTON"
+        },
+        {
+          "word": "7A",
+          "guess": "BAYER"
+        },
+        {
+          "word": "8A",
+          "guess": "DOWSON"
+        },
+        {
+          "word": "6D",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MEGASPEED"
+        },
+        {
+          "word": "5A",
+          "guess": "LESTAT"
+        },
+        {
+          "word": "6D",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "7A",
+          "guess": "BAYER"
+        },
+        {
+          "word": "1A",
+          "guess": "CAMEL"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "DOWDEN"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MEGASPEED"
+        },
+        {
+          "word": "3D",
+          "guess": "FORTRESS"
+        },
+        {
+          "word": "7A",
+          "guess": "BAYER"
+        },
+        {
+          "word": "6D",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

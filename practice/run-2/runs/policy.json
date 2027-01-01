@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "own": {
+      "headline_direct": [
+        19,
+        1
+      ],
+      "headline_hint": [
+        2,
+        1
+      ],
+      "article_direct": [
+        8,
+        2
+      ],
+      "article_hint": [
+        12,
+        3
+      ]
+    },
+    "other": {
+      "headline_direct": [
+        32,
+        6
+      ],
+      "headline_hint": [
+        3,
+        1
+      ],
+      "article_direct": [
+        12,
+        6
+      ],
+      "article_hint": [
+        6,
+        22
+      ]
+    }
+  },
+  "lessons": [
+    "Ensure article-specific answers rely on obscure details found exclusively within the full text rather than general knowledge known to all readers.",
+    "Avoid using widely recognized global entities or famous franchises as article answers to prevent cross-topic leaks from headlines or general awareness.",
+    "Restrict article answers to distinctive proper nouns and specific names known only to dedicated readers rather than common everyday nouns.",
+    "Provide sufficient context within article clues so that dedicated fans can successfully identify niche figures without leaving them guessing."
+  ],
+  "rounds": 5
+}

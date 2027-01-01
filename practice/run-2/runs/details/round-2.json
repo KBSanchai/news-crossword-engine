@@ -1,0 +1,316 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-2",
+    "news_date": "2026-12-14",
+    "grid": [
+      "####BROOK",
+      "#P##R##F#",
+      "MARIAN#W#",
+      "#P##S##A#",
+      "TACOS##T#",
+      "#G##P####",
+      "SEAVIEW##",
+      "#N##P####",
+      "TOTTENHAM"
+    ],
+    "words": [
+      {
+        "answer": "BROOK",
+        "clue": "England batsman denied lucrative overseas franchise opportunity by ECB.",
+        "topic": "sports",
+        "article": 2,
+        "style": "headline_direct",
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 5
+      },
+      {
+        "answer": "BRASSPIPE",
+        "clue": "Secret defense scheme detailing alliance support over upcoming years.",
+        "topic": "current_affairs",
+        "article": 16,
+        "style": "article_hint",
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 5
+      },
+      {
+        "answer": "OFWAT",
+        "clue": "Regulator that slapped a massive fine on South East Water.",
+        "topic": "current_affairs",
+        "article": 23,
+        "style": "article_direct",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 8
+      },
+      {
+        "answer": "PAPAGENO",
+        "clue": "Mikhail Timoshenko plays this loose-limbed, sad-clownish role.",
+        "topic": "entertainment",
+        "article": 11,
+        "style": "article_direct",
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 2
+      },
+      {
+        "answer": "MARIAN",
+        "clue": "Legendary forest heroine starring in festive theatrical productions.",
+        "topic": "entertainment",
+        "article": 15,
+        "style": "article_direct",
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 1
+      },
+      {
+        "answer": "TACOS",
+        "clue": "Celebrity chef showcases festive party snacks and leftover pies.",
+        "topic": "entertainment",
+        "article": 10,
+        "style": "article_hint",
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "answer": "SEAVIEW",
+        "clue": "Off-Broadway theatre hosting a scaled-down musical revival.",
+        "topic": "entertainment",
+        "article": 12,
+        "style": "article_hint",
+        "id": "6A",
+        "direction": "across",
+        "row": 7,
+        "col": 1
+      },
+      {
+        "answer": "TOTTENHAM",
+        "clue": "Top-tier visiting football club hands opponents a festive present.",
+        "topic": "sports",
+        "article": 1,
+        "style": "headline_direct",
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 1
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BROOK",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "TOTTENHAM",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "OFWAT",
+          "correct": true,
+          "confidence": 80.0,
+          "why": "general"
+        },
+        {
+          "word": "4A",
+          "guess": "MARIAN",
+          "correct": true,
+          "confidence": 70.0,
+          "why": "general"
+        },
+        {
+          "word": "5A",
+          "guess": "JAMIE",
+          "correct": false,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PAPAGENO",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "4A",
+          "guess": "MARIAN",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "5A",
+          "guess": "JAMIE",
+          "correct": false,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "6A",
+          "guess": "SEAVIEW",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "1A",
+          "guess": "BROOK",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "TOTTENHAM",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "2D",
+          "guess": "OFWAT",
+          "correct": true,
+          "confidence": 80.0,
+          "why": "headline"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BROOK",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "1D",
+          "guess": "BRASSPIPE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "OFWAT",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "TOTTENHAM",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "4A",
+          "guess": "BARBAR",
+          "correct": false,
+          "confidence": 0.0,
+          "why": ""
+        },
+        {
+          "word": "5A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 2,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 2,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 1
+    },
+    "recipe_used": {
+      "current_affairs/article_direct": 1,
+      "current_affairs/article_hint": 1,
+      "entertainment/article_direct": 2,
+      "entertainment/article_hint": 2,
+      "sports/headline_direct": 2
+    },
+    "candidates": 46,
+    "rejected_by_code": {
+      "clue copies the headline": 2,
+      "bad answer or style": 3,
+      "not in its article": 1
+    },
+    "clues_edited": 6,
+    "expected_hit_chance": 0.58
+  }
+}

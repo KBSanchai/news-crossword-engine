@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-16",
+  "grid": [
+    "MCCONNELL",
+    "###L#####",
+    "###Y#FTC#",
+    "#C#M#L#D#",
+    "PROPHETS#",
+    "#O#I#M###",
+    "DOECHII##",
+    "#K#S#N###",
+    "#####G###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "MCCONNELL",
+      "clue": "Scorer of the opening goal in Liverpool's Carabao Cup win",
+      "topic": "sports",
+      "source": {
+        "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
+        "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "OLYMPICS",
+      "clue": "2012 London gathering cited by Burnham as a time of national unity.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham admits he will cut public spending to fund 10-year plan",
+        "url": "https://www.theguardian.com/politics/2026/dec/16/burnham-admits-he-will-cut-public-spending-to-fund-10-year-plan",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "FTC",
+      "clue": "Agency settling with Google over children's online privacy violations.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "FLEMING",
+      "clue": "New coach preparing for his first red-ball match with England",
+      "topic": "sports",
+      "source": {
+        "title": "Peak South Africa pose daunting test for Fleming’s red-ball coaching bow with England",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/peak-south-africa-stephen-fleming-england-first-test",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "CDS",
+      "clue": "Retail parent company impacted by a recent digital security breach.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The Range, Homebase and Wilko hit by cybersecurity incident",
+        "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "CROOK",
+      "clue": "Creator of a whimsical 2026 series featuring homunculi in a shed",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 50 best TV shows of 2026: No 4 – Small Prophets",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/16/the-50-best-tv-shows-of-2026-no-4-small-prophets",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "PROPHETS",
+      "clue": "Minor characters in a 2026 comedy series about northern solitude",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 50 best TV shows of 2026: No 4 – Small Prophets",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/16/the-50-best-tv-shows-of-2026-no-4-small-prophets",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "DOECHII",
+      "clue": "Artist facing legal action over an unauthorized sample of a 2011 hit",
+      "topic": "entertainment",
+      "source": {
+        "title": "Doechii blames record label for uncleared Gotye sample amid $10m lawsuit",
+        "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
+        "published_date": "2026-12-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "FTC"
+        },
+        {
+          "word": "3D",
+          "guess": "FLEMING"
+        },
+        {
+          "word": "7A",
+          "guess": "DOECHII"
+        },
+        {
+          "word": "1A",
+          "guess": "MCCONNELL"
+        },
+        {
+          "word": "6A",
+          "guess": "PROPHETS"
+        },
+        {
+          "word": "4D",
+          "guess": "CDS"
+        },
+        {
+          "word": "2D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "FTC"
+        },
+        {
+          "word": "3D",
+          "guess": "FLEMING"
+        },
+        {
+          "word": "5D",
+          "guess": "CROOK"
+        },
+        {
+          "word": "6A",
+          "guess": "PROPHETS"
+        },
+        {
+          "word": "7A",
+          "guess": "DOECHII"
+        },
+        {
+          "word": "2D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "4D",
+          "guess": "CDS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "OLYMPICS"
+        },
+        {
+          "word": "3A",
+          "guess": "FTC"
+        },
+        {
+          "word": "3D",
+          "guess": "FLEMING"
+        },
+        {
+          "word": "4D",
+          "guess": "CDS"
+        },
+        {
+          "word": "6A",
+          "guess": "PROPHETS"
+        },
+        {
+          "word": "7A",
+          "guess": "DOECHII"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

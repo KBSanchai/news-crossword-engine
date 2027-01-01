@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-15",
+  "grid": [
+    "###MAYHEW",
+    "DOHA#####",
+    "E##R##P#B",
+    "P##V##R#U",
+    "P##E##A#R",
+    "##CLAYTON",
+    "######L#H",
+    "######E#A",
+    "##MANBY#M"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "MAYHEW",
+      "clue": "Tusk charity leader who joined Cleese on stage",
+      "topic": "entertainment",
+      "source": {
+        "title": "A ‘miserable’ shoot and ‘pathetic’ ending – yet John Cleese raises a goblet to Monty Python and the Holy Grail",
+        "url": "https://www.theguardian.com/stage/2026/dec/15/john-cleese-monty-python-and-the-holy-grail",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MARVEL",
+      "clue": "Comic book cinematic universe hits the skids in Doomsday",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
+        "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "DOHA",
+      "clue": "Middle Eastern capital where M16 chief spoke",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new | Patrick Wintour",
+        "url": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "DEPP",
+      "clue": "Emmy nominee Allen Hughes to helm actor's streaming project",
+      "topic": "entertainment",
+      "source": {
+        "title": "Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’",
+        "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "PRATLEY",
+      "clue": "Financial writer argues PM needs to clarify state ownership",
+      "topic": "current_affairs",
+      "source": {
+        "title": "South East Water’s funding flop makes it clear: Burnham must define ‘public control’ | Nils Pratley",
+        "url": "https://www.theguardian.com/business/2026/dec/15/south-east-waters-funding-flop-makes-it-clear-burnham-must-define-public-control",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "BURNHAM",
+      "clue": "The British prime minister hopes to broker an international agreement on artificial intelligence safety.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+        "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "CLAYTON",
+      "clue": "Welsh major winner eliminated by world No 84",
+      "topic": "sports",
+      "source": {
+        "title": "Hunt stuns Clayton and Searle edges out Sykes on day of PDC World Darts drama",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/pdc-world-darts-ryan-searle-tom-sykes-jonny-clayton-archie-self",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "MANBY",
+      "clue": "Darts competitor who won a tense deciding leg",
+      "topic": "sports",
+      "source": {
+        "title": "Hunt stuns Clayton and Searle edges out Sykes on day of PDC World Darts drama",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/pdc-world-darts-ryan-searle-tom-sykes-jonny-clayton-archie-self",
+        "published_date": "2026-12-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CLAYTON"
+        },
+        {
+          "word": "1D",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "3D",
+          "guess": "PRATLEY"
+        },
+        {
+          "word": "1A",
+          "guess": "MARTON"
+        },
+        {
+          "word": "2A",
+          "guess": "DOHA"
+        },
+        {
+          "word": "2D",
+          "guess": "DANA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MAYHEW"
+        },
+        {
+          "word": "1D",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "2D",
+          "guess": "DEPP"
+        },
+        {
+          "word": "3D",
+          "guess": "PRATLEY"
+        },
+        {
+          "word": "5A",
+          "guess": "CLAYTON"
+        },
+        {
+          "word": "2A",
+          "guess": "DOHA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PRATLEY"
+        },
+        {
+          "word": "4D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "2A",
+          "guess": "DOHA"
+        },
+        {
+          "word": "5A",
+          "guess": "CLAYTON"
+        },
+        {
+          "word": "1D",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "1A",
+          "guess": "MANTON"
+        },
+        {
+          "word": "2D",
+          "guess": "DEAN"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

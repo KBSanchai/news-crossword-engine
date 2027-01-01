@@ -1,0 +1,325 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-5",
+    "news_date": "2026-12-17",
+    "grid": [
+      "#########",
+      "#########",
+      "GABLE#D#L",
+      "I##O##O#O",
+      "U#TRIBE#U",
+      "F##D##C#P",
+      "FORSYTH#A",
+      "R#####I#L",
+      "E#RODRIGO"
+    ],
+    "words": [
+      {
+        "answer": "GABLE",
+        "clue": "Cinema icon whose image was recently licensed by his son for a digital project.",
+        "topic": "entertainment",
+        "article": 13,
+        "style": "headline_direct",
+        "id": "1A",
+        "direction": "across",
+        "row": 3,
+        "col": 1
+      },
+      {
+        "answer": "GIUFFRE",
+        "clue": "Accuser who alleged inappropriate encounters with a royal figure.",
+        "topic": "entertainment",
+        "article": 10,
+        "style": "article_direct",
+        "id": "1D",
+        "direction": "down",
+        "row": 3,
+        "col": 1
+      },
+      {
+        "answer": "LORDS",
+        "clue": "Parliament's upper chamber targeted in a sweeping reform proposal.",
+        "topic": "current_affairs",
+        "article": 19,
+        "style": "headline_direct",
+        "id": "2D",
+        "direction": "down",
+        "row": 3,
+        "col": 4
+      },
+      {
+        "answer": "DOECHII",
+        "clue": "Performer invited to perform at a California charity concert.",
+        "topic": "entertainment",
+        "article": 9,
+        "style": "article_hint",
+        "id": "3D",
+        "direction": "down",
+        "row": 3,
+        "col": 7
+      },
+      {
+        "answer": "LOUPALO",
+        "clue": "Fleetwood player who nearly caught out the England goalkeeper with a swift flank run.",
+        "topic": "sports",
+        "article": 1,
+        "style": "article_hint",
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 9
+      },
+      {
+        "answer": "TRIBE",
+        "clue": "Cricketer relishing his standout international first appearance.",
+        "topic": "sports",
+        "article": 0,
+        "style": "headline_direct",
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 3
+      },
+      {
+        "answer": "FORSYTH",
+        "clue": "Peer who warned that reform plans could trigger legislative gridlock.",
+        "topic": "current_affairs",
+        "article": 19,
+        "style": "article_hint",
+        "id": "6A",
+        "direction": "across",
+        "row": 7,
+        "col": 1
+      },
+      {
+        "answer": "RODRIGO",
+        "clue": "Chart-topping singer who staged an all-female California concert event.",
+        "topic": "entertainment",
+        "article": 9,
+        "style": "headline_direct",
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 3
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GABLE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "4D",
+          "guess": "LOUPALO",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "5A",
+          "guess": "TRIBE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "LORDS",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "RODRIGO",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "1D",
+          "guess": "GIFFORD",
+          "correct": false,
+          "confidence": 0.0,
+          "why": "general"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GABLE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "1D",
+          "guess": "GIUFFRE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "DOECHII",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "5A",
+          "guess": "TRIBE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "RODRIGO",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "LORDS",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GABLE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "LORDS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "5A",
+          "guess": "TRIBE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "FORSYTH",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_direct": 2,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 2
+    },
+    "recipe_used": {
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 1,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_direct": 2,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 1
+    },
+    "candidates": 40,
+    "rejected_by_code": {
+      "clue copies the headline": 7,
+      "bad answer or style": 6,
+      "not in its article": 1
+    },
+    "clues_edited": 8,
+    "expected_hit_chance": 0.65
+  }
+}

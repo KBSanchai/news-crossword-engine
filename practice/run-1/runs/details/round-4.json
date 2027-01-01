@@ -1,0 +1,323 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-4",
+    "news_date": "2026-12-27",
+    "grid": [
+      "######TUC",
+      "DEVON###R",
+      "##O###D#O",
+      "##D###R#S",
+      "#BALLHAUS",
+      "##F###Y##",
+      "#KOLKATA#",
+      "##N###O##",
+      "#YETSENGA"
+    ],
+    "words": [
+      {
+        "answer": "TUC",
+        "clue": "Union pointing out that increased prosperity fails to improve household finances.",
+        "topic": "current_affairs",
+        "article": 23,
+        "style": "article_hint",
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 7
+      },
+      {
+        "answer": "CROSS",
+        "clue": "2018 world champion waiting in the wings for a monumental showdown with darts' newest teenage sensation",
+        "topic": "sports",
+        "article": 0,
+        "style": "article_hint",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 9
+      },
+      {
+        "answer": "DEVON",
+        "clue": "South-West English county where beating Saracens brings extra holiday joy",
+        "topic": "sports",
+        "article": 2,
+        "style": "article_direct",
+        "id": "3A",
+        "direction": "across",
+        "row": 2,
+        "col": 1
+      },
+      {
+        "answer": "VODAFONE",
+        "clue": "Major mobile network operator hit by a security breach impacting user files.",
+        "topic": "current_affairs",
+        "article": 17,
+        "style": "headline_direct",
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 3
+      },
+      {
+        "answer": "DRAYTON",
+        "clue": "Rising PDC star who was once close to swapping the oche for a career playing golf in America",
+        "topic": "sports",
+        "article": 0,
+        "style": "article_direct",
+        "id": "5D",
+        "direction": "down",
+        "row": 3,
+        "col": 7
+      },
+      {
+        "answer": "BALLHAUS",
+        "clue": "Cinematographer who worked on The Devil Wears Prada and its sequel",
+        "topic": "entertainment",
+        "article": 14,
+        "style": "article_direct",
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 2
+      },
+      {
+        "answer": "KOLKATA",
+        "clue": "West Bengal capital where a screening was disrupted by Hindu nationalists",
+        "topic": "entertainment",
+        "article": 8,
+        "style": "article_direct",
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 2
+      },
+      {
+        "answer": "YETSENGA",
+        "clue": "ANZ chief economist who warned about the risk of cascading AI-powered cyber-attacks.",
+        "topic": "current_affairs",
+        "article": 19,
+        "style": "article_direct",
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 2
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CROSS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3A",
+          "guess": "DEVON",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "4D",
+          "guess": "VODAFONE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "5D",
+          "guess": "DRAYTON",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "1A",
+          "guess": "TUC",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "general"
+        },
+        {
+          "word": "7A",
+          "guess": "KOLKATA",
+          "correct": true,
+          "confidence": 80.0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headlines"
+        },
+        {
+          "word": "8A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headlines"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "DEVON",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "VODAFONE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "BALLHAUS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "KOLKATA",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "1A",
+          "guess": "CGU",
+          "correct": false,
+          "confidence": 20.0,
+          "why": "letters"
+        },
+        {
+          "word": "2D",
+          "guess": "CROSS",
+          "correct": true,
+          "confidence": 20.0,
+          "why": "letters"
+        },
+        {
+          "word": "5D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        },
+        {
+          "word": "8A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "TUC",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3A",
+          "guess": "DEVON",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "VODAFONE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "8A",
+          "guess": "YETSENGA",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "KOLKATA",
+          "correct": true,
+          "confidence": 80.0,
+          "why": "general"
+        },
+        {
+          "word": "6A",
+          "guess": "BALLHAUS",
+          "correct": true,
+          "confidence": 75.0,
+          "why": "general"
+        },
+        {
+          "word": "2D",
+          "guess": "CROSS",
+          "correct": true,
+          "confidence": 60.0,
+          "why": "letters"
+        },
+        {
+          "word": "5D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/article_direct": 1,
+      "current_affairs/article_hint": 1,
+      "entertainment/article_direct": 2,
+      "sports/article_direct": 1,
+      "sports/headline_direct": 3
+    },
+    "recipe_used": {
+      "current_affairs/article_direct": 1,
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 1,
+      "entertainment/article_direct": 2,
+      "sports/article_direct": 2,
+      "sports/article_hint": 1
+    },
+    "candidates": 28,
+    "rejected_by_code": {
+      "clue copies the headline": 8,
+      "bad answer or style": 9,
+      "not in its article": 4
+    },
+    "clues_edited": 2,
+    "expected_hit_chance": 0.56
+  }
+}

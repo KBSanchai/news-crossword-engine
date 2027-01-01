@@ -1,0 +1,324 @@
+{
+  "puzzle": {
+    "puzzle_id": "final-2",
+    "news_date": "2026-12-19",
+    "grid": [
+      "#DOOMSDAY",
+      "#####I##U",
+      "###LEMONS",
+      "##A##P##U",
+      "BURNHAM#F",
+      "##T##T###",
+      "#ZERBI###",
+      "##T##C###",
+      "#GAKPO###"
+    ],
+    "words": [
+      {
+        "answer": "DOOMSDAY",
+        "clue": "Marvel blockbuster featuring multiversal chaos and a returning villain",
+        "topic": "entertainment",
+        "article": 13,
+        "style": "headline_direct",
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 2
+      },
+      {
+        "answer": "SIMPATICO",
+        "clue": "Collaborator who adapted Dickens for a festive Opera North production",
+        "topic": "entertainment",
+        "article": 9,
+        "style": "article_hint",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 6
+      },
+      {
+        "answer": "YUSUF",
+        "clue": "Politician scanning the Channel for migrant vessels on Christmas Day",
+        "topic": "current_affairs",
+        "article": 19,
+        "style": "article_hint",
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 9
+      },
+      {
+        "answer": "LEMONS",
+        "clue": "Fruit truckload suggested to absorb negative energy for United's manager",
+        "topic": "sports",
+        "article": 5,
+        "style": "article_hint",
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 4
+      },
+      {
+        "answer": "ARTETA",
+        "clue": "North London boss marking seven years at the helm",
+        "topic": "sports",
+        "article": 1,
+        "style": "headline_direct",
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 3
+      },
+      {
+        "answer": "BURNHAM",
+        "clue": "Greater Manchester mayor demanding an end to leaks regarding the monarch",
+        "topic": "current_affairs",
+        "article": 16,
+        "style": "headline_direct",
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "answer": "ZERBI",
+        "clue": "Fuming manager lamenting a denied spot-kick after Anfield defeat",
+        "topic": "sports",
+        "article": 3,
+        "style": "headline_direct",
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 2
+      },
+      {
+        "answer": "GAKPO",
+        "clue": "Dutch forward whose brace sank visiting Spurs",
+        "topic": "sports",
+        "article": 7,
+        "style": "headline_direct",
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 2
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "AVENGERS",
+          "correct": false,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "4A",
+          "guess": "LEMONS",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "5D",
+          "guess": "ARTETA",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "6A",
+          "guess": "BURNHAM",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "8A",
+          "guess": "GAKPO",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "ZERBI",
+          "correct": true,
+          "confidence": 70.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "letters"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "AVENGERS",
+          "correct": false,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "SIMPATICO",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "5D",
+          "guess": "ARTETA",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "BURNHAM",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "ZERBI",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "8A",
+          "guess": "GAKPO",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "4A",
+          "guess": "LEMONS",
+          "correct": true,
+          "confidence": 50.0,
+          "why": "general"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "BURNHAM",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "1A",
+          "guess": "AVENGERS",
+          "correct": false,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "5D",
+          "guess": "ARTETA",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "8A",
+          "guess": "GAKPO",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "3D",
+          "guess": "YUSUF",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "ZERBI",
+          "correct": true,
+          "confidence": 85.0,
+          "why": "headline"
+        },
+        {
+          "word": "4A",
+          "guess": "LEMONS",
+          "correct": true,
+          "confidence": 40.0,
+          "why": "general"
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "letters"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_direct": 2,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 2
+    },
+    "recipe_used": {
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_direct": 1,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 3
+    },
+    "candidates": 35,
+    "rejected_by_code": {
+      "clue copies the headline": 1,
+      "bad answer or style": 6,
+      "not in its article": 4
+    },
+    "clues_edited": 7,
+    "expected_hit_chance": 0.69
+  }
+}

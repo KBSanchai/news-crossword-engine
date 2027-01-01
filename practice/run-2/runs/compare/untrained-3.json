@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "untrained-3",
+  "news_date": "2026-12-20",
+  "grid": [
+    "######S#M",
+    "####B#P#A",
+    "#B##U#I#H",
+    "#A##R#LAM",
+    "ARSENAL#O",
+    "#R##H#E#O",
+    "#E##A#RED",
+    "#THAMES##",
+    "#T#######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "SPILLERS",
+      "clue": "Historic Welsh music merchant where a future star bought his vinyl.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘The song I want at my funeral? I’ll make my mind up on the day’: Shakin’ Stevens’ honest playlist",
+        "url": "https://www.theguardian.com/music/2026/dec/20/shakin-stevens-honest-playlist-interview-ray-charles-rolling-stones-dylan",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "MAHMOOD",
+      "clue": "Cabinet minister who cited a disputed ten-billion-pound figure for visa shifts.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
+        "url": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "BURNHAM",
+      "clue": "Politician pursuing changes to the upper chamber in a recent opinion piece.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
+        "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "BARRETT",
+      "clue": "Rugby union legend whose upcoming stint with the Bears is highly anticipated.",
+      "topic": "sports",
+      "source": {
+        "title": "Bristol hold off Harlequins to move into title contention before Barrett era starts",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/bristol-harlequins-prem-rugby-union-match-report",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 7,
+      "answer": "LAM",
+      "clue": "Coach overseeing a West Country rugby squad chasing top-tier glory.",
+      "topic": "sports",
+      "source": {
+        "title": "Bristol hold off Harlequins to move into title contention before Barrett era starts",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/bristol-harlequins-prem-rugby-union-match-report",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ARSENAL",
+      "clue": "North London club that surprisingly faltered during a bizarre league fixture.",
+      "topic": "sports",
+      "source": {
+        "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
+        "url": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 7,
+      "answer": "RED",
+      "clue": "Overprotective animated bird voiced by Jason Sudeikis in a third franchise installment.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The best (and worst) new films to watch on Boxing Day in Australia ",
+        "url": "https://www.theguardian.com/film/2026/dec/21/the-best-and-worst-new-films-to-watch-on-boxing-day-in-australia",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "THAMES",
+      "clue": "Capital river walked upon by a famous illusionist during a 2011 stunt.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dynamo vs Houdini review – these magic tricks are so implausible that they’re just annoying",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/dynamo-vs-houdini-review-steven-frayne",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "4D",
+          "guess": "BARRETT"
+        },
+        {
+          "word": "5A",
+          "guess": "LAM"
+        },
+        {
+          "word": "6A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SPILLERS"
+        },
+        {
+          "word": "7A",
+          "guess": "RED"
+        },
+        {
+          "word": "8A",
+          "guess": "THAMES"
+        },
+        {
+          "word": "6A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "3D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "4D",
+          "guess": "BARRETT"
+        },
+        {
+          "word": "2D",
+          "guess": "LABOURD"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MAHMOOD"
+        },
+        {
+          "word": "3D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "4D",
+          "guess": "BARRETT"
+        },
+        {
+          "word": "6A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "8A",
+          "guess": "THAMES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "JAM"
+        },
+        {
+          "word": "7A",
+          "guess": "RED"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

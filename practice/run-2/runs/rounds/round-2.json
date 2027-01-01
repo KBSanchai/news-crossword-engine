@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-14",
+  "grid": [
+    "####BROOK",
+    "#P##R##F#",
+    "MARIAN#W#",
+    "#P##S##A#",
+    "TACOS##T#",
+    "#G##P####",
+    "SEAVIEW##",
+    "#N##P####",
+    "TOTTENHAM"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "BROOK",
+      "clue": "England batsman denied lucrative overseas franchise opportunity by ECB.",
+      "topic": "sports",
+      "source": {
+        "title": "Harry Brook’s request to pursue £7.75m Pakistan T20 league deal rejected by ECB",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/harry-brook-request-pakistan-t20-league-deal-rejected-ecb-cricket",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "BRASSPIPE",
+      "clue": "Secret defense scheme detailing alliance support over upcoming years.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK prepares new war plan in event of Russian attack",
+        "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "OFWAT",
+      "clue": "Regulator that slapped a massive fine on South East Water.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "South East Water shelves cash plan as investors balk at regulatory uncertainty",
+        "url": "https://www.theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "PAPAGENO",
+      "clue": "Mikhail Timoshenko plays this loose-limbed, sad-clownish role.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Magic Flute review – the Royal Opera orchestra play beautifully for Stasevska ",
+        "url": "https://www.theguardian.com/culture/2026/dec/14/the-magic-flute-review-royal-opera-house-dalia-stasevska-david-mcvicar",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "MARIAN",
+      "clue": "Legendary forest heroine starring in festive theatrical productions.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Robin Hood rides again this winter – here’s why the legend still hits the target",
+        "url": "https://www.theguardian.com/stage/2026/dec/14/robin-hood-legend-east-london-wales-theatre-royal-stratford-east-sherman-cardiff",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "TACOS",
+      "clue": "Celebrity chef showcases festive party snacks and leftover pies.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Jamie Oliver’s easy and delicious Christmas treats",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/14/tv-tonight-monday-14-dec",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "SEAVIEW",
+      "clue": "Off-Broadway theatre hosting a scaled-down musical revival.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Spring Awakening review – beloved musical reawakens for an underpowered revival",
+        "url": "https://www.theguardian.com/stage/2026/dec/14/spring-awakening-review",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "TOTTENHAM",
+      "clue": "Top-tier visiting football club hands opponents a festive present.",
+      "topic": "sports",
+      "source": {
+        "title": "Hull accept Tottenham’s festive gifts to climb into top six after Kinsky clanger",
+        "url": "https://www.theguardian.com/football/2026/dec/14/hull-tottenham-premier-league-match-report",
+        "published_date": "2026-12-14"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BROOK"
+        },
+        {
+          "word": "7A",
+          "guess": "TOTTENHAM"
+        },
+        {
+          "word": "2D",
+          "guess": "OFWAT"
+        },
+        {
+          "word": "4A",
+          "guess": "MARIAN"
+        },
+        {
+          "word": "5A",
+          "guess": "JAMIE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PAPAGENO"
+        },
+        {
+          "word": "4A",
+          "guess": "MARIAN"
+        },
+        {
+          "word": "5A",
+          "guess": "JAMIE"
+        },
+        {
+          "word": "6A",
+          "guess": "SEAVIEW"
+        },
+        {
+          "word": "1A",
+          "guess": "BROOK"
+        },
+        {
+          "word": "7A",
+          "guess": "TOTTENHAM"
+        },
+        {
+          "word": "2D",
+          "guess": "OFWAT"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BROOK"
+        },
+        {
+          "word": "1D",
+          "guess": "BRASSPIPE"
+        },
+        {
+          "word": "2D",
+          "guess": "OFWAT"
+        },
+        {
+          "word": "7A",
+          "guess": "TOTTENHAM"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "BARBAR"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

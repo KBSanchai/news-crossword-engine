@@ -1,0 +1,299 @@
+{
+  "puzzle": {
+    "puzzle_id": "untrained-1",
+    "news_date": "2026-12-18",
+    "grid": [
+      "##B#C####",
+      "#MACHINE#",
+      "##K#E#E##",
+      "##E#R#E#H",
+      "##RONALDO",
+      "####O###N",
+      "#BILBAO#O",
+      "####Y###R",
+      "##DELHI##"
+    ],
+    "words": [
+      {
+        "answer": "BAKER",
+        "clue": "Destructive fast bowler who troubled the Proteas captain.",
+        "topic": "sports",
+        "article": 2,
+        "style": "headline_direct",
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 3
+      },
+      {
+        "answer": "CHERNOBYL",
+        "clue": "Meltdown metaphor used by a departed tech specialist.",
+        "topic": "current_affairs",
+        "article": 18,
+        "style": "headline_direct",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 5
+      },
+      {
+        "answer": "MACHINE",
+        "clue": "Collaborator responsible for spectacular costumes in Holiday Sauce",
+        "topic": "entertainment",
+        "article": 12,
+        "style": "article_hint",
+        "id": "3A",
+        "direction": "across",
+        "row": 2,
+        "col": 2
+      },
+      {
+        "answer": "NEEL",
+        "clue": "Departed AI specialist warning about rapid technological development.",
+        "topic": "current_affairs",
+        "article": 18,
+        "style": "article_hint",
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 7
+      },
+      {
+        "answer": "HONOR",
+        "clue": "Green space facing local opposition over graveyard expansion proposals.",
+        "topic": "sports",
+        "article": 5,
+        "style": "article_hint",
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 9
+      },
+      {
+        "answer": "RONALDO",
+        "clue": "Veterans ego handled poorly by a timid international coach.",
+        "topic": "sports",
+        "article": 3,
+        "style": "article_hint",
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 3
+      },
+      {
+        "answer": "BILBAO",
+        "clue": "Basque municipality that hosted an early gallery branch overseas.",
+        "topic": "entertainment",
+        "article": 11,
+        "style": "article_direct",
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 2
+      },
+      {
+        "answer": "DELHI",
+        "clue": "IPL franchise that recently invested heavily in a young English quick.",
+        "topic": "sports",
+        "article": 2,
+        "style": "article_direct",
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 3
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BAKER",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "CHERNOBYL",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "RONALDO",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "BILBAO",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "general"
+        },
+        {
+          "word": "8A",
+          "guess": "DELHI",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "letters"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "5D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "3A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BAKER",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "CHERNOBYL",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3A",
+          "guess": "MASHIRO",
+          "correct": false,
+          "confidence": 0.0,
+          "why": ""
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "article"
+        },
+        {
+          "word": "5D",
+          "guess": "PARKS",
+          "correct": false,
+          "confidence": 0.0,
+          "why": ""
+        },
+        {
+          "word": "6A",
+          "guess": "RONALDO",
+          "correct": true,
+          "confidence": 0.0,
+          "why": ""
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "8A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/headline_direct": 1,
+      "current_affairs/headline_hint": 1,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_hint": 1,
+      "sports/article_direct": 1,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 1
+    },
+    "recipe_used": {
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 1,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 1,
+      "sports/article_direct": 1,
+      "sports/article_hint": 2,
+      "sports/headline_direct": 1
+    },
+    "candidates": 41,
+    "rejected_by_code": {
+      "bad answer or style": 3,
+      "clue copies the headline": 5,
+      "not in its article": 2
+    },
+    "clues_edited": 7,
+    "expected_hit_chance": 0.33
+  }
+}

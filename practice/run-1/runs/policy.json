@@ -1,0 +1,48 @@
+{
+  "counts": {
+    "own": {
+      "headline_direct": [
+        12,
+        2
+      ],
+      "headline_hint": [
+        4,
+        2
+      ],
+      "article_direct": [
+        16,
+        1
+      ],
+      "article_hint": [
+        9,
+        2
+      ]
+    },
+    "other": {
+      "headline_direct": [
+        22,
+        4
+      ],
+      "headline_hint": [
+        7,
+        3
+      ],
+      "article_direct": [
+        12,
+        20
+      ],
+      "article_hint": [
+        10,
+        10
+      ]
+    }
+  },
+  "lessons": [
+    "Ensure proper nouns in headline hints feature enough distinguishing traits to prevent players from defaulting to the most common family names or archetypes.",
+    "Avoid anchoring direct clues to obscure personal bylines or niche contributors that lack broad public recognition.",
+    "Anchor direct article clues with distinct geographical or physical identifiers so readers unfamiliar with the deep lore can still deduce the answer.",
+    "Keep metaphor-based clues grounded in universally recognized experiences rather than overly subjective critical reviews.",
+    "Refine biographical clues by ensuring the defining trait or quote strongly eliminates similarly spelled surname distractors."
+  ],
+  "rounds": 5
+}

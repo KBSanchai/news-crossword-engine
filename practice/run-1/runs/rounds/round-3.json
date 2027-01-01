@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#########",
+    "##P#A####",
+    "##HARJO#K",
+    "##I#T#D#O",
+    "WILDE#U#K",
+    "##P#T#D#T",
+    "###BAVUMA",
+    "########I",
+    "##BRISTOL"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "PHILP",
+      "clue": "Politician who sailed a fishing vessel near a French naval vessel.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace",
+        "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "ARTETA",
+      "clue": "Manager favoring high-scoring thrills over clean sheets.",
+      "topic": "sports",
+      "source": {
+        "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+        "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "HARJO",
+      "clue": "Creator behind Reservation Dogs and The Lowdown.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Lowdown review – can someone please shower Ethan Hawke with all the awards?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "ODUDU",
+      "clue": "Reality TV participant who discussed her grueling jungle ordeal.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘It was psychological warfare’: AJ Odudu on her I’m a Celebrity jungle nightmare",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/aj-odudu-on-her-im-a-celebrity-jungle-nightmare-mariella-frostrup",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "KOKTAIL",
+      "clue": "Runner-up in the King George VI Chase.",
+      "topic": "sports",
+      "source": {
+        "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "WILDE",
+      "clue": "Performer in a relationship comedy with Seth Rogen.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "BAVUMA",
+      "clue": "Proteas skipper who anchored the innings against England.",
+      "topic": "sports",
+      "source": {
+        "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "BRISTOL",
+      "clue": "European hub for ketamine according to sewer analysis.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on ",
+        "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "7A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "4D",
+          "guess": "ODUDU"
+        },
+        {
+          "word": "5D",
+          "guess": "KOKTAIL"
+        },
+        {
+          "word": "3A",
+          "guess": "HARJO"
+        },
+        {
+          "word": "1D",
+          "guess": "AHOYS"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "BERLINL"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "HARJO"
+        },
+        {
+          "word": "4D",
+          "guess": "ODUDU"
+        },
+        {
+          "word": "7A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "6A",
+          "guess": "WILDE"
+        },
+        {
+          "word": "2D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PHILP"
+        },
+        {
+          "word": "2D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "4D",
+          "guess": "ODUDU"
+        },
+        {
+          "word": "7A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "8A",
+          "guess": "BRISTOL"
+        },
+        {
+          "word": "3A",
+          "guess": "HARJO"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

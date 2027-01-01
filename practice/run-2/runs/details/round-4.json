@@ -1,0 +1,325 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-4",
+    "news_date": "2026-12-16",
+    "grid": [
+      "MCCONNELL",
+      "###L#####",
+      "###Y#FTC#",
+      "#C#M#L#D#",
+      "PROPHETS#",
+      "#O#I#M###",
+      "DOECHII##",
+      "#K#S#N###",
+      "#####G###"
+    ],
+    "words": [
+      {
+        "answer": "MCCONNELL",
+        "clue": "Scorer of the opening goal in Liverpool's Carabao Cup win",
+        "topic": "sports",
+        "article": 3,
+        "style": "article_hint",
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 1
+      },
+      {
+        "answer": "OLYMPICS",
+        "clue": "2012 London gathering cited by Burnham as a time of national unity.",
+        "topic": "current_affairs",
+        "article": 19,
+        "style": "article_hint",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 4
+      },
+      {
+        "answer": "FTC",
+        "clue": "Agency settling with Google over children's online privacy violations.",
+        "topic": "current_affairs",
+        "article": 18,
+        "style": "headline_direct",
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 6
+      },
+      {
+        "answer": "FLEMING",
+        "clue": "New coach preparing for his first red-ball match with England",
+        "topic": "sports",
+        "article": 0,
+        "style": "headline_direct",
+        "id": "3D",
+        "direction": "down",
+        "row": 3,
+        "col": 6
+      },
+      {
+        "answer": "CDS",
+        "clue": "Retail parent company impacted by a recent digital security breach.",
+        "topic": "current_affairs",
+        "article": 17,
+        "style": "article_direct",
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 8
+      },
+      {
+        "answer": "CROOK",
+        "clue": "Creator of a whimsical 2026 series featuring homunculi in a shed",
+        "topic": "entertainment",
+        "article": 10,
+        "style": "article_hint",
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 2
+      },
+      {
+        "answer": "PROPHETS",
+        "clue": "Minor characters in a 2026 comedy series about northern solitude",
+        "topic": "entertainment",
+        "article": 10,
+        "style": "headline_direct",
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "answer": "DOECHII",
+        "clue": "Artist facing legal action over an unauthorized sample of a 2011 hit",
+        "topic": "entertainment",
+        "article": 14,
+        "style": "headline_direct",
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 1
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "FTC",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "3D",
+          "guess": "FLEMING",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "DOECHII",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "1A",
+          "guess": "MCCONNELL",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "6A",
+          "guess": "PROPHETS",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "CDS",
+          "correct": true,
+          "confidence": 75.0,
+          "why": "headline"
+        },
+        {
+          "word": "2D",
+          "guess": "OLYMPICS",
+          "correct": true,
+          "confidence": 50.0,
+          "why": "letters"
+        },
+        {
+          "word": "5D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "FTC",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "3D",
+          "guess": "FLEMING",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "5D",
+          "guess": "CROOK",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "6A",
+          "guess": "PROPHETS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "DOECHII",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "OLYMPICS",
+          "correct": true,
+          "confidence": 75.0,
+          "why": "general"
+        },
+        {
+          "word": "4D",
+          "guess": "CDS",
+          "correct": true,
+          "confidence": 40.0,
+          "why": "general"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "OLYMPICS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3A",
+          "guess": "FTC",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "FLEMING",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "CDS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "6A",
+          "guess": "PROPHETS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "DOECHII",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "5D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_direct": 2,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 2
+    },
+    "recipe_used": {
+      "current_affairs/article_direct": 1,
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_direct": 2,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 1
+    },
+    "candidates": 44,
+    "rejected_by_code": {
+      "clue copies the headline": 4,
+      "not in its article": 1,
+      "bad answer or style": 2
+    },
+    "clues_edited": 8,
+    "expected_hit_chance": 0.61
+  }
+}

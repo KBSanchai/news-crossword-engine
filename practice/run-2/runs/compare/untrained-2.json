@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "untrained-2",
+  "news_date": "2026-12-19",
+  "grid": [
+    "##CORNISH",
+    "########O",
+    "#O#A##M#L",
+    "#R#REFORM",
+    "#C#T##D#E",
+    "#AVENGERS",
+    "#S#T##L##",
+    "###ASOS##",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "CORNISH",
+      "clue": "Cricket executive penalized over misconduct allegations",
+      "topic": "sports",
+      "source": {
+        "title": "Former Middlesex CCC chief fined for saying female employee had ‘a big bum’",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/former-middlesex-ccc-chief-andrew-cornish-fined-for-saying-female-employee-had-big-bum",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "HOLMES",
+      "clue": "Disgraced tech founder attempting a comeback following prison",
+      "topic": "entertainment",
+      "source": {
+        "title": "Elizabeth Holmes is attempting to take back control. Is You Can See Everything the reason?",
+        "url": "https://www.theguardian.com/film/2026/dec/19/elizabeth-holmes-conviction-you-can-see-everything",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "ORCAS",
+      "clue": "Sea park captives featured in a famous documentary",
+      "topic": "entertainment",
+      "source": {
+        "title": "Elizabeth Holmes is attempting to take back control. Is You Can See Everything the reason?",
+        "url": "https://www.theguardian.com/film/2026/dec/19/elizabeth-holmes-conviction-you-can-see-everything",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "ARTETA",
+      "clue": "Gunners boss marking a significant anniversary in charge",
+      "topic": "sports",
+      "source": {
+        "title": "‘I am very grateful’: no seven-year itch for Arsenal’s milestone man Mikel Arteta",
+        "url": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "MODELS",
+      "clue": "Agencies demand transparency regarding synthetic digital figures in advertising",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+        "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "REFORM",
+      "clue": "Right-wing UK party whose holiday message sparked debate",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Thank God for Reform’s very white Christmas",
+        "url": "https://www.theguardian.com/politics/2026/dec/19/thank-god-reform-very-white-christmas",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "AVENGERS",
+      "clue": "Marvel franchise heading toward an apocalyptic cinematic event",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday: deaths, disappointments and doppelgangers – discuss with spoilers",
+        "url": "https://www.theguardian.com/film/2026/dec/19/avengers-doomsday-discuss-with-spoilers",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "ASOS",
+      "clue": "Online clothing seller using unannounced synthetic lookalikes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+        "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CORNISH"
+        },
+        {
+          "word": "2D",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "4D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "6A",
+          "guess": "REFORM"
+        },
+        {
+          "word": "7A",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "5D",
+          "guess": "MODELS"
+        },
+        {
+          "word": "3D",
+          "guess": "ORCAS"
+        },
+        {
+          "word": "8A",
+          "guess": "ASOS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "3D",
+          "guess": "ORCAS"
+        },
+        {
+          "word": "7A",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "4D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "6A",
+          "guess": "REFORM"
+        },
+        {
+          "word": "5D",
+          "guess": "MODELS"
+        },
+        {
+          "word": "8A",
+          "guess": "ASOS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "4D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "5D",
+          "guess": "MODELS"
+        },
+        {
+          "word": "6A",
+          "guess": "REFORM"
+        },
+        {
+          "word": "7A",
+          "guess": "AVENGERS"
+        },
+        {
+          "word": "8A",
+          "guess": "ASOS"
+        },
+        {
+          "word": "3D",
+          "guess": "ORCAS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

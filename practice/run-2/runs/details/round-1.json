@@ -1,0 +1,325 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-1",
+    "news_date": "2026-12-13",
+    "grid": [
+      "####Q#H##",
+      "##HEAVEN#",
+      "####T#N##",
+      "####A#D##",
+      "DESIREE##",
+      "U#L###R##",
+      "N#ONDAS##",
+      "E#P###O##",
+      "###TEENS#"
+    ],
+    "words": [
+      {
+        "answer": "QATAR",
+        "clue": "Peninsular state visited by Healey during recent talks.",
+        "topic": "current_affairs",
+        "article": 16,
+        "style": "article_hint",
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 5
+      },
+      {
+        "answer": "HENDERSON",
+        "clue": "Palace goalkeeper who thwarted a one-on-one attempt by Zirkzee.",
+        "topic": "sports",
+        "article": 7,
+        "style": "article_direct",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 7
+      },
+      {
+        "answer": "HEAVEN",
+        "clue": "United player involved in an accidental collision with Maguire.",
+        "topic": "sports",
+        "article": 3,
+        "style": "headline_direct",
+        "id": "3A",
+        "direction": "across",
+        "row": 2,
+        "col": 3
+      },
+      {
+        "answer": "DESIREE",
+        "clue": "Armfeldt role played by Gomez in Sondheim's waltz.",
+        "topic": "entertainment",
+        "article": 12,
+        "style": "article_direct",
+        "id": "4A",
+        "direction": "across",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "answer": "DUNE",
+        "clue": "Sci-fi franchise with a third film currently in preparation.",
+        "topic": "entertainment",
+        "article": 8,
+        "style": "article_direct",
+        "id": "4D",
+        "direction": "down",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "answer": "SLOP",
+        "clue": "Low-quality automated media clogging up social feeds.",
+        "topic": "current_affairs",
+        "article": 21,
+        "style": "headline_direct",
+        "id": "5D",
+        "direction": "down",
+        "row": 5,
+        "col": 3
+      },
+      {
+        "answer": "ONDAS",
+        "clue": "Firm dropped by Aston Martin following employee departures.",
+        "topic": "sports",
+        "article": 0,
+        "style": "headline_direct",
+        "id": "6A",
+        "direction": "across",
+        "row": 7,
+        "col": 3
+      },
+      {
+        "answer": "TEENS",
+        "clue": "Young demographic returning to cinemas for classic screenings.",
+        "topic": "entertainment",
+        "article": 8,
+        "style": "headline_hint",
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 4
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HENDERSON",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "3A",
+          "guess": "HEAVEN",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "5D",
+          "guess": "SLOP",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "ONDAS",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "TEENS",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "4A",
+          "guess": "DESIREE",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "DUNE",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "general"
+        },
+        {
+          "word": "1D",
+          "guess": "QATAR",
+          "correct": true,
+          "confidence": 75.0,
+          "why": "general"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "HEAVEN",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "5D",
+          "guess": "SLOP",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "ONDAS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "DUNE",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "TEENS",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "1D",
+          "guess": "MALAY",
+          "correct": false,
+          "confidence": 75.0,
+          "why": "general"
+        },
+        {
+          "word": "4A",
+          "guess": "DESSIRE",
+          "correct": false,
+          "confidence": 70.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "HENDERSON",
+          "correct": true,
+          "confidence": 85.0,
+          "why": "general"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "QATAR",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3A",
+          "guess": "HEAVEN",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "5D",
+          "guess": "SLOP",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "6A",
+          "guess": "ONDAS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "TEENS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "4A",
+          "guess": "DESIREE",
+          "correct": true,
+          "confidence": 70.0,
+          "why": "general"
+        },
+        {
+          "word": "2D",
+          "guess": "HENDERSON",
+          "correct": true,
+          "confidence": 80.0,
+          "why": "headlines"
+        },
+        {
+          "word": "4D",
+          "guess": "DUNE",
+          "correct": true,
+          "confidence": 80.0,
+          "why": "general"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/headline_direct": 1,
+      "current_affairs/headline_hint": 1,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_hint": 1,
+      "sports/article_direct": 1,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 1
+    },
+    "recipe_used": {
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 1,
+      "entertainment/article_direct": 2,
+      "entertainment/headline_hint": 1,
+      "sports/article_direct": 1,
+      "sports/headline_direct": 2
+    },
+    "candidates": 44,
+    "rejected_by_code": {
+      "bad answer or style": 1,
+      "clue copies the headline": 5
+    },
+    "clues_edited": 8,
+    "expected_hit_chance": 0.33
+  }
+}

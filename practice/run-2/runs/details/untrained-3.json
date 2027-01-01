@@ -1,0 +1,319 @@
+{
+  "puzzle": {
+    "puzzle_id": "untrained-3",
+    "news_date": "2026-12-20",
+    "grid": [
+      "######S#M",
+      "####B#P#A",
+      "#B##U#I#H",
+      "#A##R#LAM",
+      "ARSENAL#O",
+      "#R##H#E#O",
+      "#E##A#RED",
+      "#THAMES##",
+      "#T#######"
+    ],
+    "words": [
+      {
+        "answer": "SPILLERS",
+        "clue": "Historic Welsh music merchant where a future star bought his vinyl.",
+        "topic": "entertainment",
+        "article": 14,
+        "style": "article_direct",
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 7
+      },
+      {
+        "answer": "MAHMOOD",
+        "clue": "Cabinet minister who cited a disputed ten-billion-pound figure for visa shifts.",
+        "topic": "current_affairs",
+        "article": 23,
+        "style": "article_hint",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 9
+      },
+      {
+        "answer": "BURNHAM",
+        "clue": "Politician pursuing changes to the upper chamber in a recent opinion piece.",
+        "topic": "current_affairs",
+        "article": 16,
+        "style": "headline_direct",
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 5
+      },
+      {
+        "answer": "BARRETT",
+        "clue": "Rugby union legend whose upcoming stint with the Bears is highly anticipated.",
+        "topic": "sports",
+        "article": 4,
+        "style": "headline_direct",
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 2
+      },
+      {
+        "answer": "LAM",
+        "clue": "Coach overseeing a West Country rugby squad chasing top-tier glory.",
+        "topic": "sports",
+        "article": 4,
+        "style": "article_hint",
+        "id": "5A",
+        "direction": "across",
+        "row": 4,
+        "col": 7
+      },
+      {
+        "answer": "ARSENAL",
+        "clue": "North London club that surprisingly faltered during a bizarre league fixture.",
+        "topic": "sports",
+        "article": 5,
+        "style": "headline_direct",
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "answer": "RED",
+        "clue": "Overprotective animated bird voiced by Jason Sudeikis in a third franchise installment.",
+        "topic": "entertainment",
+        "article": 8,
+        "style": "article_hint",
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 7
+      },
+      {
+        "answer": "THAMES",
+        "clue": "Capital river walked upon by a famous illusionist during a 2011 stunt.",
+        "topic": "entertainment",
+        "article": 10,
+        "style": "article_hint",
+        "id": "8A",
+        "direction": "across",
+        "row": 8,
+        "col": 2
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BURNHAM",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "BARRETT",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "5A",
+          "guess": "LAM",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "6A",
+          "guess": "ARSENAL",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SPILLERS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "RED",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "8A",
+          "guess": "THAMES",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "6A",
+          "guess": "ARSENAL",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "3D",
+          "guess": "BURNHAM",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "BARRETT",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "2D",
+          "guess": "LABOURD",
+          "correct": false,
+          "confidence": 0.0,
+          "why": ""
+        },
+        {
+          "word": "5A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MAHMOOD",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "BURNHAM",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "4D",
+          "guess": "BARRETT",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "ARSENAL",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "8A",
+          "guess": "THAMES",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "general"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "letters"
+        },
+        {
+          "word": "5A",
+          "guess": "JAM",
+          "correct": false,
+          "confidence": 0.0,
+          "why": "letters"
+        },
+        {
+          "word": "7A",
+          "guess": "RED",
+          "correct": true,
+          "confidence": 0.0,
+          "why": "letters"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/headline_direct": 1,
+      "current_affairs/headline_hint": 1,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_hint": 1,
+      "sports/article_direct": 1,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 1
+    },
+    "recipe_used": {
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 1,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 2,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 2
+    },
+    "candidates": 41,
+    "rejected_by_code": {
+      "clue copies the headline": 5,
+      "bad answer or style": 3,
+      "not in its article": 3
+    },
+    "clues_edited": 7,
+    "expected_hit_chance": 0.33
+  }
+}

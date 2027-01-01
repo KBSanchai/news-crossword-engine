@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-18",
+  "grid": [
+    "P####COMA",
+    "A#L##H#A#",
+    "N#U##O#R#",
+    "I#K##C#T#",
+    "CMAT#O#I#",
+    "##K##L#N#",
+    "BLUEWATER",
+    "#####T#Z#",
+    "#VINTED##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "PANIC",
+      "clue": "Frantic final festive shopping period before the big day",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
+        "url": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "COMA",
+      "clue": "Suspenseful 1978 medical film featuring a Canadian star",
+      "topic": "entertainment",
+      "source": {
+        "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+        "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "CHOCOLATE",
+      "clue": "Assortment of sweet treats used to metaphorically describe surrendered dismissals",
+      "topic": "sports",
+      "source": {
+        "title": "A chocolate box of wickets: is this really the world’s No 1 Test team? | Daniel Gallan",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-south-africa-england-first-test-day-two-chocolate-box-wickets-is-this-really-worlds-number-one-test-team",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "MARTINEZ",
+      "clue": "Tactician with an agreeable personality who managed Belgium and Portugal",
+      "topic": "sports",
+      "source": {
+        "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
+        "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "LUKAKU",
+      "clue": "Star striker who featured in a talented Red Devils squad",
+      "topic": "sports",
+      "source": {
+        "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
+        "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "CMAT",
+      "clue": "Dublin-born singer who joined a music legend on a delayed chart-topper",
+      "topic": "entertainment",
+      "source": {
+        "title": "Elton John breaks Kate Bush’s record for longest path to UK No 1 with Step Into Christmas",
+        "url": "https://www.theguardian.com/music/2026/dec/18/elton-john-breaks-kate-bushs-record-for-longest-path-to-uk-no-1-with-step-into-christmas",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BLUEWATER",
+      "clue": "Large retail destination in Kent displaying heavy price cuts",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
+        "url": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "VINTED",
+      "clue": "Second-hand trading platform probing a deceptive phishing promotion",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vinted investigates fraudulent ad that directed app users to scam website",
+        "url": "https://www.theguardian.com/business/2026/dec/18/vinted-investigation-fraudulent-ad-scam-website",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PANIC"
+        },
+        {
+          "word": "2A",
+          "guess": "COMA"
+        },
+        {
+          "word": "2D",
+          "guess": "CHOCOLATE"
+        },
+        {
+          "word": "3D",
+          "guess": "MARTINEZ"
+        },
+        {
+          "word": "7A",
+          "guess": "VINTED"
+        },
+        {
+          "word": "4D",
+          "guess": "LUKAKU"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "COMA"
+        },
+        {
+          "word": "3D",
+          "guess": "MARTINEZ"
+        },
+        {
+          "word": "5A",
+          "guess": "CMAT"
+        },
+        {
+          "word": "7A",
+          "guess": "VINTED"
+        },
+        {
+          "word": "1D",
+          "guess": "PANIC"
+        },
+        {
+          "word": "2D",
+          "guess": "CHOCOLATE"
+        },
+        {
+          "word": "6A",
+          "guess": "BLUEWATER"
+        },
+        {
+          "word": "4D",
+          "guess": "LUKAKU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PANIC"
+        },
+        {
+          "word": "2A",
+          "guess": "COMA"
+        },
+        {
+          "word": "2D",
+          "guess": "CHOCOLATE"
+        },
+        {
+          "word": "3D",
+          "guess": "MARTINEZ"
+        },
+        {
+          "word": "6A",
+          "guess": "BLUEWATER"
+        },
+        {
+          "word": "7A",
+          "guess": "VINTED"
+        },
+        {
+          "word": "5A",
+          "guess": "CORK"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
