@@ -6,7 +6,8 @@ personas. After each puzzle the creator reads how they played and updates itself
 Play the final puzzles: https://kbsanchai.github.io/news-crossword-game/ (the game's code: https://github.com/KBSanchai/news-crossword-game)
 
 **Status, 1 January 2027:** the puzzles, log and comparison here come from a practice run with an older version of this code, before leaks
-and unfair clues were counted and before the editor checked facts against whole articles. The final run is on 3 January and will replace them.
+and unfair clues were counted and before the editor checked facts against whole articles. The final run is on 2 January 2027 and will
+replace them.
 
 ## Run it
 

@@ -1,5 +1,6 @@
 .env
 runs/cache/
 runs/news/
+practice/**/news/
 __pycache__/
 preview.html
