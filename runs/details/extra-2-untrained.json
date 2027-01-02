@@ -1,0 +1,319 @@
+{
+  "puzzle": {
+    "puzzle_id": "extra-2-untrained",
+    "news_date": "2026-12-22",
+    "grid": [
+      "#ADELAIDE",
+      "######P##",
+      "JANDALS#G",
+      "######W#O",
+      "PALLADIUM",
+      "####B#C#E",
+      "###ARTHUR",
+      "####I####",
+      "#FOYLES##"
+    ],
+    "words": [
+      {
+        "answer": "ADELAIDE",
+        "clue": "Midwinter cricket destination for Ben Stokes playing in the Big Bash League",
+        "topic": "sports",
+        "article": 0,
+        "style": "article_direct",
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 2
+      },
+      {
+        "answer": "IPSWICH",
+        "clue": "Struggling Premier League club linked with Tuchel's assistant",
+        "topic": "sports",
+        "article": 3,
+        "style": "headline_hint",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 7
+      },
+      {
+        "answer": "JANDALS",
+        "clue": "Footwear accompanying Stokes and McCullum as they flew out of the swing doors",
+        "topic": "sports",
+        "article": 0,
+        "style": "article_hint",
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 1
+      },
+      {
+        "answer": "GOMER",
+        "clue": "Deaf teenager from a Welsh farm who enlists in the army",
+        "topic": "entertainment",
+        "article": 15,
+        "style": "article_direct",
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 9
+      },
+      {
+        "answer": "PALLADIUM",
+        "clue": "London theatre hosting the festive panto",
+        "topic": "entertainment",
+        "article": 11,
+        "style": "article_hint",
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "answer": "ABRIL",
+        "clue": "Editor of the Guardian's Reworked series on AI and the future of work.",
+        "topic": "current_affairs",
+        "article": 21,
+        "style": "article_hint",
+        "id": "6D",
+        "direction": "down",
+        "row": 5,
+        "col": 5
+      },
+      {
+        "answer": "ARTHUR",
+        "clue": "Elderly widower featured in the middle of Reform's holiday ad.",
+        "topic": "current_affairs",
+        "article": 16,
+        "style": "article_direct",
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 4
+      },
+      {
+        "answer": "FOYLES",
+        "clue": "Famous bookstore housing Ray's Jazz Shop on Charing Cross Road",
+        "topic": "entertainment",
+        "article": 13,
+        "style": "article_direct",
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 2
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ADELAIDE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "IPSWICH",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3A",
+          "guess": "JANDALS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "8A",
+          "guess": "FOYLES",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "5A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "6D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "IPSWICH",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "GOMER",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "5A",
+          "guess": "PALLADIUM",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "8A",
+          "guess": "FOYLES",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3A",
+          "guess": "SANDALS",
+          "correct": false,
+          "confidence": 50.0,
+          "why": "general"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        },
+        {
+          "word": "6D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "IPSWICH",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "ARTHUR",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "8A",
+          "guess": "FOYLES",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "general"
+        },
+        {
+          "word": "5A",
+          "guess": "PALLADIUM",
+          "correct": true,
+          "confidence": 85.0,
+          "why": "general"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        },
+        {
+          "word": "3A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "letters"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        },
+        {
+          "word": "6D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "article"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/headline_direct": 1,
+      "current_affairs/headline_hint": 1,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_hint": 1,
+      "sports/article_direct": 1,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 1
+    },
+    "recipe_used": {
+      "current_affairs/article_direct": 1,
+      "current_affairs/article_hint": 1,
+      "entertainment/article_direct": 2,
+      "entertainment/article_hint": 1,
+      "sports/article_direct": 1,
+      "sports/article_hint": 1,
+      "sports/headline_hint": 1
+    },
+    "candidates": 43,
+    "rejected_by_code": {
+      "not in its article": 3,
+      "bad answer or style": 6
+    },
+    "clues_edited": 0,
+    "expected_hit_chance": 0.33
+  }
+}

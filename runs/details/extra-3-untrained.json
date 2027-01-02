@@ -1,0 +1,325 @@
+{
+  "puzzle": {
+    "puzzle_id": "extra-3-untrained",
+    "news_date": "2026-12-23",
+    "grid": [
+      "######B##",
+      "#TUMBLR#H",
+      "####U#I#U",
+      "##MARESCA",
+      "#N##W#B#N",
+      "#IRAOLA#G",
+      "#X##O#N##",
+      "#O##DJELO",
+      "#N#######"
+    ],
+    "words": [
+      {
+        "answer": "BRISBANE",
+        "clue": "Australian city where a traveller faced mobility scooter mix-ups",
+        "topic": "current_affairs",
+        "article": 23,
+        "style": "article_hint",
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 7
+      },
+      {
+        "answer": "TUMBLR",
+        "clue": "Platform where a cybersecurity writer's leaked emails first began",
+        "topic": "current_affairs",
+        "article": 21,
+        "style": "article_direct",
+        "id": "2A",
+        "direction": "across",
+        "row": 2,
+        "col": 2
+      },
+      {
+        "answer": "BURWOOD",
+        "clue": "The musician once opened up a retail store in this Sydney suburb the morning after a luxury gig.",
+        "topic": "entertainment",
+        "article": 13,
+        "style": "article_hint",
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 5
+      },
+      {
+        "answer": "HUANG",
+        "clue": "Tech boss whose personal life inadvertently triggered export controls on AI chips",
+        "topic": "current_affairs",
+        "article": 18,
+        "style": "article_hint",
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 9
+      },
+      {
+        "answer": "MARESCA",
+        "clue": "Manager has zero regrets over selling Trafford despite errors from his current No 1",
+        "topic": "sports",
+        "article": 7,
+        "style": "headline_direct",
+        "id": "5A",
+        "direction": "across",
+        "row": 4,
+        "col": 3
+      },
+      {
+        "answer": "NIXON",
+        "clue": "Roger Stone tweeted about the presidential candidate this cowboy actor supported in 1972.",
+        "topic": "entertainment",
+        "article": 8,
+        "style": "article_hint",
+        "id": "6D",
+        "direction": "down",
+        "row": 5,
+        "col": 2
+      },
+      {
+        "answer": "IRAOLA",
+        "clue": "Boss insists young winger is happy despite Bayern links",
+        "topic": "sports",
+        "article": 3,
+        "style": "headline_direct",
+        "id": "7A",
+        "direction": "across",
+        "row": 6,
+        "col": 2
+      },
+      {
+        "answer": "DJELO",
+        "clue": "Venetia Williams-trained eight-year-old with eight wins to his name",
+        "topic": "sports",
+        "article": 4,
+        "style": "article_hint",
+        "id": "8A",
+        "direction": "across",
+        "row": 8,
+        "col": 5
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "MARESCA",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAOLA",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "8A",
+          "guess": "DJELO",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "6D",
+          "guess": "NIXON",
+          "correct": true,
+          "confidence": 80.0,
+          "why": "general"
+        },
+        {
+          "word": "1D",
+          "guess": "BRISBANE",
+          "correct": true,
+          "confidence": 60.0,
+          "why": "general"
+        },
+        {
+          "word": "4D",
+          "guess": "HUANG",
+          "correct": true,
+          "confidence": 70.0,
+          "why": "general"
+        },
+        {
+          "word": "2A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BURWOOD",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "5A",
+          "guess": "MARESCA",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "6D",
+          "guess": "NIXON",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAOLA",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "8A",
+          "guess": "DJERO",
+          "correct": false,
+          "confidence": 20.0,
+          "why": "letters"
+        },
+        {
+          "word": "4D",
+          "guess": "HUANG",
+          "correct": true,
+          "confidence": 10.0,
+          "why": "general"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "letters"
+        },
+        {
+          "word": "2A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "TUMBLR",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "4D",
+          "guess": "HUANG",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "5A",
+          "guess": "MARESCA",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAOLA",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "1D",
+          "guess": "BRISBANE",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "letters"
+        },
+        {
+          "word": "6D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        },
+        {
+          "word": "8A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "letters"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/headline_direct": 1,
+      "current_affairs/headline_hint": 1,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_hint": 1,
+      "sports/article_direct": 1,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 1
+    },
+    "recipe_used": {
+      "current_affairs/article_direct": 1,
+      "current_affairs/article_hint": 2,
+      "entertainment/article_hint": 2,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 2
+    },
+    "candidates": 42,
+    "rejected_by_code": {
+      "bad answer or style": 3,
+      "not in its article": 5,
+      "clue copies the headline": 2
+    },
+    "clues_edited": 0,
+    "expected_hit_chance": 0.33
+  }
+}

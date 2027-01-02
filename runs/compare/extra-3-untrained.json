@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "extra-3-untrained",
+  "news_date": "2026-12-23",
+  "grid": [
+    "######B##",
+    "#TUMBLR#H",
+    "####U#I#U",
+    "##MARESCA",
+    "#N##W#B#N",
+    "#IRAOLA#G",
+    "#X##O#N##",
+    "#O##DJELO",
+    "#N#######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "BRISBANE",
+      "clue": "Australian city where a traveller faced mobility scooter mix-ups",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Adam told Jetstar days in advance that he was travelling with a mobility scooter. A staff error left him stranded on a jet bridge",
+        "url": "https://www.theguardian.com/business/2026/dec/24/jetstar-passenger-mobility-scooter-travelling-with-disabilities-australia",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "TUMBLR",
+      "clue": "Platform where a cybersecurity writer's leaked emails first began",
+      "topic": "current_affairs",
+      "source": {
+        "title": "I tried to delete my online accounts to protect myself from cyber-attacks. Here’s what happened ",
+        "url": "https://www.theguardian.com/technology/2026/dec/24/data-deletion-cyber-breach-protection-australia",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "BURWOOD",
+      "clue": "The musician once opened up a retail store in this Sydney suburb the morning after a luxury gig.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I feel like a walking miracle’: from Terrigal to Tokyo, Boy Soda closes out the year on a high",
+        "url": "https://www.theguardian.com/music/2026/dec/24/i-feel-like-a-walking-miracle-from-terrigal-to-tokyo-boy-soda-closes-out-the-year-on-a-high",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "HUANG",
+      "clue": "Tech boss whose personal life inadvertently triggered export controls on AI chips",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+        "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "MARESCA",
+      "clue": "Manager has zero regrets over selling Trafford despite errors from his current No 1",
+      "topic": "sports",
+      "source": {
+        "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
+        "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "NIXON",
+      "clue": "Roger Stone tweeted about the presidential candidate this cowboy actor supported in 1972.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated | David Smith",
+        "url": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "IRAOLA",
+      "clue": "Boss insists young winger is happy despite Bayern links",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+        "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "DJELO",
+      "clue": "Venetia Williams-trained eight-year-old with eight wins to his name",
+      "topic": "sports",
+      "source": {
+        "title": "King George VI Chase 2026: horse-by-horse guide to all the runners",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/king-george-vi-chase-2026-horse-racing-boxing-day-kitzbuhel-lulamba-banbridge",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "MARESCA"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "8A",
+          "guess": "DJELO"
+        },
+        {
+          "word": "6D",
+          "guess": "NIXON"
+        },
+        {
+          "word": "1D",
+          "guess": "BRISBANE"
+        },
+        {
+          "word": "4D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BURWOOD"
+        },
+        {
+          "word": "5A",
+          "guess": "MARESCA"
+        },
+        {
+          "word": "6D",
+          "guess": "NIXON"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "8A",
+          "guess": "DJERO"
+        },
+        {
+          "word": "4D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "TUMBLR"
+        },
+        {
+          "word": "4D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "5A",
+          "guess": "MARESCA"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "1D",
+          "guess": "BRISBANE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

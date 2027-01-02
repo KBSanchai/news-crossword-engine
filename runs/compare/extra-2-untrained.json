@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "extra-2-untrained",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#ADELAIDE",
+    "######P##",
+    "JANDALS#G",
+    "######W#O",
+    "PALLADIUM",
+    "####B#C#E",
+    "###ARTHUR",
+    "####I####",
+    "#FOYLES##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "ADELAIDE",
+      "clue": "Midwinter cricket destination for Ben Stokes playing in the Big Bash League",
+      "topic": "sports",
+      "source": {
+        "title": "England feel different with Stokes in Australian crowds rather than on South African pitches",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/england-feel-different-ben-stokes-joe-root-cricket-south-africa",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "IPSWICH",
+      "clue": "Struggling Premier League club linked with Tuchel's assistant",
+      "topic": "sports",
+      "source": {
+        "title": "England assistant Anthony Barry in talks to become Ipswich manager",
+        "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "JANDALS",
+      "clue": "Footwear accompanying Stokes and McCullum as they flew out of the swing doors",
+      "topic": "sports",
+      "source": {
+        "title": "England feel different with Stokes in Australian crowds rather than on South African pitches",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/england-feel-different-ben-stokes-joe-root-cricket-south-africa",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "GOMER",
+      "clue": "Deaf teenager from a Welsh farm who enlists in the army",
+      "topic": "entertainment",
+      "source": {
+        "title": "Private Jones review: star sniper sets his sights on Nurse Gwenolyn in a stirring trench warfare musical",
+        "url": "https://www.theguardian.com/stage/2026/dec/22/private-jones-star-sniper-nurse-gwenolyn-bsl",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "PALLADIUM",
+      "clue": "London theatre hosting the festive panto",
+      "topic": "entertainment",
+      "source": {
+        "title": "French and Saunders, reunited after 17 years, playing Cinderella’s ultra-lewd ugly sisters? Oh yes it is!",
+        "url": "https://www.theguardian.com/stage/2026/dec/22/cinderella-london-palladium-review-french-and-saunders",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "ABRIL",
+      "clue": "Editor of the Guardian's Reworked series on AI and the future of work.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI changed work in 2026 – just not how most predicted",
+        "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "ARTHUR",
+      "clue": "Elderly widower featured in the middle of Reform's holiday ad.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform UK Christmas advert filmed in village church despite diocese warning against it",
+        "url": "https://www.theguardian.com/politics/2026/dec/22/peterborough-diocese-reform-uk-christmas-advert-church",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "FOYLES",
+      "clue": "Famous bookstore housing Ray's Jazz Shop on Charing Cross Road",
+      "topic": "entertainment",
+      "source": {
+        "title": "My Christmas ritual at this little London jazz shop has brought so much to my life",
+        "url": "https://www.theguardian.com/music/2026/dec/22/my-christmas-ritual-at-this-little-london-jazz-shop-has-brought-so-much-to-my-life",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ADELAIDE"
+        },
+        {
+          "word": "2D",
+          "guess": "IPSWICH"
+        },
+        {
+          "word": "3A",
+          "guess": "JANDALS"
+        },
+        {
+          "word": "8A",
+          "guess": "FOYLES"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "IPSWICH"
+        },
+        {
+          "word": "4D",
+          "guess": "GOMER"
+        },
+        {
+          "word": "5A",
+          "guess": "PALLADIUM"
+        },
+        {
+          "word": "8A",
+          "guess": "FOYLES"
+        },
+        {
+          "word": "3A",
+          "guess": "SANDALS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "IPSWICH"
+        },
+        {
+          "word": "7A",
+          "guess": "ARTHUR"
+        },
+        {
+          "word": "8A",
+          "guess": "FOYLES"
+        },
+        {
+          "word": "5A",
+          "guess": "PALLADIUM"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "puzzle": {
+    "puzzle_id": "extra-1-trained",
+    "news_date": "2026-12-21",
+    "grid": [
+      "B#####R#C",
+      "I###FIONA",
+      "R#U#R#O#R",
+      "DONCASTER",
+      "S#I#N###O",
+      "##T#K###L",
+      "BREXIT##L",
+      "##D#E####",
+      "#########"
+    ],
+    "words": [
+      {
+        "answer": "BIRDS",
+        "clue": "Animated feathered protagonists tackling a global extinction event in their third film outing",
+        "topic": "entertainment",
+        "article": 8,
+        "style": "headline_direct",
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 1
+      },
+      {
+        "answer": "ROOT",
+        "clue": "England batting star closing in on Sachin Tendulkar's run record",
+        "topic": "sports",
+        "article": 4,
+        "style": "headline_direct",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 7
+      },
+      {
+        "answer": "CARROLL",
+        "clue": "Micah who leads OpenAI's preparations for recursive self-improvement",
+        "topic": "current_affairs",
+        "article": 18,
+        "style": "article_hint",
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 9
+      },
+      {
+        "answer": "FIONA",
+        "clue": "Gallagher character played by Emmy Rossum for eleven seasons of Shameless",
+        "topic": "entertainment",
+        "article": 15,
+        "style": "article_hint",
+        "id": "4A",
+        "direction": "across",
+        "row": 2,
+        "col": 5
+      },
+      {
+        "answer": "FRANKIE",
+        "clue": "Valli with ten greatest recordings featured in a retrospective",
+        "topic": "entertainment",
+        "article": 9,
+        "style": "headline_direct",
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 5
+      },
+      {
+        "answer": "UNITED",
+        "clue": "Manchester club told to take heart from past teams at the bottom at Christmas",
+        "topic": "sports",
+        "article": 5,
+        "style": "headline_direct",
+        "id": "5D",
+        "direction": "down",
+        "row": 3,
+        "col": 3
+      },
+      {
+        "answer": "DONCASTER",
+        "clue": "Beau Greaves first honed her darting skills inside the pubs of this northern town",
+        "topic": "sports",
+        "article": 6,
+        "style": "article_hint",
+        "id": "6A",
+        "direction": "across",
+        "row": 4,
+        "col": 1
+      },
+      {
+        "answer": "BREXIT",
+        "clue": "EU and UK pause an EV tariff cliff-edge originally baked into their 2020 trade agreement",
+        "topic": "current_affairs",
+        "article": 23,
+        "style": "article_hint",
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 1
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "DONCASTER",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "ROOT",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "4A",
+          "guess": "FIONA",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "general"
+        },
+        {
+          "word": "4D",
+          "guess": "FRANKIE",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "5D",
+          "guess": "UNITED",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "1D",
+          "guess": "BIRDS",
+          "correct": true,
+          "confidence": 70.0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "BREXIT",
+          "correct": true,
+          "confidence": 50.0,
+          "why": "headline"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BIRDS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "ROOT",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "4A",
+          "guess": "FIONA",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "4D",
+          "guess": "FRANKIE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "5D",
+          "guess": "UNITED",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "DONCASTER",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "general"
+        },
+        {
+          "word": "7A",
+          "guess": "BREXIT",
+          "correct": true,
+          "confidence": 75.0,
+          "why": "headline"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "letters"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BIRDS",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "2D",
+          "guess": "ROOT",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "FRANKIE",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "5D",
+          "guess": "UNITED",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "BREXIT",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "4A",
+          "guess": "FIONA",
+          "correct": true,
+          "confidence": 80.0,
+          "why": "general"
+        },
+        {
+          "word": "3D",
+          "guess": "CARROLL",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "6A",
+          "guess": "DONCASTER",
+          "correct": true,
+          "confidence": 80.0,
+          "why": "letters"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 1,
+      "current_affairs/headline_hint": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_direct": 1,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 2
+    },
+    "recipe_used": {
+      "current_affairs/article_hint": 2,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_direct": 2,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 2
+    },
+    "candidates": 33,
+    "rejected_by_code": {
+      "clue copies the headline": 11,
+      "bad answer or style": 4,
+      "not in its article": 2
+    },
+    "clues_edited": 8,
+    "expected_hit_chance": 0.64
+  }
+}

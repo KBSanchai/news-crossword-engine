@@ -1,106 +1,106 @@
 {
   "puzzle": {
     "puzzle_id": "round-3",
-    "news_date": "2026-12-26",
+    "news_date": "2026-12-27",
     "grid": [
-      "#########",
-      "##P#A####",
-      "##HARJO#K",
-      "##I#T#D#O",
-      "WILDE#U#K",
-      "##P#T#D#T",
-      "###BAVUMA",
-      "########I",
-      "##BRISTOL"
+      "BARMY####",
+      "####E#D##",
+      "BASSALEG#",
+      "####M#V#G",
+      "#VODAFONE",
+      "#I##N#N#R",
+      "#N######W",
+      "#Y######I",
+      "#L#BOXING"
     ],
     "words": [
       {
-        "answer": "PHILP",
-        "clue": "Politician who sailed a fishing vessel near a French naval vessel.",
-        "topic": "current_affairs",
-        "article": 16,
-        "style": "article_direct",
-        "id": "1D",
-        "direction": "down",
-        "row": 2,
-        "col": 3
-      },
-      {
-        "answer": "ARTETA",
-        "clue": "Manager favoring high-scoring thrills over clean sheets.",
+        "answer": "BARMY",
+        "clue": "South Africa apologise after a batsman's flying bat strikes a member of England's supporters group",
         "topic": "sports",
-        "article": 1,
-        "style": "headline_hint",
-        "id": "2D",
-        "direction": "down",
-        "row": 2,
-        "col": 5
-      },
-      {
-        "answer": "HARJO",
-        "clue": "Creator behind Reservation Dogs and The Lowdown.",
-        "topic": "entertainment",
-        "article": 13,
-        "style": "article_direct",
-        "id": "3A",
-        "direction": "across",
-        "row": 3,
-        "col": 3
-      },
-      {
-        "answer": "ODUDU",
-        "clue": "Reality TV participant who discussed her grueling jungle ordeal.",
-        "topic": "entertainment",
-        "article": 15,
-        "style": "headline_direct",
-        "id": "4D",
-        "direction": "down",
-        "row": 3,
-        "col": 7
-      },
-      {
-        "answer": "KOKTAIL",
-        "clue": "Runner-up in the King George VI Chase.",
-        "topic": "sports",
-        "article": 4,
+        "article": 6,
         "style": "article_hint",
-        "id": "5D",
-        "direction": "down",
-        "row": 3,
-        "col": 9
-      },
-      {
-        "answer": "WILDE",
-        "clue": "Performer in a relationship comedy with Seth Rogen.",
-        "topic": "entertainment",
-        "article": 8,
-        "style": "article_hint",
-        "id": "6A",
+        "id": "1A",
         "direction": "across",
-        "row": 5,
+        "row": 1,
         "col": 1
       },
       {
-        "answer": "BAVUMA",
-        "clue": "Proteas skipper who anchored the innings against England.",
+        "answer": "YEAMAN",
+        "clue": "CBA chief economist who noted the AI datacentre boom",
+        "topic": "current_affairs",
+        "article": 19,
+        "style": "article_hint",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 5
+      },
+      {
+        "answer": "DEVON",
+        "clue": "County where beating Saracens never loses its novelty",
         "topic": "sports",
         "article": 2,
+        "style": "article_hint",
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 7
+      },
+      {
+        "answer": "BASSALEG",
+        "clue": "Town in Newport where letter writer Rebecca Rothwell lives",
+        "topic": "current_affairs",
+        "article": 20,
+        "style": "article_hint",
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 1
+      },
+      {
+        "answer": "GERWIG",
+        "clue": "Director whose Barbie was inspired by classic French musicals.",
+        "topic": "entertainment",
+        "article": 14,
+        "style": "article_hint",
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 9
+      },
+      {
+        "answer": "VODAFONE",
+        "clue": "Mobile giant hit by customer data cyber-attack near Christmas",
+        "topic": "current_affairs",
+        "article": 17,
+        "style": "headline_direct",
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 2
+      },
+      {
+        "answer": "VINYL",
+        "clue": "UK record sales are on track for a massive growth year.",
+        "topic": "entertainment",
+        "article": 12,
+        "style": "headline_direct",
+        "id": "6D",
+        "direction": "down",
+        "row": 5,
+        "col": 2
+      },
+      {
+        "answer": "BOXING",
+        "clue": "Post-Christmas shopping numbers down almost 10%",
+        "topic": "current_affairs",
+        "article": 21,
         "style": "headline_direct",
         "id": "7A",
         "direction": "across",
-        "row": 7,
-        "col": 4
-      },
-      {
-        "answer": "BRISTOL",
-        "clue": "European hub for ketamine according to sewer analysis.",
-        "topic": "current_affairs",
-        "article": 17,
-        "style": "article_direct",
-        "id": "8A",
-        "direction": "across",
         "row": 9,
-        "col": 3
+        "col": 4
       }
     ]
   },
@@ -109,59 +109,59 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "ARTETA",
+          "word": "3D",
+          "guess": "DEVON",
           "correct": true,
-          "confidence": 95.0,
+          "confidence": 100.0,
           "why": "article"
+        },
+        {
+          "word": "6A",
+          "guess": "VODAFONE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "6D",
+          "guess": "VINYL",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "5D",
+          "guess": "GERWIG",
+          "correct": true,
+          "confidence": 70.0,
+          "why": "general"
         },
         {
           "word": "7A",
-          "guess": "BAVUMA",
-          "correct": true,
-          "confidence": 95.0,
-          "why": "article"
-        },
-        {
-          "word": "4D",
-          "guess": "ODUDU",
+          "guess": "BOXING",
           "correct": true,
           "confidence": 90.0,
           "why": "headline"
         },
         {
-          "word": "5D",
-          "guess": "KOKTAIL",
-          "correct": true,
-          "confidence": 90.0,
-          "why": "article"
-        },
-        {
-          "word": "3A",
-          "guess": "HARJO",
-          "correct": true,
-          "confidence": 10.0,
+          "word": "1A",
+          "guess": "BATUM",
+          "correct": false,
+          "confidence": 0.0,
           "why": "general"
         },
         {
-          "word": "1D",
-          "guess": "AHOYS",
-          "correct": false,
-          "confidence": 0.0,
-          "why": ""
-        },
-        {
-          "word": "6A",
+          "word": "2D",
           "guess": "",
           "correct": false,
           "confidence": 0,
           "why": ""
         },
         {
-          "word": "8A",
-          "guess": "BERLINL",
+          "word": "4A",
+          "guess": "",
           "correct": false,
-          "confidence": 0.0,
+          "confidence": 0,
           "why": ""
         }
       ],
@@ -172,127 +172,127 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "HARJO",
+          "word": "5D",
+          "guess": "GERWIG",
           "correct": true,
-          "confidence": 90.0,
+          "confidence": 100.0,
           "why": "article"
-        },
-        {
-          "word": "4D",
-          "guess": "ODUDU",
-          "correct": true,
-          "confidence": 90.0,
-          "why": "article"
-        },
-        {
-          "word": "7A",
-          "guess": "BAVUMA",
-          "correct": true,
-          "confidence": 90.0,
-          "why": "headline"
         },
         {
           "word": "6A",
-          "guess": "WILDE",
+          "guess": "VODAFONE",
           "correct": true,
-          "confidence": 85.0,
-          "why": "article"
-        },
-        {
-          "word": "2D",
-          "guess": "ARTETA",
-          "correct": true,
-          "confidence": 80.0,
+          "confidence": 100.0,
           "why": "headline"
         },
         {
-          "word": "1D",
+          "word": "6D",
+          "guess": "VINYL",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "DEVON",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "1A",
           "guess": "",
           "correct": false,
           "confidence": 0,
           "why": ""
         },
         {
-          "word": "5D",
+          "word": "2D",
           "guess": "",
           "correct": false,
           "confidence": 0,
           "why": ""
         },
         {
-          "word": "8A",
+          "word": "4A",
           "guess": "",
           "correct": false,
           "confidence": 0,
           "why": ""
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
         }
       ],
-      "gave_up": false,
-      "words_solved": 5
+      "gave_up": true,
+      "words_solved": 4
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "PHILP",
+          "word": "6A",
+          "guess": "VODAFONE",
           "correct": true,
           "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "4A",
+          "guess": "BASSALEG",
+          "correct": true,
+          "confidence": 90.0,
           "why": "article"
         },
         {
           "word": "2D",
-          "guess": "ARTETA",
+          "guess": "YEAMAN",
           "correct": true,
-          "confidence": 100.0,
-          "why": "headline"
-        },
-        {
-          "word": "4D",
-          "guess": "ODUDU",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "headline"
-        },
-        {
-          "word": "7A",
-          "guess": "BAVUMA",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "headline"
-        },
-        {
-          "word": "8A",
-          "guess": "BRISTOL",
-          "correct": true,
-          "confidence": 100.0,
+          "confidence": 80.0,
           "why": "article"
         },
         {
-          "word": "3A",
-          "guess": "HARJO",
+          "word": "6D",
+          "guess": "VINYL",
           "correct": true,
-          "confidence": 80.0,
-          "why": "general"
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "3D",
+          "guess": "DEVON",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "1A",
+          "guess": "SORRY",
+          "correct": false,
+          "confidence": 95.0,
+          "why": "headline"
         },
         {
           "word": "5D",
           "guess": "",
           "correct": false,
           "confidence": 0,
-          "why": "headline"
+          "why": ""
         },
         {
-          "word": "6A",
-          "guess": "",
+          "word": "7A",
+          "guess": "BODICE",
           "correct": false,
-          "confidence": 0,
-          "why": ""
+          "confidence": 0.0,
+          "why": "letters"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 5
     }
   ],
   "info": {
@@ -301,27 +301,23 @@
       "current_affairs/headline_direct": 1,
       "entertainment/article_hint": 1,
       "entertainment/headline_direct": 1,
-      "entertainment/headline_hint": 1,
-      "sports/article_hint": 1,
-      "sports/headline_direct": 1,
-      "sports/headline_hint": 1
+      "sports/article_hint": 2,
+      "sports/headline_direct": 2
     },
     "recipe_used": {
-      "current_affairs/article_direct": 2,
-      "entertainment/article_direct": 1,
+      "current_affairs/article_hint": 2,
+      "current_affairs/headline_direct": 2,
       "entertainment/article_hint": 1,
       "entertainment/headline_direct": 1,
-      "sports/article_hint": 1,
-      "sports/headline_direct": 1,
-      "sports/headline_hint": 1
+      "sports/article_hint": 2
     },
-    "candidates": 38,
+    "candidates": 37,
     "rejected_by_code": {
-      "bad answer or style": 7,
-      "clue copies the headline": 4,
-      "not in its article": 3
+      "clue copies the headline": 8,
+      "bad answer or style": 5,
+      "not in its article": 2
     },
-    "clues_edited": 8,
-    "expected_hit_chance": 0.56
+    "clues_edited": 3,
+    "expected_hit_chance": 0.61
   }
 }

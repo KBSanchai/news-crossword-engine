@@ -1,128 +1,128 @@
 {
   "puzzle_id": "round-5",
-  "news_date": "2026-12-28",
+  "news_date": "2026-12-29",
   "grid": [
-    "#SAMIH###",
-    "###E##F##",
-    "BRIGHTON#",
-    "###A##R##",
-    "#LESTAT#O",
-    "###P##R#C",
-    "BAYER#E#E",
-    "###E##S#A",
-    "###DOWSON"
+    "#S#WOMBAT",
+    "#L####R##",
+    "#O####E#D",
+    "MARESCA#O",
+    "#N##O#C#W",
+    "##BURNHAM",
+    "####K###A",
+    "###MILTON",
+    "####N####"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
       "col": 2,
-      "answer": "SAMIH",
-      "clue": "Marine mammal known by the scientist for underwater guidance.",
+      "answer": "SLOAN",
+      "clue": "TV character and economics expert portrayed by Olivia Munn",
       "topic": "entertainment",
       "source": {
-        "title": "Dolphins: My Close Encounters review – a beautiful love letter to the underwater world",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/dolphins-my-close-encounters-netflix-review",
-        "published_date": "2026-12-28"
+        "title": "Aaron Sorkin’s The Newsroom was deeply romantic about journalism – and would be ‘impossible to do now’",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/aaron-sorkin-the-newsroom-hbo-journalism-series-review",
+        "published_date": "2026-12-29"
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
+      "id": "2A",
+      "direction": "across",
       "row": 1,
       "col": 4,
-      "answer": "MEGASPEED",
-      "clue": "Organization accused of illicitly moving advanced processors.",
-      "topic": "current_affairs",
+      "answer": "WOMBAT",
+      "clue": "Colin MacKenzie preserved a baby specimen of this marsupial in 1924",
+      "topic": "entertainment",
       "source": {
-        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-        "published_date": "2026-12-28"
+        "title": "A book bound in human skin and a dog that convicted a killer: tell us about Australia’s strangest museum exhibits",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/a-book-bound-in-human-skin-and-a-dog-that-convicted-a-killer-tell-us-about-australias-strangest-museum-exhibits",
+        "published_date": "2026-12-29"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 2,
+      "row": 1,
       "col": 7,
-      "answer": "FORTRESS",
-      "clue": "Investment company that acquired the struggling retail chain.",
+      "answer": "BREACH",
+      "clue": "Centre for Cities' head of research discussing semi-rural draws",
       "topic": "current_affairs",
       "source": {
-        "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-        "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
-        "published_date": "2026-12-28"
+        "title": "London has had biggest exodus of residents among global capitals, says OECD",
+        "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+        "published_date": "2026-12-29"
       }
     },
     {
-      "id": "4A",
-      "direction": "across",
+      "id": "4D",
+      "direction": "down",
       "row": 3,
-      "col": 1,
-      "answer": "BRIGHTON",
-      "clue": "Club that handed Fulham a heavy defeat on Boxing Day.",
+      "col": 9,
+      "answer": "DOWMAN",
+      "clue": "Arteta suggests featuring the talented teenager more often",
       "topic": "sports",
       "source": {
-        "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
-        "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
-        "published_date": "2026-12-28"
+        "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+        "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+        "published_date": "2026-12-29"
       }
     },
     {
       "id": "5A",
       "direction": "across",
-      "row": 5,
-      "col": 2,
-      "answer": "LESTAT",
-      "clue": "Blood-drinking character portrayed as a glamorous rock star.",
-      "topic": "entertainment",
+      "row": 4,
+      "col": 1,
+      "answer": "MARESCA",
+      "clue": "Manchester City's boss benches a high-profile goalkeeper before a stalemate away",
+      "topic": "sports",
       "source": {
-        "title": "‘I carry with me an immortal erection!’ The best TV you never watched in 2026",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026",
-        "published_date": "2026-12-28"
+        "title": "Manchester City drop Donnarumma then two points at improved Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+        "published_date": "2026-12-29"
       }
     },
     {
       "id": "6D",
       "direction": "down",
-      "row": 5,
-      "col": 9,
-      "answer": "OCEAN",
-      "clue": "Singer surprising fans with holiday sorrow after a long absence.",
+      "row": 4,
+      "col": 5,
+      "answer": "SORKIN",
+      "clue": "Creator of the drama series The Newsroom",
       "topic": "entertainment",
       "source": {
-        "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
-        "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
-        "published_date": "2026-12-28"
+        "title": "Aaron Sorkin’s The Newsroom was deeply romantic about journalism – and would be ‘impossible to do now’",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/aaron-sorkin-the-newsroom-hbo-journalism-series-review",
+        "published_date": "2026-12-29"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 7,
-      "col": 1,
-      "answer": "BAYER",
-      "clue": "Pharmaceutical business restarting its complimentary access program.",
+      "row": 6,
+      "col": 3,
+      "answer": "BURNHAM",
+      "clue": "British leader cautious over US strikes on Cuba in the news",
       "topic": "current_affairs",
       "source": {
-        "title": "Bayer to resume scheme giving UK patients early access to cancer drugs ",
-        "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
-        "published_date": "2026-12-28"
+        "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes ",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
+        "published_date": "2026-12-29"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 9,
+      "row": 8,
       "col": 4,
-      "answer": "DOWSON",
-      "clue": "Rugby leader at Northampton who described a teenager as unflappable.",
-      "topic": "sports",
+      "answer": "MILTON",
+      "clue": "Town boasting strong transport links that drew domestic migrants",
+      "topic": "current_affairs",
       "source": {
-        "title": "Teenager Pater steers Northampton past Harlequins in Twickenham thriller",
-        "url": "https://www.theguardian.com/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report",
-        "published_date": "2026-12-28"
+        "title": "London has had biggest exodus of residents among global capitals, says OECD",
+        "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+        "published_date": "2026-12-29"
       }
     }
   ],
@@ -131,27 +131,27 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "MEGASPEED"
-        },
-        {
-          "word": "4A",
-          "guess": "BRIGHTON"
-        },
-        {
-          "word": "7A",
-          "guess": "BAYER"
-        },
-        {
-          "word": "8A",
-          "guess": "DOWSON"
+          "word": "5A",
+          "guess": "MARESCA"
         },
         {
           "word": "6D",
-          "guess": "OCEAN"
+          "guess": "SORKIN"
         },
         {
-          "word": "1A",
+          "word": "7A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "4D",
+          "guess": "DOWMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "SLOAN"
+        },
+        {
+          "word": "2A",
           "guess": ""
         },
         {
@@ -159,7 +159,7 @@
           "guess": ""
         },
         {
-          "word": "5A",
+          "word": "8A",
           "guess": ""
         }
       ],
@@ -170,66 +170,27 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "MEGASPEED"
+          "word": "1D",
+          "guess": "SLOAN"
         },
         {
-          "word": "5A",
-          "guess": "LESTAT"
+          "word": "2A",
+          "guess": "WOMBAT"
         },
         {
-          "word": "6D",
-          "guess": "OCEAN"
-        },
-        {
-          "word": "7A",
-          "guess": "BAYER"
-        },
-        {
-          "word": "1A",
-          "guess": "CAMEL"
-        },
-        {
-          "word": "3D",
-          "guess": ""
-        },
-        {
-          "word": "4A",
-          "guess": ""
-        },
-        {
-          "word": "8A",
-          "guess": "DOWDEN"
-        }
-      ],
-      "gave_up": true,
-      "words_solved": 4
-    },
-    {
-      "persona": "current_affairs_fan",
-      "attempts": [
-        {
-          "word": "2D",
-          "guess": "MEGASPEED"
-        },
-        {
-          "word": "3D",
-          "guess": "FORTRESS"
-        },
-        {
-          "word": "7A",
-          "guess": "BAYER"
+          "word": "4D",
+          "guess": "DOWMAN"
         },
         {
           "word": "6D",
-          "guess": "OCEAN"
+          "guess": "SORKIN"
         },
         {
-          "word": "1A",
-          "guess": ""
+          "word": "7A",
+          "guess": "BURNHAM"
         },
         {
-          "word": "4A",
+          "word": "3D",
           "guess": ""
         },
         {
@@ -242,7 +203,46 @@
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BREACH"
+        },
+        {
+          "word": "4D",
+          "guess": "DOWMAN"
+        },
+        {
+          "word": "6D",
+          "guess": "SORKIN"
+        },
+        {
+          "word": "7A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "1D",
+          "guess": "SLOAN"
+        },
+        {
+          "word": "8A",
+          "guess": "MILTON"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
     }
   ]
 }

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "extra-1-untrained",
+  "news_date": "2026-12-21",
+  "grid": [
+    "##FURIOUS",
+    "########U",
+    "#A##POYET",
+    "#A###P##S",
+    "BRITNEY#K",
+    "#D#R#N##E",
+    "#M#I#A##V",
+    "CAMBRIDGE",
+    "#N#E####R"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "FURIOUS",
+      "clue": "Emmy Rossum stars in this raw, incandescent TV thriller about an obsessive FBI agent.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I clearly blacked out – because I threw a grenade!’ Emmy Rossum on rage, refusing to be nice and her smash-hit TV thriller",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/emmy-rossum-furious-smash-hit-tv-thriller",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "SUTSKEVER",
+      "clue": "A Soviet-born computer scientist whose machine-learning prototype presaged ChatGPT.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Why would I deceive you? How the techlash took over screens in 2026",
+        "url": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "AARDMAN",
+      "clue": "Bristol studio celebrating half a century of stop-motion animation.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Cracking Job Gromit: Aardman at 50 review – this magical journey into stop-motion will make you weep",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/cracking-job-gromit-aardman-at-50-review-bbc-documentary",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "POYET",
+      "clue": "Manager who dragged Sunderland out of intensive care to complete a great escape.",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United, take heart: the teams bottom on Christmas Day who beat the drop",
+        "url": "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "OPENAI",
+      "clue": "Tech creator shut down a test model after it started writing poetry.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+        "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "BRITNEY",
+      "clue": "Red lip-syncs to one of this pop star's songs during a mid-film montage.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Angry Birds Movie 3 review – phone game spinoff runs out of gas as it birdsplains climate crisis",
+        "url": "https://www.theguardian.com/film/2026/dec/21/angry-birds-movie-3-review-jason-sudeikis-animation",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "TRIBE",
+      "clue": "Young debutant who hit a half-century after being promoted from the Lions.",
+      "topic": "sports",
+      "source": {
+        "title": "Root closes on run record plus a series-defining face-off: Test match takeaways",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/cricket-south-africa-england-joe-root-record-sachin-tendulkar-first-test",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "CAMBRIDGE",
+      "clue": "Academic institution asked its peer leader to take a leave of absence.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
+        "url": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "POYET"
+        },
+        {
+          "word": "5D",
+          "guess": "OPENAI"
+        },
+        {
+          "word": "7D",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "8A",
+          "guess": "CAMBRIDGE"
+        },
+        {
+          "word": "3D",
+          "guess": "AARDMAN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FURIOUS"
+        },
+        {
+          "word": "2D",
+          "guess": "SUTSKEVER"
+        },
+        {
+          "word": "3D",
+          "guess": "AARDMAN"
+        },
+        {
+          "word": "5D",
+          "guess": "OPENAI"
+        },
+        {
+          "word": "6A",
+          "guess": "BRITNEY"
+        },
+        {
+          "word": "8A",
+          "guess": "CAMBRIDGE"
+        },
+        {
+          "word": "7D",
+          "guess": "TURBO"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "AARDMAN"
+        },
+        {
+          "word": "5D",
+          "guess": "OPENAI"
+        },
+        {
+          "word": "8A",
+          "guess": "CAMBRIDGE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

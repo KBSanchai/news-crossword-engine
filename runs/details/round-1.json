@@ -1,105 +1,105 @@
 {
   "puzzle": {
     "puzzle_id": "round-1",
-    "news_date": "2026-12-24",
+    "news_date": "2026-12-25",
     "grid": [
-      "#T##S##B#",
-      "#ARCHIVES",
-      "#L##A##R#",
-      "#I#CHORE#",
-      "#B#A###T#",
-      "SANTA####",
-      "#N##M####",
-      "####E####",
-      "####X####"
+      "#########",
+      "T##M#####",
+      "H#SAVILLS",
+      "E##G#P##T",
+      "R##N#S##A",
+      "M##I#WHAM",
+      "OPENAI##P",
+      "S####C###",
+      "####CHARM"
     ],
     "words": [
       {
-        "answer": "TALIBAN",
-        "clue": "Regulator-flagged group controlling the board backing the new tournament",
-        "topic": "sports",
-        "article": 4,
-        "style": "article_direct",
+        "answer": "THERMOS",
+        "clue": "Clare Balding's trusty mug of tea makes a return to desert island musings",
+        "topic": "entertainment",
+        "article": 12,
+        "style": "article_hint",
         "id": "1D",
         "direction": "down",
-        "row": 1,
-        "col": 2
+        "row": 2,
+        "col": 1
       },
       {
-        "answer": "SHAH",
-        "clue": "Bollywood icon sparking fan frenzy across India upon his return",
-        "topic": "entertainment",
-        "article": 14,
-        "style": "headline_hint",
+        "answer": "MAGNIN",
+        "clue": "Former Stuttgart left-back born in Lausanne who guided them to the Conference League.",
+        "topic": "sports",
+        "article": 3,
+        "style": "article_direct",
         "id": "2D",
         "direction": "down",
-        "row": 1,
-        "col": 5
-      },
-      {
-        "answer": "BERET",
-        "clue": "Distinctive scarlet headwear recalled from an arrival years ago",
-        "topic": "entertainment",
-        "article": 13,
-        "style": "article_hint",
-        "id": "3D",
-        "direction": "down",
-        "row": 1,
-        "col": 8
-      },
-      {
-        "answer": "ARCHIVES",
-        "clue": "AI scrapers threaten public access to British heritage collections.",
-        "topic": "current_affairs",
-        "article": 18,
-        "style": "headline_direct",
-        "id": "4A",
-        "direction": "across",
         "row": 2,
-        "col": 2
-      },
-      {
-        "answer": "CHORE",
-        "clue": "Reviewer found viewing this final run quite a slog.",
-        "topic": "entertainment",
-        "article": 15,
-        "style": "headline_hint",
-        "id": "5A",
-        "direction": "across",
-        "row": 4,
         "col": 4
       },
       {
-        "answer": "CAT",
-        "clue": "Feline creature portrayed by Sarah Hadland during a theatrical piece",
-        "topic": "entertainment",
-        "article": 10,
+        "answer": "SAVILLS",
+        "clue": "Estate agent forecasting a 1.5% drop in house prices",
+        "topic": "current_affairs",
+        "article": 17,
         "style": "article_direct",
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 3
+      },
+      {
+        "answer": "IPSWICH",
+        "clue": "One of the two clubs alongside Crystal Palace stuck in the relegation zone with 12 points.",
+        "topic": "sports",
+        "article": 5,
+        "style": "article_hint",
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 6
+      },
+      {
+        "answer": "STAMP",
+        "clue": "Duty bills that remain higher in southern England",
+        "topic": "current_affairs",
+        "article": 17,
+        "style": "article_hint",
         "id": "5D",
         "direction": "down",
-        "row": 4,
-        "col": 4
+        "row": 3,
+        "col": 9
       },
       {
-        "answer": "SANTA",
-        "clue": "Year-end market surge pushes British shares near a record peak",
-        "topic": "current_affairs",
-        "article": 23,
+        "answer": "WHAM",
+        "clue": "Festive chart-toppers secure a record-breaking holiday number one triple crown",
+        "topic": "entertainment",
+        "article": 8,
         "style": "headline_direct",
         "id": "6A",
         "direction": "across",
         "row": 6,
+        "col": 6
+      },
+      {
+        "answer": "OPENAI",
+        "clue": "Rogue model creates a daughter and writes poetry",
+        "topic": "current_affairs",
+        "article": 18,
+        "style": "headline_direct",
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
         "col": 1
       },
       {
-        "answer": "AMEX",
-        "clue": "South Coast football ground featuring a roof mirroring rolling hills",
+        "answer": "CHARM",
+        "clue": "North Yorkshire circuit where John Dawson first spotted a very promising five-year-old.",
         "topic": "sports",
-        "article": 7,
+        "article": 6,
         "style": "article_hint",
-        "id": "7D",
-        "direction": "down",
-        "row": 6,
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
         "col": 5
       }
     ]
@@ -109,190 +109,190 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "TALIBAN",
-          "correct": true,
-          "confidence": 90.0,
-          "why": "article"
-        },
-        {
           "word": "2D",
-          "guess": "KHAN",
-          "correct": false,
-          "confidence": 90.0,
-          "why": "headline"
-        },
-        {
-          "word": "5A",
-          "guess": "CHORE",
+          "guess": "MAGNIN",
           "correct": true,
-          "confidence": 90.0,
-          "why": "headline"
+          "confidence": 95.0,
+          "why": "article"
         },
         {
           "word": "6A",
-          "guess": "RALLY",
-          "correct": false,
-          "confidence": 90.0,
+          "guess": "WHAM",
+          "correct": true,
+          "confidence": 95.0,
           "why": "headline"
         },
         {
-          "word": "7D",
-          "guess": "AMEX",
+          "word": "4D",
+          "guess": "IPSWICH",
           "correct": true,
           "confidence": 90.0,
           "why": "article"
         },
         {
-          "word": "3D",
-          "guess": "BERET",
-          "correct": true,
-          "confidence": 40.0,
-          "why": "letters"
-        },
-        {
-          "word": "5D",
-          "guess": "CAT",
-          "correct": true,
-          "confidence": 60.0,
-          "why": "general"
-        },
-        {
-          "word": "4A",
-          "guess": "ARCHIVES",
+          "word": "8A",
+          "guess": "CHARM",
           "correct": true,
           "confidence": 100.0,
-          "why": "headline"
-        }
-      ],
-      "gave_up": false,
-      "words_solved": 6
-    },
-    {
-      "persona": "entertainment_fan",
-      "attempts": [
-        {
-          "word": "2D",
-          "guess": "KHAN",
-          "correct": false,
-          "confidence": 95.0,
           "why": "article"
         },
         {
-          "word": "5A",
-          "guess": "CHORE",
+          "word": "7A",
+          "guess": "OPENAI",
           "correct": true,
-          "confidence": 95.0,
-          "why": "article"
-        },
-        {
-          "word": "3D",
-          "guess": "BERET",
-          "correct": true,
-          "confidence": 90.0,
-          "why": "article"
-        },
-        {
-          "word": "4A",
-          "guess": "ARCHIVES",
-          "correct": true,
-          "confidence": 90.0,
+          "confidence": 70.0,
           "why": "headline"
         },
         {
           "word": "5D",
-          "guess": "CAT",
-          "correct": true,
-          "confidence": 90.0,
-          "why": "article"
-        },
-        {
-          "word": "7D",
-          "guess": "AMEX",
+          "guess": "STAMP",
           "correct": true,
           "confidence": 85.0,
           "why": "general"
         },
         {
+          "word": "3A",
+          "guess": "SAVILLS",
+          "correct": true,
+          "confidence": 50.0,
+          "why": "general"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "letters"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "THERMOS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
           "word": "6A",
-          "guess": "SANTA",
+          "guess": "WHAM",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "OPENAI",
           "correct": true,
           "confidence": 90.0,
           "why": "headline"
         },
         {
-          "word": "1D",
-          "guess": "FARADAY",
+          "word": "3A",
+          "guess": "SAVILLS",
+          "correct": true,
+          "confidence": 60.0,
+          "why": "general"
+        },
+        {
+          "word": "8A",
+          "guess": "ASCOT",
           "correct": false,
-          "confidence": 20.0,
-          "why": "letters"
+          "confidence": 30.0,
+          "why": "general"
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "5D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 6
+      "gave_up": true,
+      "words_solved": 4
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "KHAN",
-          "correct": false,
-          "confidence": 90.0,
-          "why": "headline"
-        },
-        {
-          "word": "5A",
-          "guess": "CHORE",
-          "correct": true,
-          "confidence": 90.0,
-          "why": "headline"
-        },
-        {
           "word": "6A",
-          "guess": "SANTA",
+          "guess": "WHAM",
           "correct": true,
-          "confidence": 90.0,
-          "why": "article"
+          "confidence": 100.0,
+          "why": "headline"
         },
         {
-          "word": "4A",
-          "guess": "ARCHIVES",
+          "word": "3A",
+          "guess": "SAVILLS",
           "correct": true,
-          "confidence": 80.0,
+          "confidence": 95.0,
           "why": "article"
         },
         {
           "word": "5D",
-          "guess": "CAT",
+          "guess": "STAMP",
           "correct": true,
           "confidence": 90.0,
-          "why": "letters"
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "OPENAI",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "4D",
+          "guess": "IPSWICH",
+          "correct": true,
+          "confidence": 50.0,
+          "why": "general"
         },
         {
           "word": "1D",
-          "guess": "",
-          "correct": false,
-          "confidence": 0,
-          "why": ""
+          "guess": "THERMOS",
+          "correct": true,
+          "confidence": 40.0,
+          "why": "general"
         },
         {
-          "word": "3D",
-          "guess": "",
+          "word": "8A",
+          "guess": "THIRK",
           "correct": false,
-          "confidence": 0,
-          "why": ""
+          "confidence": 10.0,
+          "why": "letters"
         },
         {
-          "word": "7D",
+          "word": "2D",
           "guess": "",
           "correct": false,
           "confidence": 0,
-          "why": ""
+          "why": "letters"
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 6
     }
   ],
   "info": {
@@ -307,20 +307,21 @@
       "sports/headline_direct": 1
     },
     "recipe_used": {
-      "current_affairs/headline_direct": 2,
-      "entertainment/article_direct": 1,
+      "current_affairs/article_direct": 1,
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 1,
       "entertainment/article_hint": 1,
-      "entertainment/headline_hint": 2,
+      "entertainment/headline_direct": 1,
       "sports/article_direct": 1,
-      "sports/article_hint": 1
+      "sports/article_hint": 2
     },
-    "candidates": 42,
+    "candidates": 44,
     "rejected_by_code": {
-      "bad answer or style": 4,
-      "not in its article": 6,
-      "clue copies the headline": 7
+      "clue copies the headline": 2,
+      "not in its article": 2,
+      "bad answer or style": 4
     },
-    "clues_edited": 8,
+    "clues_edited": 0,
     "expected_hit_chance": 0.33
   }
 }

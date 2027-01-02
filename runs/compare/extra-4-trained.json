@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "extra-4-trained",
+  "news_date": "2026-12-24",
+  "grid": [
+    "##P##S##D",
+    "#VANCE##U",
+    "##U##C##N",
+    "MELBOURNE",
+    "#####R#A#",
+    "####KING#",
+    "#####T#I#",
+    "SYDNEY#D#",
+    "#######A#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "PAUL",
+      "clue": "Jake's boxing career hits a crossroads.",
+      "topic": "sports",
+      "source": {
+        "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SECURITY",
+      "clue": "Taxpayer-funded armed protection granted to Nigel Farage",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nigel Farage to be given taxpayer-funded armed security",
+        "url": "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "DUNE",
+      "clue": "Denis Villeneuve's third part that nabbed Imax screens for three weeks.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea",
+        "url": "https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "VANCE",
+      "clue": "This US politician somehow crashed an event at the French ambassador's manse.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Emily in Paris final season review – watching this is an absolute chore",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "MELBOURNE",
+      "clue": "Capital city where property prices might prove surprisingly resilient",
+      "topic": "current_affairs",
+      "source": {
+        "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
+        "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "NAGIDA",
+      "clue": "Rennes left-back under consideration at Old Trafford.",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+        "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "KING",
+      "clue": "Shah Rukh Khan rules the festive season in this action extravaganza.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation",
+        "url": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "SYDNEY",
+      "clue": "This Australian city faces some of the fastest property downturns",
+      "topic": "current_affairs",
+      "source": {
+        "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
+        "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PAUL"
+        },
+        {
+          "word": "6D",
+          "guess": "NAGIDA"
+        },
+        {
+          "word": "2D",
+          "guess": "SECURITY"
+        },
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "3D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "4A",
+          "guess": "VANCE"
+        },
+        {
+          "word": "8A",
+          "guess": "SYDNEY"
+        },
+        {
+          "word": "5A",
+          "guess": "MELBOURNE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": "PAUL"
+        },
+        {
+          "word": "4A",
+          "guess": "VANCE"
+        },
+        {
+          "word": "2D",
+          "guess": "SECURITY"
+        },
+        {
+          "word": "3D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "5A",
+          "guess": "MELBOURNE"
+        },
+        {
+          "word": "8A",
+          "guess": "SYDNEY"
+        },
+        {
+          "word": "6D",
+          "guess": "NOGUET"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "MELBOURNE"
+        },
+        {
+          "word": "7A",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": "SYDNEY"
+        },
+        {
+          "word": "2D",
+          "guess": "SECURITY"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

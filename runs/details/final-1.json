@@ -1,103 +1,103 @@
 {
   "puzzle": {
     "puzzle_id": "final-1",
-    "news_date": "2026-12-29",
+    "news_date": "2026-12-30",
     "grid": [
-      "##B#PRICE",
-      "##U#####X",
-      "FARKE###O",
-      "##N#V###D",
-      "##H#E#T#U",
-      "#WARRIORS",
-      "##M#T#S##",
-      "####O#C##",
-      "#CORNWALL"
+      "ARBROATH#",
+      "N#E###R##",
+      "D#D###A##",
+      "E#I###I#P",
+      "RENAULT#E",
+      "S#G###O#T",
+      "O#H#MARIE",
+      "N#A###S#R",
+      "#OMDIA###"
     ],
     "words": [
       {
-        "answer": "BURNHAM",
-        "clue": "UK leader cautious following American strikes",
-        "topic": "current_affairs",
-        "article": 16,
+        "answer": "ARBROATH",
+        "clue": "Scottish town where firefighter Alan Soutar is based when not playing darts.",
+        "topic": "sports",
+        "article": 0,
+        "style": "article_hint",
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 1
+      },
+      {
+        "answer": "ANDERSON",
+        "clue": "Gary aims to become the oldest PDC world champion.",
+        "topic": "sports",
+        "article": 0,
         "style": "headline_direct",
         "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 1
+      },
+      {
+        "answer": "BEDINGHAM",
+        "clue": "David seized his chance with 182 after replacing Zubayr Hamza.",
+        "topic": "sports",
+        "article": 6,
+        "style": "headline_direct",
+        "id": "2D",
         "direction": "down",
         "row": 1,
         "col": 3
       },
       {
-        "answer": "PRICE",
-        "clue": "Vocalist reaching her centenary",
+        "answer": "TRAITORS",
+        "clue": "Hannah Fry asks why this secret genius TV show ended up being her job.",
         "topic": "entertainment",
-        "article": 13,
-        "style": "headline_hint",
-        "id": "2A",
-        "direction": "across",
-        "row": 1,
-        "col": 5
-      },
-      {
-        "answer": "EXODUS",
-        "clue": "Mass departure from an industrialised metropolis",
-        "topic": "current_affairs",
-        "article": 20,
-        "style": "headline_hint",
+        "article": 10,
+        "style": "headline_direct",
         "id": "3D",
         "direction": "down",
         "row": 1,
-        "col": 9
-      },
-      {
-        "answer": "FARKE",
-        "clue": "Coach leading the Yorkshire football club",
-        "topic": "sports",
-        "article": 7,
-        "style": "article_direct",
-        "id": "4A",
-        "direction": "across",
-        "row": 3,
-        "col": 1
-      },
-      {
-        "answer": "EVERTON",
-        "clue": "Resilient Merseyside side frustrating opponents",
-        "topic": "sports",
-        "article": 3,
-        "style": "headline_direct",
-        "id": "5D",
-        "direction": "down",
-        "row": 3,
-        "col": 5
-      },
-      {
-        "answer": "TOSCA",
-        "clue": "Puccini broadcast featuring a historic TV milestone",
-        "topic": "entertainment",
-        "article": 13,
-        "style": "article_direct",
-        "id": "6D",
-        "direction": "down",
-        "row": 5,
         "col": 7
       },
       {
-        "answer": "WARRIORS",
-        "clue": "San Francisco basketball team making a blockbuster trade",
-        "topic": "sports",
-        "article": 2,
-        "style": "headline_direct",
-        "id": "7A",
-        "direction": "across",
-        "row": 6,
-        "col": 2
+        "answer": "PETER",
+        "clue": "Denise Coates's father who is part of the wealthy family rich list.",
+        "topic": "current_affairs",
+        "article": 23,
+        "style": "article_direct",
+        "id": "4D",
+        "direction": "down",
+        "row": 4,
+        "col": 9
       },
       {
-        "answer": "CORNWALL",
-        "clue": "South-west English county benefiting from internal migration",
+        "answer": "RENAULT",
+        "clue": "Car maker led by Luca de Meo for five years before he moved to luxury fashion.",
         "topic": "current_affairs",
-        "article": 20,
+        "article": 17,
+        "style": "article_hint",
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "answer": "MARIE",
+        "clue": "The overworked care home manager studied in Japan in the film All of a Sudden.",
+        "topic": "entertainment",
+        "article": 8,
         "style": "article_direct",
-        "id": "8A",
+        "id": "6A",
+        "direction": "across",
+        "row": 7,
+        "col": 5
+      },
+      {
+        "answer": "OMDIA",
+        "clue": "According to this media analyst firm, 2025 was the best year for box office since 2019.",
+        "topic": "entertainment",
+        "article": 11,
+        "style": "article_direct",
+        "id": "7A",
         "direction": "across",
         "row": 9,
         "col": 2
@@ -109,122 +109,122 @@
       "persona": "sports_fan",
       "attempts": [
         {
+          "word": "1A",
+          "guess": "ARBROATH",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
           "word": "1D",
-          "guess": "BURNHAM",
+          "guess": "ANDERSON",
           "correct": true,
-          "confidence": 95.0,
-          "why": "headline"
-        },
-        {
-          "word": "4A",
-          "guess": "FARKE",
-          "correct": true,
-          "confidence": 95.0,
+          "confidence": 100.0,
           "why": "article"
         },
         {
-          "word": "7A",
-          "guess": "WARRIORS",
+          "word": "2D",
+          "guess": "BEDINGHAM",
           "correct": true,
-          "confidence": 95.0,
+          "confidence": 100.0,
           "why": "article"
-        },
-        {
-          "word": "2A",
-          "guess": "PRICE",
-          "correct": true,
-          "confidence": 90.0,
-          "why": "headline"
         },
         {
           "word": "3D",
-          "guess": "EXODUS",
+          "guess": "TRAITORS",
           "correct": true,
-          "confidence": 90.0,
+          "confidence": 100.0,
           "why": "headline"
         },
         {
-          "word": "5D",
-          "guess": "EVERTON",
+          "word": "4D",
+          "guess": "PETER",
           "correct": true,
-          "confidence": 85.0,
-          "why": "article"
-        },
-        {
-          "word": "6D",
-          "guess": "TOSCA",
-          "correct": true,
-          "confidence": 75.0,
+          "confidence": 80.0,
           "why": "general"
         },
         {
-          "word": "8A",
-          "guess": "CORNWALL",
+          "word": "5A",
+          "guess": "RENAULT",
           "correct": true,
-          "confidence": 75.0,
+          "confidence": 85.0,
+          "why": "letters"
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
           "why": "headline"
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2A",
-          "guess": "PRICE",
+          "word": "1D",
+          "guess": "ANDERSON",
           "correct": true,
-          "confidence": 95.0,
-          "why": "article"
-        },
-        {
-          "word": "3D",
-          "guess": "EXODUS",
-          "correct": true,
-          "confidence": 95.0,
+          "confidence": 90.0,
           "why": "headline"
         },
         {
-          "word": "5D",
-          "guess": "EVERTON",
+          "word": "2D",
+          "guess": "BEDINGHAM",
           "correct": true,
-          "confidence": 95.0,
+          "confidence": 90.0,
           "why": "headline"
         },
         {
-          "word": "6D",
-          "guess": "TOSCA",
+          "word": "6A",
+          "guess": "MARIE",
           "correct": true,
-          "confidence": 95.0,
+          "confidence": 90.0,
           "why": "article"
         },
         {
           "word": "7A",
-          "guess": "WARRIORS",
-          "correct": true,
-          "confidence": 95.0,
-          "why": "headline"
-        },
-        {
-          "word": "1D",
-          "guess": "BURNHAM",
+          "guess": "OMDIA",
           "correct": true,
           "confidence": 90.0,
-          "why": "headline"
+          "why": "article"
         },
         {
-          "word": "4A",
-          "guess": "FARKE",
+          "word": "3D",
+          "guess": "TRAITORS",
           "correct": true,
-          "confidence": 90.0,
+          "confidence": 80.0,
+          "why": "article"
+        },
+        {
+          "word": "1A",
+          "guess": "ARBROATH",
+          "correct": true,
+          "confidence": 70.0,
+          "why": "letters"
+        },
+        {
+          "word": "4D",
+          "guess": "PETER",
+          "correct": true,
+          "confidence": 70.0,
           "why": "general"
         },
         {
-          "word": "8A",
-          "guess": "CORNWALL",
+          "word": "5A",
+          "guess": "RENAULT",
           "correct": true,
-          "confidence": 90.0,
+          "confidence": 70.0,
           "why": "general"
         }
       ],
@@ -235,56 +235,56 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "BURNHAM",
+          "word": "2D",
+          "guess": "BEDINGHAM",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "3D",
+          "guess": "TRAITORS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "5A",
+          "guess": "RENAULT",
           "correct": true,
           "confidence": 100.0,
           "why": "article"
         },
         {
+          "word": "4D",
+          "guess": "PETER",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "1D",
+          "guess": "ANDERSON",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
           "word": "7A",
-          "guess": "WARRIORS",
-          "correct": true,
-          "confidence": 95.0,
-          "why": "headline"
-        },
-        {
-          "word": "8A",
-          "guess": "CORNWALL",
-          "correct": true,
-          "confidence": 95.0,
-          "why": "article"
-        },
-        {
-          "word": "2A",
-          "guess": "PRICE",
-          "correct": true,
-          "confidence": 90.0,
-          "why": "headline"
-        },
-        {
-          "word": "3D",
-          "guess": "EXODUS",
-          "correct": true,
-          "confidence": 90.0,
-          "why": "article"
-        },
-        {
-          "word": "5D",
-          "guess": "EVERTON",
-          "correct": true,
-          "confidence": 85.0,
-          "why": "headline"
-        },
-        {
-          "word": "6D",
-          "guess": "TOSCA",
-          "correct": true,
-          "confidence": 40.0,
-          "why": "general"
-        },
-        {
-          "word": "4A",
           "guess": "",
           "correct": false,
           "confidence": 0,
@@ -292,32 +292,34 @@
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 5
     }
   ],
   "info": {
     "recipe_wanted": {
-      "current_affairs/article_direct": 2,
-      "entertainment/article_direct": 2,
-      "sports/article_direct": 1,
-      "sports/headline_direct": 3
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 1,
+      "current_affairs/headline_hint": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_direct": 1,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 2
     },
     "recipe_used": {
       "current_affairs/article_direct": 1,
-      "current_affairs/headline_direct": 1,
-      "current_affairs/headline_hint": 1,
-      "entertainment/article_direct": 1,
-      "entertainment/headline_hint": 1,
-      "sports/article_direct": 1,
+      "current_affairs/article_hint": 1,
+      "entertainment/article_direct": 2,
+      "entertainment/headline_direct": 1,
+      "sports/article_hint": 1,
       "sports/headline_direct": 2
     },
-    "candidates": 43,
+    "candidates": 35,
     "rejected_by_code": {
-      "clue copies the headline": 1,
-      "bad answer or style": 7,
+      "clue copies the headline": 11,
+      "bad answer or style": 4,
       "not in its article": 2
     },
-    "clues_edited": 8,
-    "expected_hit_chance": 0.61
+    "clues_edited": 4,
+    "expected_hit_chance": 0.63
   }
 }

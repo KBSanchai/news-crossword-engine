@@ -1,0 +1,327 @@
+{
+  "puzzle": {
+    "puzzle_id": "extra-1-untrained",
+    "news_date": "2026-12-21",
+    "grid": [
+      "##FURIOUS",
+      "########U",
+      "#A##POYET",
+      "#A###P##S",
+      "BRITNEY#K",
+      "#D#R#N##E",
+      "#M#I#A##V",
+      "CAMBRIDGE",
+      "#N#E####R"
+    ],
+    "words": [
+      {
+        "answer": "FURIOUS",
+        "clue": "Emmy Rossum stars in this raw, incandescent TV thriller about an obsessive FBI agent.",
+        "topic": "entertainment",
+        "article": 15,
+        "style": "article_direct",
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 3
+      },
+      {
+        "answer": "SUTSKEVER",
+        "clue": "A Soviet-born computer scientist whose machine-learning prototype presaged ChatGPT.",
+        "topic": "entertainment",
+        "article": 13,
+        "style": "article_hint",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 9
+      },
+      {
+        "answer": "AARDMAN",
+        "clue": "Bristol studio celebrating half a century of stop-motion animation.",
+        "topic": "entertainment",
+        "article": 10,
+        "style": "headline_hint",
+        "id": "3D",
+        "direction": "down",
+        "row": 3,
+        "col": 2
+      },
+      {
+        "answer": "POYET",
+        "clue": "Manager who dragged Sunderland out of intensive care to complete a great escape.",
+        "topic": "sports",
+        "article": 5,
+        "style": "article_hint",
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 5
+      },
+      {
+        "answer": "OPENAI",
+        "clue": "Tech creator shut down a test model after it started writing poetry.",
+        "topic": "current_affairs",
+        "article": 18,
+        "style": "headline_direct",
+        "id": "5D",
+        "direction": "down",
+        "row": 3,
+        "col": 6
+      },
+      {
+        "answer": "BRITNEY",
+        "clue": "Red lip-syncs to one of this pop star's songs during a mid-film montage.",
+        "topic": "entertainment",
+        "article": 8,
+        "style": "article_direct",
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "answer": "TRIBE",
+        "clue": "Young debutant who hit a half-century after being promoted from the Lions.",
+        "topic": "sports",
+        "article": 4,
+        "style": "article_direct",
+        "id": "7D",
+        "direction": "down",
+        "row": 5,
+        "col": 4
+      },
+      {
+        "answer": "CAMBRIDGE",
+        "clue": "Academic institution asked its peer leader to take a leave of absence.",
+        "topic": "current_affairs",
+        "article": 16,
+        "style": "headline_hint",
+        "id": "8A",
+        "direction": "across",
+        "row": 8,
+        "col": 1
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "POYET",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "5D",
+          "guess": "OPENAI",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "7D",
+          "guess": "TRIBE",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "8A",
+          "guess": "CAMBRIDGE",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "3D",
+          "guess": "AARDMAN",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FURIOUS",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "SUTSKEVER",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "AARDMAN",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "5D",
+          "guess": "OPENAI",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "6A",
+          "guess": "BRITNEY",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "8A",
+          "guess": "CAMBRIDGE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "7D",
+          "guess": "TURBO",
+          "correct": false,
+          "confidence": 20.0,
+          "why": "general"
+        },
+        {
+          "word": "4A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "AARDMAN",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "5D",
+          "guess": "OPENAI",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "8A",
+          "guess": "CAMBRIDGE",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "4A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "7D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/headline_direct": 1,
+      "current_affairs/headline_hint": 1,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_hint": 1,
+      "sports/article_direct": 1,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 1
+    },
+    "recipe_used": {
+      "current_affairs/headline_direct": 1,
+      "current_affairs/headline_hint": 1,
+      "entertainment/article_direct": 2,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_hint": 1,
+      "sports/article_direct": 1,
+      "sports/article_hint": 1
+    },
+    "candidates": 45,
+    "rejected_by_code": {
+      "clue copies the headline": 3,
+      "bad answer or style": 3,
+      "not in its article": 1
+    },
+    "clues_edited": 0,
+    "expected_hit_chance": 0.33
+  }
+}

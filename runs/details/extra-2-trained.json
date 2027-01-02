@@ -1,0 +1,304 @@
+{
+  "puzzle": {
+    "puzzle_id": "extra-2-trained",
+    "news_date": "2026-12-22",
+    "grid": [
+      "B#FOYLES#",
+      "O#O###L#N",
+      "MILES#L#A",
+      "P#E###I#R",
+      "A#Y##WOOD",
+      "S#####T#O",
+      "T#####T#Z",
+      "O#######Z",
+      "R#VERRUCA"
+    ],
+    "words": [
+      {
+        "answer": "BOMPASTOR",
+        "clue": "Manager whose league leaders will welcome back a star striker after the winter break",
+        "topic": "sports",
+        "article": 7,
+        "style": "article_hint",
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 1
+      },
+      {
+        "answer": "FOYLES",
+        "clue": "Famous Charing Cross Road bookstore where Ray's Jazz Shop found a corner.",
+        "topic": "entertainment",
+        "article": 13,
+        "style": "article_direct",
+        "id": "2A",
+        "direction": "across",
+        "row": 1,
+        "col": 3
+      },
+      {
+        "answer": "FOLEY",
+        "clue": "Soundscape featuring flapping umbrellas that simulate flying swallows.",
+        "topic": "entertainment",
+        "article": 15,
+        "style": "article_direct",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 3
+      },
+      {
+        "answer": "ELLIOTT",
+        "clue": "New York hedge fund involved in negotiations as a creditor for Thames Water",
+        "topic": "current_affairs",
+        "article": 17,
+        "style": "article_direct",
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 7
+      },
+      {
+        "answer": "NARDOZZA",
+        "clue": "Microsoft senior finance manager who uses Copilot to sift through Excel data",
+        "topic": "current_affairs",
+        "article": 18,
+        "style": "article_hint",
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 9
+      },
+      {
+        "answer": "MILES",
+        "clue": "Running data analysis explores distance covered in the Premier League",
+        "topic": "sports",
+        "article": 5,
+        "style": "headline_direct",
+        "id": "5A",
+        "direction": "across",
+        "row": 3,
+        "col": 1
+      },
+      {
+        "answer": "WOOD",
+        "clue": "Michael, a 21-year-old software engineer, talks about coding with AI",
+        "topic": "current_affairs",
+        "article": 18,
+        "style": "article_direct",
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 6
+      },
+      {
+        "answer": "VERRUCA",
+        "clue": "One of the lewd ugly sisters played by Dawn French or Jennifer Saunders.",
+        "topic": "entertainment",
+        "article": 11,
+        "style": "article_hint",
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 3
+      }
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BOMPASTOR",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "5A",
+          "guess": "MILES",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "2A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "FOYLES",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "FOLEY",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "5A",
+          "guess": "MILES",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "VERRUCA",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "general"
+        },
+        {
+          "word": "3D",
+          "guess": "ELLIOTT",
+          "correct": true,
+          "confidence": 0.0,
+          "why": "general"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "NARDOZZA",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "6A",
+          "guess": "WOOD",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "ELLIOTT",
+          "correct": true,
+          "confidence": 85.0,
+          "why": "article"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        },
+        {
+          "word": "2A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        },
+        {
+          "word": "5A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ],
+  "info": {
+    "recipe_wanted": {
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 1,
+      "current_affairs/headline_hint": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_direct": 1,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 2
+    },
+    "recipe_used": {
+      "current_affairs/article_direct": 2,
+      "current_affairs/article_hint": 1,
+      "entertainment/article_direct": 2,
+      "entertainment/article_hint": 1,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 1
+    },
+    "candidates": 31,
+    "rejected_by_code": {
+      "clue gives it away": 10,
+      "not in its article": 2,
+      "bad answer or style": 7
+    },
+    "clues_edited": 0,
+    "expected_hit_chance": 0.53
+  }
+}

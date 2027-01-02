@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "extra-4-untrained",
+  "news_date": "2026-12-24",
+  "grid": [
+    "#T##S##B#",
+    "#ARCHIVES",
+    "#L##A##R#",
+    "#I#CHORE#",
+    "#B#A###T#",
+    "SANTA####",
+    "#N##M####",
+    "####E####",
+    "####X####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "TALIBAN",
+      "clue": "Regime backing the ACB that runs the blocked APL",
+      "topic": "sports",
+      "source": {
+        "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SHAH",
+      "clue": "Movie star whose homecoming sparks nationwide mania in India",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
+        "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "BERET",
+      "clue": "Bright crimson headwear remembered from an arrival six years ago",
+      "topic": "entertainment",
+      "source": {
+        "title": "Au revoir, Emily in Paris – the frothy fantasy so comforting it left me in the foetal position ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/au-revoir-emily-in-paris-ending-comfort-tv",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "ARCHIVES",
+      "clue": "Public access to cultural repositories in the UK is being threatened by aggressive AI scrapers.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+        "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "CHORE",
+      "clue": "Watching this final season felt like an absolute slog.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Emily in Paris final season review – watching this is an absolute chore",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "CAT",
+      "clue": "Sarah Hadland transforms into this animal during Poor Pussy.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "SANTA",
+      "clue": "Festive stock market rally drives the UK towards a record high just before Christmas Eve.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What is a Santa rally and why does it happen?",
+        "url": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "AMEX",
+      "clue": "Brighton home ground whose rolling roof inspires a new women's arena",
+      "topic": "sports",
+      "source": {
+        "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+        "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TALIBAN"
+        },
+        {
+          "word": "2D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "4A",
+          "guess": "ARCHIVES"
+        },
+        {
+          "word": "5A",
+          "guess": "CHORE"
+        },
+        {
+          "word": "6A",
+          "guess": "SANTA"
+        },
+        {
+          "word": "7D",
+          "guess": "AMEX"
+        },
+        {
+          "word": "5D",
+          "guess": "CAT"
+        },
+        {
+          "word": "3D",
+          "guess": "BERET"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "3D",
+          "guess": "BERET"
+        },
+        {
+          "word": "5A",
+          "guess": "CHORE"
+        },
+        {
+          "word": "5D",
+          "guess": "CAT"
+        },
+        {
+          "word": "4A",
+          "guess": "ARCHIVES"
+        },
+        {
+          "word": "6A",
+          "guess": "SANTA"
+        },
+        {
+          "word": "7D",
+          "guess": "AMEX"
+        },
+        {
+          "word": "1D",
+          "guess": "TALIBAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CHORE"
+        },
+        {
+          "word": "4A",
+          "guess": "ARCHIVES"
+        },
+        {
+          "word": "6A",
+          "guess": "SANTA"
+        },
+        {
+          "word": "2D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "1D",
+          "guess": "TALIBAN"
+        },
+        {
+          "word": "5D",
+          "guess": "CAT"
+        },
+        {
+          "word": "7D",
+          "guess": "AMEX"
+        },
+        {
+          "word": "3D",
+          "guess": "BERET"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

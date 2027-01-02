@@ -1,30 +1,44 @@
 {
   "puzzle_id": "untrained-1",
-  "news_date": "2026-12-29",
+  "news_date": "2026-12-30",
   "grid": [
-    "##W##B###",
-    "#DOWMAN##",
-    "H#M##C###",
-    "A#BARKLEY",
-    "V#A##R###",
-    "ANTHROPIC",
-    "N####O###",
-    "A#DOOM###",
-    "#####SKIN"
+    "#BADENOCH",
+    "#A###E###",
+    "KRAFTWERK",
+    "#C###C#O#",
+    "#EFIRA#B#",
+    "#L###S#O#",
+    "COVENT#T#",
+    "#N###L###",
+    "CARLSEN##"
   ],
   "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "BADENOCH",
+      "clue": "Tory leader silent on US military action in the Caribbean",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+        "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+        "published_date": "2026-12-30"
+      }
+    },
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 3,
-      "answer": "WOMBAT",
-      "clue": "Surgeon Colin's preserved marsupial exhibit",
-      "topic": "entertainment",
+      "col": 2,
+      "answer": "BARCELONA",
+      "clue": "Spanish club where a certain United forward spent time on loan.",
+      "topic": "sports",
       "source": {
-        "title": "A book bound in human skin and a dog that convicted a killer: tell us about Australia’s strangest museum exhibits",
-        "url": "https://www.theguardian.com/culture/2026/dec/30/a-book-bound-in-human-skin-and-a-dog-that-convicted-a-killer-tell-us-about-australias-strangest-museum-exhibits",
-        "published_date": "2026-12-29"
+        "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+        "published_date": "2026-12-30"
       }
     },
     {
@@ -32,97 +46,83 @@
       "direction": "down",
       "row": 1,
       "col": 6,
-      "answer": "BACKROOMS",
-      "clue": "Liminal-spaces horror project by Kane Parsons",
-      "topic": "entertainment",
+      "answer": "NEWCASTLE",
+      "clue": "Northern track where a young jockey smashed a long-standing riding record.",
+      "topic": "sports",
       "source": {
-        "title": "Why 2026 was the best year for gamer cinema yet",
-        "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
-        "published_date": "2026-12-29"
+        "title": "Billy Loughnane blasts past AP McCoy’s riding record with four-timer at Newcastle",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
+        "published_date": "2026-12-30"
       }
     },
     {
       "id": "3A",
       "direction": "across",
-      "row": 2,
-      "col": 2,
-      "answer": "DOWMAN",
-      "clue": "Arsenal's rising youngster nearing seventeen",
-      "topic": "sports",
+      "row": 3,
+      "col": 1,
+      "answer": "KRAFTWERK",
+      "clue": "Pioneering German electronic band that inspired a Glasgow tour memory.",
+      "topic": "entertainment",
       "source": {
-        "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
-        "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-        "published_date": "2026-12-29"
+        "title": "Cosmic rockin' around the Christmas tree | Brief letters",
+        "url": "https://www.theguardian.com/music/2026/dec/30/cosmic-rockin-around-the-christmas-tree",
+        "published_date": "2026-12-30"
       }
     },
     {
       "id": "4D",
       "direction": "down",
       "row": 3,
-      "col": 1,
-      "answer": "HAVANA",
-      "clue": "Capital targeted by recent American missile attacks",
+      "col": 8,
+      "answer": "ROBOT",
+      "clue": "Mechanical dancer that assaulted an amusement park youngster",
       "topic": "current_affairs",
       "source": {
-        "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
-        "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-        "published_date": "2026-12-29"
+        "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
+        "published_date": "2026-12-30"
       }
     },
     {
       "id": "5A",
       "direction": "across",
-      "row": 4,
-      "col": 3,
-      "answer": "BARKLEY",
-      "clue": "Analyst who dubbed Davis 'Street Clothes'",
-      "topic": "sports",
+      "row": 5,
+      "col": 2,
+      "answer": "EFIRA",
+      "clue": "French cinema star Virginie chats about sex scenes and Japanese.",
+      "topic": "entertainment",
       "source": {
-        "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
-        "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
-        "published_date": "2026-12-29"
+        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "published_date": "2026-12-30"
       }
     },
     {
       "id": "6A",
       "direction": "across",
-      "row": 6,
+      "row": 7,
       "col": 1,
-      "answer": "ANTHROPIC",
-      "clue": "Firm that disabled its Umber Finch scanning tool",
-      "topic": "current_affairs",
+      "answer": "COVENT",
+      "clue": "London district hosting a live experience of a moody Highlands castle.",
+      "topic": "entertainment",
       "source": {
-        "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
-        "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
-        "published_date": "2026-12-29"
+        "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
+        "published_date": "2026-12-30"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 8,
-      "col": 3,
-      "answer": "DOOM",
-      "clue": "2005 movie starring Dwayne Johnson based on a franchise",
-      "topic": "entertainment",
-      "source": {
-        "title": "Why 2026 was the best year for gamer cinema yet",
-        "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
       "row": 9,
-      "col": 6,
-      "answer": "SKIN",
-      "clue": "Unique binding material used on a 1599 religious tome",
-      "topic": "entertainment",
+      "col": 1,
+      "answer": "CARLSEN",
+      "clue": "World No 1 who triumphed in the open blitz competition in Turkey.",
+      "topic": "sports",
       "source": {
-        "title": "A book bound in human skin and a dog that convicted a killer: tell us about Australia’s strangest museum exhibits",
-        "url": "https://www.theguardian.com/culture/2026/dec/30/a-book-bound-in-human-skin-and-a-dog-that-convicted-a-killer-tell-us-about-australias-strangest-museum-exhibits",
-        "published_date": "2026-12-29"
+        "title": "British chess prodigy Bodhana Sivanandan, 11, breaks new ground at world final",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/bodhana-sivanandan-british-chess-prodigy-world-blitz-final",
+        "published_date": "2026-12-30"
       }
     }
   ],
@@ -131,118 +131,114 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "DOWMAN"
-        },
-        {
-          "word": "5A",
-          "guess": "BARKLEY"
-        },
-        {
-          "word": "6A",
-          "guess": "ANTHROPIC"
-        },
-        {
-          "word": "8A",
-          "guess": "SKIN"
-        },
-        {
-          "word": "4D",
-          "guess": "HAVANA"
+          "word": "1A",
+          "guess": "BADENOCH"
         },
         {
           "word": "1D",
-          "guess": "WOMBAT"
+          "guess": "BARCELONA"
         },
         {
           "word": "2D",
-          "guess": "BACKROOMS"
+          "guess": "NEWCASTLE"
         },
         {
-          "word": "7A",
-          "guess": "DOOM"
+          "word": "5A",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 8
+      "gave_up": true,
+      "words_solved": 4
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "WOMBAT"
-        },
-        {
-          "word": "2D",
-          "guess": "BACKROOMS"
-        },
-        {
-          "word": "3A",
-          "guess": "DOWMAN"
-        },
-        {
-          "word": "6A",
-          "guess": "ANTHROPIC"
-        },
-        {
-          "word": "7A",
-          "guess": "DOOM"
-        },
-        {
-          "word": "8A",
-          "guess": "SKIN"
-        },
-        {
-          "word": "4D",
-          "guess": "HAVANA"
+          "word": "1A",
+          "guess": "BADENOCH"
         },
         {
           "word": "5A",
-          "guess": "BARKLEY"
+          "guess": "EFIRA"
+        },
+        {
+          "word": "2D",
+          "guess": "NEWCASTLE"
+        },
+        {
+          "word": "4D",
+          "guess": "ROBOT"
+        },
+        {
+          "word": "6A",
+          "guess": "COVENT"
+        },
+        {
+          "word": "3A",
+          "guess": "KRAFTWERK"
+        },
+        {
+          "word": "1D",
+          "guess": "BARCELONA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "DOWMAN"
-        },
-        {
-          "word": "4D",
-          "guess": "HAVANA"
-        },
-        {
-          "word": "6A",
-          "guess": "ANTHROPIC"
-        },
-        {
-          "word": "8A",
-          "guess": "SKIN"
+          "word": "1A",
+          "guess": "BADENOCH"
         },
         {
           "word": "2D",
-          "guess": "BACKROOMS"
-        },
-        {
-          "word": "7A",
-          "guess": "DOOM"
-        },
-        {
-          "word": "1D",
-          "guess": "WOMBAT"
+          "guess": "NEWCASTLE"
         },
         {
           "word": "5A",
-          "guess": "BARKLEY"
+          "guess": "EFIRA"
+        },
+        {
+          "word": "4D",
+          "guess": "ROBOT"
+        },
+        {
+          "word": "3A",
+          "guess": "KRAFTWERK"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 5
     }
   ]
 }

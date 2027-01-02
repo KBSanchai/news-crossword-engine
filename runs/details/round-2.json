@@ -1,101 +1,101 @@
 {
   "puzzle": {
     "puzzle_id": "round-2",
-    "news_date": "2026-12-25",
+    "news_date": "2026-12-26",
     "grid": [
-      "G#L#LORDS",
-      "E#I#A#O#A",
-      "O#V#U#N#V",
-      "R#E#S#A#I",
-      "GERMANY#L",
-      "E#P#N###L",
-      "##O#N###S",
-      "##OPENAI#",
-      "##L######"
+      "###H##D##",
+      "OAKESHOTT",
+      "A##N##K##",
+      "T#ODUDU#D",
+      "E##E####A",
+      "S##R#R##V",
+      "###S#O##I",
+      "##COLOGNE",
+      "###N#T##S"
     ],
     "words": [
       {
-        "answer": "GEORGE",
-        "clue": "Wham star remembered on his death's tenth anniversary",
-        "topic": "entertainment",
-        "article": 8,
+        "answer": "HENDERSON",
+        "clue": "Winning trainer compared his victorious youngster to a puppy",
+        "topic": "sports",
+        "article": 4,
         "style": "article_hint",
         "id": "1D",
         "direction": "down",
         "row": 1,
-        "col": 1
+        "col": 4
       },
       {
-        "answer": "LIVERPOOL",
-        "clue": "Hometown of the correspondent wishing to abolish the upper chamber",
-        "topic": "current_affairs",
-        "article": 16,
-        "style": "headline_direct",
-        "id": "2D",
-        "direction": "down",
-        "row": 1,
-        "col": 3
-      },
-      {
-        "answer": "LORDS",
-        "clue": "Chamber targeted for replacement in the opinion piece",
-        "topic": "current_affairs",
-        "article": 16,
-        "style": "headline_direct",
-        "id": "3A",
-        "direction": "across",
-        "row": 1,
-        "col": 5
-      },
-      {
-        "answer": "LAUSANNE",
-        "clue": "Swiss team sharing relegation worries with Old Trafford backers",
+        "answer": "DOKU",
+        "clue": "Manchester City winner secured at Newcastle following howler",
         "topic": "sports",
         "article": 3,
         "style": "headline_direct",
-        "id": "3D",
-        "direction": "down",
-        "row": 1,
-        "col": 5
-      },
-      {
-        "answer": "RONAY",
-        "clue": "Columnist pondering sport's vital role during a scary period",
-        "topic": "sports",
-        "article": 0,
-        "style": "headline_direct",
-        "id": "4D",
+        "id": "2D",
         "direction": "down",
         "row": 1,
         "col": 7
       },
       {
-        "answer": "SAVILLS",
-        "clue": "Property firm predicting a decrease in housing values",
+        "answer": "OAKESHOTT",
+        "clue": "Her marriage to Dicky was compared to a Mills & Boon story.",
         "topic": "current_affairs",
-        "article": 17,
+        "article": 16,
         "style": "article_hint",
-        "id": "5D",
-        "direction": "down",
-        "row": 1,
-        "col": 9
-      },
-      {
-        "answer": "GERMANY",
-        "clue": "Foreign power named in the grim wireless bulletin",
-        "topic": "entertainment",
-        "article": 11,
-        "style": "article_direct",
-        "id": "6A",
+        "id": "3A",
         "direction": "across",
-        "row": 5,
+        "row": 2,
         "col": 1
       },
       {
-        "answer": "OPENAI",
-        "clue": "Firm behind the erratic system that surprised its makers",
+        "answer": "OATES",
+        "clue": "John co-wrote the hit song Electric Blue.",
+        "topic": "entertainment",
+        "article": 10,
+        "style": "article_hint",
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 1
+      },
+      {
+        "answer": "ODUDU",
+        "clue": "AJ opens up about her jungle nightmare and psychological warfare.",
+        "topic": "entertainment",
+        "article": 15,
+        "style": "headline_direct",
+        "id": "4A",
+        "direction": "across",
+        "row": 4,
+        "col": 3
+      },
+      {
+        "answer": "DAVIES",
+        "clue": "Iva discusses Electric Blue and meeting Robert from Poland.",
+        "topic": "entertainment",
+        "article": 10,
+        "style": "headline_direct",
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 9
+      },
+      {
+        "answer": "ROOT",
+        "clue": "England captain sent for a scan after boundary mishap",
+        "topic": "sports",
+        "article": 2,
+        "style": "headline_direct",
+        "id": "6D",
+        "direction": "down",
+        "row": 6,
+        "col": 6
+      },
+      {
+        "answer": "COLOGNE",
+        "clue": "Ford is ending a century of car manufacturing in this German city.",
         "topic": "current_affairs",
-        "article": 18,
+        "article": 19,
         "style": "headline_direct",
         "id": "7A",
         "direction": "across",
@@ -109,56 +109,56 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "LAUSANNE",
+          "word": "2D",
+          "guess": "DOKU",
           "correct": true,
-          "confidence": 95.0,
+          "confidence": 100.0,
           "why": "article"
         },
         {
-          "word": "3A",
-          "guess": "LORDS",
+          "word": "4A",
+          "guess": "ODUDU",
           "correct": true,
-          "confidence": 90.0,
+          "confidence": 100.0,
           "why": "headline"
         },
         {
-          "word": "4D",
-          "guess": "RONAY",
+          "word": "6D",
+          "guess": "ROOT",
           "correct": true,
-          "confidence": 90.0,
+          "confidence": 100.0,
           "why": "article"
         },
         {
           "word": "7A",
-          "guess": "OPENAI",
+          "guess": "COLOGNE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "1D",
+          "guess": "HENDERSON",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "5D",
+          "guess": "DAVIES",
           "correct": true,
           "confidence": 90.0,
           "why": "headline"
         },
         {
-          "word": "5D",
-          "guess": "SAVILLS",
-          "correct": true,
-          "confidence": 75.0,
-          "why": "headline"
-        },
-        {
-          "word": "1D",
-          "guess": "GEORGE",
-          "correct": true,
-          "confidence": 70.0,
-          "why": "general"
-        },
-        {
-          "word": "6A",
-          "guess": "GERMANY",
-          "correct": true,
-          "confidence": 50.0,
+          "word": "3D",
+          "guess": "ICEMA",
+          "correct": false,
+          "confidence": 10.0,
           "why": "letters"
         },
         {
-          "word": "2D",
+          "word": "3A",
           "guess": "",
           "correct": false,
           "confidence": 0,
@@ -166,129 +166,129 @@
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "LORDS",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "headline"
-        },
-        {
-          "word": "3D",
-          "guess": "LAUSANNE",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "headline"
-        },
-        {
-          "word": "6A",
-          "guess": "GERMANY",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "article"
-        },
-        {
-          "word": "7A",
-          "guess": "OPENAI",
+          "word": "2D",
+          "guess": "DOKU",
           "correct": true,
           "confidence": 90.0,
           "why": "headline"
         },
         {
-          "word": "1D",
-          "guess": "GEORGE",
+          "word": "4A",
+          "guess": "ODUDU",
           "correct": true,
-          "confidence": 100.0,
+          "confidence": 90.0,
           "why": "article"
         },
         {
-          "word": "4D",
-          "guess": "RONAY",
+          "word": "6D",
+          "guess": "ROOT",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "COLOGNE",
           "correct": true,
           "confidence": 90.0,
           "why": "headline"
         },
         {
           "word": "5D",
-          "guess": "SAVILLS",
+          "guess": "DAVIES",
           "correct": true,
-          "confidence": 70.0,
-          "why": "general"
+          "confidence": 90.0,
+          "why": "article"
         },
         {
-          "word": "2D",
+          "word": "1D",
           "guess": "",
           "correct": false,
           "confidence": 0,
           "why": ""
+        },
+        {
+          "word": "3A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "article"
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
+          "word": "2D",
+          "guess": "DOKU",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
           "word": "3A",
-          "guess": "LORDS",
+          "guess": "OAKESHOTT",
           "correct": true,
-          "confidence": 100.0,
+          "confidence": 95.0,
           "why": "article"
         },
         {
-          "word": "3D",
-          "guess": "LAUSANNE",
+          "word": "4A",
+          "guess": "ODUDU",
           "correct": true,
-          "confidence": 100.0,
+          "confidence": 95.0,
           "why": "headline"
         },
         {
-          "word": "4D",
-          "guess": "RONAY",
+          "word": "6D",
+          "guess": "ROOT",
           "correct": true,
-          "confidence": 100.0,
+          "confidence": 95.0,
           "why": "headline"
-        },
-        {
-          "word": "5D",
-          "guess": "SAVILLS",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "article"
         },
         {
           "word": "7A",
-          "guess": "OPENAI",
+          "guess": "COLOGNE",
           "correct": true,
-          "confidence": 100.0,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "5D",
+          "guess": "DAVIES",
+          "correct": true,
+          "confidence": 70.0,
+          "why": "headline"
+        },
+        {
+          "word": "3D",
+          "guess": "OWENS",
+          "correct": false,
+          "confidence": 60.0,
           "why": "article"
         },
         {
           "word": "1D",
-          "guess": "GEORGE",
+          "guess": "HENDERSON",
           "correct": true,
-          "confidence": 90.0,
+          "confidence": 40.0,
           "why": "general"
-        },
-        {
-          "word": "2D",
-          "guess": "",
-          "correct": false,
-          "confidence": 0,
-          "why": ""
-        },
-        {
-          "word": "6A",
-          "guess": "GERMANY",
-          "correct": true,
-          "confidence": 0.0,
-          "why": ""
         }
       ],
       "gave_up": false,
@@ -297,25 +297,28 @@
   ],
   "info": {
     "recipe_wanted": {
-      "current_affairs/headline_direct": 3,
-      "entertainment/article_direct": 1,
-      "entertainment/headline_direct": 1,
-      "sports/headline_direct": 3
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_direct": 2,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 2
     },
     "recipe_used": {
       "current_affairs/article_hint": 1,
-      "current_affairs/headline_direct": 3,
-      "entertainment/article_direct": 1,
+      "current_affairs/headline_direct": 1,
       "entertainment/article_hint": 1,
+      "entertainment/headline_direct": 2,
+      "sports/article_hint": 1,
       "sports/headline_direct": 2
     },
-    "candidates": 42,
+    "candidates": 51,
     "rejected_by_code": {
-      "clue copies the headline": 5,
-      "bad answer or style": 6,
-      "not in its article": 2
+      "bad answer or style": 2,
+      "clue copies the headline": 3,
+      "clue gives it away": 2
     },
-    "clues_edited": 8,
-    "expected_hit_chance": 0.55
+    "clues_edited": 0,
+    "expected_hit_chance": 0.6
   }
 }

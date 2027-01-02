@@ -1,106 +1,106 @@
 {
   "puzzle": {
     "puzzle_id": "untrained-2",
-    "news_date": "2026-12-30",
+    "news_date": "2026-12-31",
     "grid": [
-      "#BADENOCH",
-      "#A###E###",
-      "KRAFTWERK",
-      "#C###C#O#",
-      "#EFIRA#B#",
-      "#L###S#O#",
-      "COVENT#T#",
-      "#N###L###",
-      "CARLSEN##"
+      "##J######",
+      "D#I###A##",
+      "R#O#BALI#",
+      "I#S#U#A##",
+      "VETERAN##",
+      "E#A#N####",
+      "R#REHAYEM",
+      "####A####",
+      "####MUDDE"
     ],
     "words": [
       {
-        "answer": "BADENOCH",
-        "clue": "UK opposition figure mum on US Caribbean assault",
-        "topic": "current_affairs",
-        "article": 16,
-        "style": "headline_direct",
-        "id": "1A",
-        "direction": "across",
-        "row": 1,
-        "col": 2
-      },
-      {
-        "answer": "BARCELONA",
-        "clue": "Catalan side where an English forward spent a temporary spell",
+        "answer": "JIOSTAR",
+        "clue": "Merged company holding all Indian cricket media rights after a 2024 merger.",
         "topic": "sports",
-        "article": 1,
-        "style": "article_hint",
+        "article": 6,
+        "style": "article_direct",
         "id": "1D",
         "direction": "down",
         "row": 1,
-        "col": 2
+        "col": 3
       },
       {
-        "answer": "NEWCASTLE",
-        "clue": "Northern racing venue where a teenage jockey shattered a long-standing record",
-        "topic": "sports",
-        "article": 2,
+        "answer": "DRIVER",
+        "clue": "Minnie leads an utterly mesmerising heist thriller that will leave you agog.",
+        "topic": "entertainment",
+        "article": 14,
         "style": "headline_hint",
         "id": "2D",
         "direction": "down",
-        "row": 1,
-        "col": 6
-      },
-      {
-        "answer": "KRAFTWERK",
-        "clue": "German synthesizer pioneers linked to a 1975 Scottish gig memory",
-        "topic": "entertainment",
-        "article": 12,
-        "style": "article_hint",
-        "id": "3A",
-        "direction": "across",
-        "row": 3,
+        "row": 2,
         "col": 1
       },
       {
-        "answer": "ROBOT",
-        "clue": "Automated performer that struck a theme park youngster in viral AI imagery",
-        "topic": "current_affairs",
-        "article": 22,
+        "answer": "ALAN",
+        "clue": "Cumming shares a glamorous double act on stage with Ewan McGregor.",
+        "topic": "entertainment",
+        "article": 12,
         "style": "headline_hint",
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 7
+      },
+      {
+        "answer": "BALI",
+        "clue": "Indonesian island where media rights agencies presented forecasts to national cricket boards.",
+        "topic": "sports",
+        "article": 6,
+        "style": "article_hint",
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 5
+      },
+      {
+        "answer": "BURNHAM",
+        "clue": "Prime minister promising to tackle the cost of living",
+        "topic": "current_affairs",
+        "article": 16,
+        "style": "headline_direct",
         "id": "4D",
         "direction": "down",
         "row": 3,
-        "col": 8
+        "col": 5
       },
       {
-        "answer": "EFIRA",
-        "clue": "French-Belgian film star discusses intimate sequences and language learning",
+        "answer": "VETERAN",
+        "clue": "Recipient of furious letters venting about being ripped off by a legendary director.",
         "topic": "entertainment",
         "article": 8,
-        "style": "headline_direct",
+        "style": "article_hint",
         "id": "5A",
         "direction": "across",
         "row": 5,
-        "col": 2
+        "col": 1
       },
       {
-        "answer": "COVENT",
-        "clue": "Central London area hosting an immersive Highland castle attraction",
-        "topic": "entertainment",
-        "article": 10,
+        "answer": "REHAYEM",
+        "clue": "Pepper Money CEO who stated his firm had no known relationship with individuals targeted in credit checks",
+        "topic": "current_affairs",
+        "article": 21,
         "style": "article_direct",
         "id": "6A",
         "direction": "across",
         "row": 7,
-        "col": 1
+        "col": 3
       },
       {
-        "answer": "CARLSEN",
-        "clue": "Top-ranked chess grandmaster who claimed victory in a Turkish blitz tournament",
-        "topic": "sports",
-        "article": 4,
-        "style": "article_direct",
+        "answer": "MUDDE",
+        "clue": "Political figure whose vain attempt to find hope in a dark world drew criticism",
+        "topic": "current_affairs",
+        "article": 22,
+        "style": "article_hint",
         "id": "7A",
         "direction": "across",
         "row": 9,
-        "col": 1
+        "col": 5
       }
     ]
   },
@@ -109,190 +109,190 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "BADENOCH",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "headline"
-        },
-        {
           "word": "1D",
-          "guess": "BARCELONA",
+          "guess": "JIOSTAR",
           "correct": true,
           "confidence": 100.0,
           "why": "article"
         },
         {
           "word": "2D",
-          "guess": "NEWCASTLE",
+          "guess": "MINNIE",
+          "correct": false,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "3D",
+          "guess": "ALAN",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "4A",
+          "guess": "BALI",
           "correct": true,
           "confidence": 100.0,
           "why": "article"
         },
         {
           "word": "4D",
-          "guess": "ROBOT",
+          "guess": "BURNHAM",
           "correct": true,
-          "confidence": 80.0,
+          "confidence": 100.0,
           "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "MAYER",
+          "correct": false,
+          "confidence": 40.0,
+          "why": "general"
         },
         {
           "word": "5A",
-          "guess": "EFIRA",
-          "correct": true,
-          "confidence": 95.0,
-          "why": "headline"
-        },
-        {
-          "word": "3A",
           "guess": "",
           "correct": false,
           "confidence": 0,
-          "why": ""
+          "why": "general"
         },
         {
           "word": "6A",
           "guess": "",
           "correct": false,
           "confidence": 0,
-          "why": ""
-        },
-        {
-          "word": "7A",
-          "guess": "",
-          "correct": false,
-          "confidence": 0,
-          "why": "article"
+          "why": "general"
         }
       ],
       "gave_up": true,
-      "words_solved": 5
+      "words_solved": 4
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "NEWCASTLE",
-          "correct": true,
+          "word": "5A",
+          "guess": "HASFORD",
+          "correct": false,
           "confidence": 100.0,
-          "why": "headline"
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "ALAN",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
         },
         {
           "word": "4D",
-          "guess": "ROBOT",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "headline"
+          "guess": "STARMER",
+          "correct": false,
+          "confidence": 80.0,
+          "why": "general"
         },
         {
-          "word": "5A",
-          "guess": "EFIRA",
-          "correct": true,
-          "confidence": 100.0,
+          "word": "7A",
+          "guess": "TRUMP",
+          "correct": false,
+          "confidence": 70.0,
           "why": "article"
         },
         {
-          "word": "1A",
-          "guess": "BADENOCH",
+          "word": "2D",
+          "guess": "DRIVER",
           "correct": true,
-          "confidence": 90.0,
-          "why": "headline"
-        },
-        {
-          "word": "3A",
-          "guess": "KRAFTWERK",
-          "correct": true,
-          "confidence": 90.0,
+          "confidence": 95.0,
           "why": "article"
         },
         {
-          "word": "6A",
-          "guess": "COVENT",
+          "word": "4A",
+          "guess": "BALI",
           "correct": true,
-          "confidence": 90.0,
-          "why": "article"
+          "confidence": 70.0,
+          "why": "general"
         },
         {
           "word": "1D",
           "guess": "",
           "correct": false,
           "confidence": 0,
-          "why": ""
+          "why": "headline"
         },
         {
-          "word": "7A",
-          "guess": "",
+          "word": "6A",
+          "guess": "UNKNOWN",
           "correct": false,
-          "confidence": 0,
+          "confidence": 0.0,
           "why": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 3
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "BADENOCH",
-          "correct": true,
-          "confidence": 95.0,
-          "why": "article"
-        },
-        {
           "word": "2D",
-          "guess": "NEWCASTLE",
+          "guess": "DRIVER",
           "correct": true,
           "confidence": 95.0,
           "why": "headline"
         },
         {
           "word": "4D",
-          "guess": "ROBOT",
+          "guess": "BURNHAM",
           "correct": true,
           "confidence": 95.0,
           "why": "article"
         },
         {
-          "word": "5A",
-          "guess": "EFIRA",
+          "word": "6A",
+          "guess": "REHAYEM",
           "correct": true,
           "confidence": 95.0,
-          "why": "headline"
+          "why": "article"
         },
         {
           "word": "7A",
-          "guess": "CARLSEN",
+          "guess": "MUDDE",
           "correct": true,
-          "confidence": 60.0,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "3D",
+          "guess": "ALAN",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "4A",
+          "guess": "BALI",
+          "correct": true,
+          "confidence": 20.0,
           "why": "general"
+        },
+        {
+          "word": "5A",
+          "guess": "VETERAN",
+          "correct": true,
+          "confidence": 40.0,
+          "why": "letters"
         },
         {
           "word": "1D",
-          "guess": "BARCELONA",
-          "correct": true,
-          "confidence": 50.0,
-          "why": "general"
-        },
-        {
-          "word": "3A",
           "guess": "",
           "correct": false,
           "confidence": 0,
-          "why": ""
-        },
-        {
-          "word": "6A",
-          "guess": "",
-          "correct": false,
-          "confidence": 0,
-          "why": ""
+          "why": "letters"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     }
   ],
   "info": {
@@ -307,22 +307,20 @@
       "sports/headline_direct": 1
     },
     "recipe_used": {
+      "current_affairs/article_direct": 1,
+      "current_affairs/article_hint": 1,
       "current_affairs/headline_direct": 1,
-      "current_affairs/headline_hint": 1,
-      "entertainment/article_direct": 1,
       "entertainment/article_hint": 1,
-      "entertainment/headline_direct": 1,
+      "entertainment/headline_hint": 2,
       "sports/article_direct": 1,
-      "sports/article_hint": 1,
-      "sports/headline_hint": 1
+      "sports/article_hint": 1
     },
-    "candidates": 43,
+    "candidates": 41,
     "rejected_by_code": {
-      "clue copies the headline": 4,
-      "bad answer or style": 5,
-      "not in its article": 3
+      "bad answer or style": 6,
+      "clue copies the headline": 5
     },
-    "clues_edited": 8,
+    "clues_edited": 0,
     "expected_hit_chance": 0.33
   }
 }

@@ -1,128 +1,128 @@
 {
   "puzzle_id": "round-4",
-  "news_date": "2026-12-27",
+  "news_date": "2026-12-28",
   "grid": [
-    "######TUC",
-    "DEVON###R",
-    "##O###D#O",
-    "##D###R#S",
-    "#BALLHAUS",
-    "##F###Y##",
-    "#KOLKATA#",
-    "##N###O##",
-    "#YETSENGA"
+    "#CROSBY##",
+    "#U###A###",
+    "#B#KIKI##",
+    "#A###E#C#",
+    "###DURHAM",
+    "#######R#",
+    "##FEFFER#",
+    "#######I#",
+    "###ANIME#"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 7,
-      "answer": "TUC",
-      "clue": "Union pointing out that increased prosperity fails to improve household finances.",
+      "col": 2,
+      "answer": "CROSBY",
+      "clue": "Singer celebrating a US No 1 album after a record 69-year gap",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+        "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "CUBA",
+      "clue": "Island nation targeted by a US strike on a military facility",
       "topic": "current_affairs",
       "source": {
-        "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
-        "url": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
-        "published_date": "2026-12-27"
+        "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+        "published_date": "2026-12-28"
       }
     },
     {
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 9,
-      "answer": "CROSS",
-      "clue": "2018 world champion waiting in the wings for a monumental showdown with darts' newest teenage sensation",
+      "col": 6,
+      "answer": "BAKER",
+      "clue": "Bowler whose clothes were filthy from repeated tumbles on the turf",
       "topic": "sports",
       "source": {
-        "title": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
-        "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
-        "published_date": "2026-12-27"
+        "title": " Bedingham’s brilliant 182 leaves England facing record run chase to beat South Africa ",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
+        "published_date": "2026-12-28"
       }
     },
     {
       "id": "3A",
       "direction": "across",
-      "row": 2,
-      "col": 1,
-      "answer": "DEVON",
-      "clue": "South-West English county where beating Saracens brings extra holiday joy",
-      "topic": "sports",
+      "row": 3,
+      "col": 4,
+      "answer": "KIKI",
+      "clue": "Young witch delivering packages in a Ghibli movie",
+      "topic": "entertainment",
       "source": {
-        "title": "Slade delivers another Christmas hit for Exeter with tense win against Saracens",
-        "url": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
-        "published_date": "2026-12-27"
+        "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+        "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+        "published_date": "2026-12-28"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 2,
-      "col": 3,
-      "answer": "VODAFONE",
-      "clue": "Major mobile network operator hit by a security breach impacting user files.",
-      "topic": "current_affairs",
+      "row": 4,
+      "col": 8,
+      "answer": "CARRIE",
+      "clue": "Mike Flanagan's modern reboot featuring a telekinetic teen",
+      "topic": "entertainment",
       "source": {
-        "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
-        "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
-        "published_date": "2026-12-27"
+        "title": "‘I carry with me an immortal erection!’ The best TV you never watched in 2026",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026",
+        "published_date": "2026-12-28"
       }
     },
     {
-      "id": "5D",
-      "direction": "down",
-      "row": 3,
-      "col": 7,
-      "answer": "DRAYTON",
-      "clue": "Rising PDC star who was once close to swapping the oche for a career playing golf in America",
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "DURHAM",
+      "clue": "County side where a century-scoring Test batsman spent six summers",
       "topic": "sports",
       "source": {
-        "title": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
-        "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
-        "published_date": "2026-12-27"
+        "title": " Bedingham’s brilliant 182 leaves England facing record run chase to beat South Africa ",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
+        "published_date": "2026-12-28"
       }
     },
     {
       "id": "6A",
       "direction": "across",
-      "row": 5,
-      "col": 2,
-      "answer": "BALLHAUS",
-      "clue": "Cinematographer who worked on The Devil Wears Prada and its sequel",
-      "topic": "entertainment",
+      "row": 7,
+      "col": 3,
+      "answer": "FEFFER",
+      "clue": "Bayer UK chief executive who welcomed the tax rule change for cancer medicines",
+      "topic": "current_affairs",
       "source": {
-        "title": "‘Drained of all colour and magic’: why do modern films and TV shows look so washed out?",
-        "url": "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out",
-        "published_date": "2026-12-27"
+        "title": "Bayer to resume scheme giving UK patients early access to cancer drugs ",
+        "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+        "published_date": "2026-12-28"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 7,
-      "col": 2,
-      "answer": "KOLKATA",
-      "clue": "West Bengal capital where a screening was disrupted by Hindu nationalists",
+      "row": 9,
+      "col": 4,
+      "answer": "ANIME",
+      "clue": "Japanese entertainment surging in popularity among British teenagers",
       "topic": "entertainment",
       "source": {
-        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
-        "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
-        "published_date": "2026-12-27"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
-      "row": 9,
-      "col": 2,
-      "answer": "YETSENGA",
-      "clue": "ANZ chief economist who warned about the risk of cascading AI-powered cyber-attacks.",
-      "topic": "current_affairs",
-      "source": {
-        "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
-        "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
-        "published_date": "2026-12-27"
+        "title": "Popularity of Japanese anime and manga surges among British teenagers",
+        "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+        "published_date": "2026-12-28"
       }
     }
   ],
@@ -131,118 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
+          "word": "1A",
+          "guess": "CROSBY"
+        },
+        {
+          "word": "1D",
+          "guess": "CUBA"
+        },
+        {
           "word": "2D",
-          "guess": "CROSS"
+          "guess": "BAKER"
         },
         {
           "word": "3A",
-          "guess": "DEVON"
+          "guess": "KIKI"
         },
         {
-          "word": "4D",
-          "guess": "VODAFONE"
-        },
-        {
-          "word": "5D",
-          "guess": "DRAYTON"
-        },
-        {
-          "word": "1A",
-          "guess": "TUC"
+          "word": "5A",
+          "guess": "DURHAM"
         },
         {
           "word": "7A",
-          "guess": "KOLKATA"
+          "guess": "ANIME"
+        },
+        {
+          "word": "4D",
+          "guess": "CARRIE"
         },
         {
           "word": "6A",
           "guess": ""
-        },
-        {
-          "word": "8A",
-          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
+          "word": "1A",
+          "guess": "CROSBY"
+        },
+        {
           "word": "3A",
-          "guess": "DEVON"
+          "guess": "KIKI"
         },
         {
           "word": "4D",
-          "guess": "VODAFONE"
-        },
-        {
-          "word": "6A",
-          "guess": "BALLHAUS"
+          "guess": "CARRIE"
         },
         {
           "word": "7A",
-          "guess": "KOLKATA"
+          "guess": "ANIME"
         },
         {
-          "word": "1A",
-          "guess": "CGU"
+          "word": "1D",
+          "guess": "CUBA"
         },
         {
           "word": "2D",
-          "guess": "CROSS"
+          "guess": "BAKER"
         },
         {
-          "word": "5D",
-          "guess": ""
+          "word": "5A",
+          "guess": "DURHAM"
         },
         {
-          "word": "8A",
+          "word": "6A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
           "word": "1A",
-          "guess": "TUC"
+          "guess": "CROSBY"
+        },
+        {
+          "word": "1D",
+          "guess": "CUBA"
         },
         {
           "word": "3A",
-          "guess": "DEVON"
-        },
-        {
-          "word": "4D",
-          "guess": "VODAFONE"
-        },
-        {
-          "word": "8A",
-          "guess": "YETSENGA"
-        },
-        {
-          "word": "7A",
-          "guess": "KOLKATA"
+          "guess": "KIKI"
         },
         {
           "word": "6A",
-          "guess": "BALLHAUS"
+          "guess": "FEFFER"
+        },
+        {
+          "word": "7A",
+          "guess": "ANIME"
+        },
+        {
+          "word": "4D",
+          "guess": "CARRIE"
         },
         {
           "word": "2D",
-          "guess": "CROSS"
+          "guess": "BAKER"
         },
         {
-          "word": "5D",
-          "guess": ""
+          "word": "5A",
+          "guess": "DURHAM"
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 8
     }
   ]
 }

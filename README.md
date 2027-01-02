@@ -7,9 +7,9 @@ Play the final puzzles: https://kbsanchai.github.io/news-crossword-game/ (the ga
 
 Watch a replay of a saved run, with the three AI fans playing side by side: https://kbsanchai.github.io/news-crossword-engine/
 
-**Status, 1 January 2027:** the puzzles, log and comparison here come from a practice run with an older version of this code, before leaks
-and unfair clues were counted and before the editor checked facts against whole articles. The final run is on 2 January 2027 and will
-replace them.
+**Status:** these are the final results, from the run on 2 January 2027. The final puzzles are for 30 and 31 December 2026 and 1 January 2027.
+On 7 test days, the trained and untrained creators each put 8 of 21 scores in the target, so learning made no clear difference
+(`comparison.md`). Earlier practice runs are kept in `practice/`.
 
 ## Run it
 

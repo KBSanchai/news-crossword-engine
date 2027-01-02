@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "extra-2-trained",
+  "news_date": "2026-12-22",
+  "grid": [
+    "B#FOYLES#",
+    "O#O###L#N",
+    "MILES#L#A",
+    "P#E###I#R",
+    "A#Y##WOOD",
+    "S#####T#O",
+    "T#####T#Z",
+    "O#######Z",
+    "R#VERRUCA"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "BOMPASTOR",
+      "clue": "Manager whose league leaders will welcome back a star striker after the winter break",
+      "topic": "sports",
+      "source": {
+        "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+        "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "FOYLES",
+      "clue": "Famous Charing Cross Road bookstore where Ray's Jazz Shop found a corner.",
+      "topic": "entertainment",
+      "source": {
+        "title": "My Christmas ritual at this little London jazz shop has brought so much to my life",
+        "url": "https://www.theguardian.com/music/2026/dec/22/my-christmas-ritual-at-this-little-london-jazz-shop-has-brought-so-much-to-my-life",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "FOLEY",
+      "clue": "Soundscape featuring flapping umbrellas that simulate flying swallows.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Private Jones review: star sniper sets his sights on Nurse Gwenolyn in a stirring trench warfare musical",
+        "url": "https://www.theguardian.com/stage/2026/dec/22/private-jones-star-sniper-nurse-gwenolyn-bsl",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "ELLIOTT",
+      "clue": "New York hedge fund involved in negotiations as a creditor for Thames Water",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+        "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "NARDOZZA",
+      "clue": "Microsoft senior finance manager who uses Copilot to sift through Excel data",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "MILES",
+      "clue": "Running data analysis explores distance covered in the Premier League",
+      "topic": "sports",
+      "source": {
+        "title": "Miles better? The running data that could help Premier League teams go the distance",
+        "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "WOOD",
+      "clue": "Michael, a 21-year-old software engineer, talks about coding with AI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "VERRUCA",
+      "clue": "One of the lewd ugly sisters played by Dawn French or Jennifer Saunders.",
+      "topic": "entertainment",
+      "source": {
+        "title": "French and Saunders, reunited after 17 years, playing Cinderella’s ultra-lewd ugly sisters? Oh yes it is!",
+        "url": "https://www.theguardian.com/stage/2026/dec/22/cinderella-london-palladium-review-french-and-saunders",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BOMPASTOR"
+        },
+        {
+          "word": "5A",
+          "guess": "MILES"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "FOYLES"
+        },
+        {
+          "word": "2D",
+          "guess": "FOLEY"
+        },
+        {
+          "word": "5A",
+          "guess": "MILES"
+        },
+        {
+          "word": "7A",
+          "guess": "VERRUCA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "ELLIOTT"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "NARDOZZA"
+        },
+        {
+          "word": "6A",
+          "guess": "WOOD"
+        },
+        {
+          "word": "3D",
+          "guess": "ELLIOTT"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

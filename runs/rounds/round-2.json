@@ -1,114 +1,114 @@
 {
   "puzzle_id": "round-2",
-  "news_date": "2026-12-25",
+  "news_date": "2026-12-26",
   "grid": [
-    "G#L#LORDS",
-    "E#I#A#O#A",
-    "O#V#U#N#V",
-    "R#E#S#A#I",
-    "GERMANY#L",
-    "E#P#N###L",
-    "##O#N###S",
-    "##OPENAI#",
-    "##L######"
+    "###H##D##",
+    "OAKESHOTT",
+    "A##N##K##",
+    "T#ODUDU#D",
+    "E##E####A",
+    "S##R#R##V",
+    "###S#O##I",
+    "##COLOGNE",
+    "###N#T##S"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 1,
-      "answer": "GEORGE",
-      "clue": "Wham star remembered on his death's tenth anniversary",
-      "topic": "entertainment",
+      "col": 4,
+      "answer": "HENDERSON",
+      "clue": "Winning trainer compared his victorious youngster to a puppy",
+      "topic": "sports",
       "source": {
-        "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
-        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
-        "published_date": "2026-12-25"
+        "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
+        "published_date": "2026-12-26"
       }
     },
     {
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 3,
-      "answer": "LIVERPOOL",
-      "clue": "Hometown of the correspondent wishing to abolish the upper chamber",
-      "topic": "current_affairs",
+      "col": 7,
+      "answer": "DOKU",
+      "clue": "Manchester City winner secured at Newcastle following howler",
+      "topic": "sports",
       "source": {
-        "title": "Replacing the House of Lords has to be done the right way | Letters",
-        "url": "https://www.theguardian.com/politics/2026/dec/25/replacing-the-house-of-lords-has-to-be-done-the-right-way",
-        "published_date": "2026-12-25"
+        "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+        "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+        "published_date": "2026-12-26"
       }
     },
     {
       "id": "3A",
       "direction": "across",
-      "row": 1,
-      "col": 5,
-      "answer": "LORDS",
-      "clue": "Chamber targeted for replacement in the opinion piece",
+      "row": 2,
+      "col": 1,
+      "answer": "OAKESHOTT",
+      "clue": "Her marriage to Dicky was compared to a Mills & Boon story.",
       "topic": "current_affairs",
       "source": {
-        "title": "Replacing the House of Lords has to be done the right way | Letters",
-        "url": "https://www.theguardian.com/politics/2026/dec/25/replacing-the-house-of-lords-has-to-be-done-the-right-way",
-        "published_date": "2026-12-25"
+        "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace",
+        "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+        "published_date": "2026-12-26"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 1,
-      "col": 5,
-      "answer": "LAUSANNE",
-      "clue": "Swiss team sharing relegation worries with Old Trafford backers",
-      "topic": "sports",
+      "row": 2,
+      "col": 1,
+      "answer": "OATES",
+      "clue": "John co-wrote the hit song Electric Blue.",
+      "topic": "entertainment",
       "source": {
-        "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-        "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-        "published_date": "2026-12-25"
+        "title": "Iva Davies from Icehouse: ‘It was extraordinary after 30-odd years to meet Robert from Poland!’",
+        "url": "https://www.theguardian.com/culture/2026/dec/27/iva-davies-from-icehouse-meets-fan-robert-from-poland",
+        "published_date": "2026-12-26"
       }
     },
     {
-      "id": "4D",
-      "direction": "down",
-      "row": 1,
-      "col": 7,
-      "answer": "RONAY",
-      "clue": "Columnist pondering sport's vital role during a scary period",
-      "topic": "sports",
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "ODUDU",
+      "clue": "AJ opens up about her jungle nightmare and psychological warfare.",
+      "topic": "entertainment",
       "source": {
-        "title": "The real vs the phoney: in a frightening year, sport mattered more than ever | Barney Ronay",
-        "url": "https://www.theguardian.com/sport/2026/dec/25/frightening-year-sport-mattered-more-than-ever",
-        "published_date": "2026-12-25"
+        "title": "‘It was psychological warfare’: AJ Odudu on her I’m a Celebrity jungle nightmare",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/aj-odudu-on-her-im-a-celebrity-jungle-nightmare-mariella-frostrup",
+        "published_date": "2026-12-26"
       }
     },
     {
       "id": "5D",
       "direction": "down",
-      "row": 1,
+      "row": 4,
       "col": 9,
-      "answer": "SAVILLS",
-      "clue": "Property firm predicting a decrease in housing values",
-      "topic": "current_affairs",
+      "answer": "DAVIES",
+      "clue": "Iva discusses Electric Blue and meeting Robert from Poland.",
+      "topic": "entertainment",
       "source": {
-        "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
-        "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
-        "published_date": "2026-12-25"
+        "title": "Iva Davies from Icehouse: ‘It was extraordinary after 30-odd years to meet Robert from Poland!’",
+        "url": "https://www.theguardian.com/culture/2026/dec/27/iva-davies-from-icehouse-meets-fan-robert-from-poland",
+        "published_date": "2026-12-26"
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
-      "row": 5,
-      "col": 1,
-      "answer": "GERMANY",
-      "clue": "Foreign power named in the grim wireless bulletin",
-      "topic": "entertainment",
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "ROOT",
+      "clue": "England captain sent for a scan after boundary mishap",
+      "topic": "sports",
       "source": {
-        "title": "Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout ",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/call-the-midwife-sisters-in-arms-review-bbc",
-        "published_date": "2026-12-25"
+        "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+        "published_date": "2026-12-26"
       }
     },
     {
@@ -116,13 +116,13 @@
       "direction": "across",
       "row": 8,
       "col": 3,
-      "answer": "OPENAI",
-      "clue": "Firm behind the erratic system that surprised its makers",
+      "answer": "COLOGNE",
+      "clue": "Ford is ending a century of car manufacturing in this German city.",
       "topic": "current_affairs",
       "source": {
-        "title": "OpenAI’s rogue model must do better, just like me | Brief letters",
-        "url": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
-        "published_date": "2026-12-25"
+        "title": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+        "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+        "published_date": "2026-12-26"
       }
     }
   ],
@@ -131,114 +131,114 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "LAUSANNE"
+          "word": "2D",
+          "guess": "DOKU"
         },
         {
-          "word": "3A",
-          "guess": "LORDS"
+          "word": "4A",
+          "guess": "ODUDU"
         },
         {
-          "word": "4D",
-          "guess": "RONAY"
+          "word": "6D",
+          "guess": "ROOT"
         },
         {
           "word": "7A",
-          "guess": "OPENAI"
-        },
-        {
-          "word": "5D",
-          "guess": "SAVILLS"
+          "guess": "COLOGNE"
         },
         {
           "word": "1D",
-          "guess": "GEORGE"
+          "guess": "HENDERSON"
         },
         {
-          "word": "6A",
-          "guess": "GERMANY"
+          "word": "5D",
+          "guess": "DAVIES"
         },
         {
-          "word": "2D",
+          "word": "3D",
+          "guess": "ICEMA"
+        },
+        {
+          "word": "3A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "LORDS"
+          "word": "2D",
+          "guess": "DOKU"
         },
         {
-          "word": "3D",
-          "guess": "LAUSANNE"
+          "word": "4A",
+          "guess": "ODUDU"
         },
         {
-          "word": "6A",
-          "guess": "GERMANY"
+          "word": "6D",
+          "guess": "ROOT"
         },
         {
           "word": "7A",
-          "guess": "OPENAI"
-        },
-        {
-          "word": "1D",
-          "guess": "GEORGE"
-        },
-        {
-          "word": "4D",
-          "guess": "RONAY"
+          "guess": "COLOGNE"
         },
         {
           "word": "5D",
-          "guess": "SAVILLS"
+          "guess": "DAVIES"
         },
         {
-          "word": "2D",
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
+          "word": "2D",
+          "guess": "DOKU"
+        },
+        {
           "word": "3A",
-          "guess": "LORDS"
+          "guess": "OAKESHOTT"
         },
         {
-          "word": "3D",
-          "guess": "LAUSANNE"
+          "word": "4A",
+          "guess": "ODUDU"
         },
         {
-          "word": "4D",
-          "guess": "RONAY"
-        },
-        {
-          "word": "5D",
-          "guess": "SAVILLS"
+          "word": "6D",
+          "guess": "ROOT"
         },
         {
           "word": "7A",
-          "guess": "OPENAI"
+          "guess": "COLOGNE"
+        },
+        {
+          "word": "5D",
+          "guess": "DAVIES"
+        },
+        {
+          "word": "3D",
+          "guess": "OWENS"
         },
         {
           "word": "1D",
-          "guess": "GEORGE"
-        },
-        {
-          "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "6A",
-          "guess": "GERMANY"
+          "guess": "HENDERSON"
         }
       ],
       "gave_up": false,

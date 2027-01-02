@@ -1,106 +1,106 @@
 {
   "puzzle": {
     "puzzle_id": "untrained-1",
-    "news_date": "2026-12-29",
+    "news_date": "2026-12-30",
     "grid": [
-      "##W##B###",
-      "#DOWMAN##",
-      "H#M##C###",
-      "A#BARKLEY",
-      "V#A##R###",
-      "ANTHROPIC",
-      "N####O###",
-      "A#DOOM###",
-      "#####SKIN"
+      "#BADENOCH",
+      "#A###E###",
+      "KRAFTWERK",
+      "#C###C#O#",
+      "#EFIRA#B#",
+      "#L###S#O#",
+      "COVENT#T#",
+      "#N###L###",
+      "CARLSEN##"
     ],
     "words": [
       {
-        "answer": "WOMBAT",
-        "clue": "Surgeon Colin's preserved marsupial exhibit",
-        "topic": "entertainment",
-        "article": 11,
-        "style": "article_direct",
+        "answer": "BADENOCH",
+        "clue": "Tory leader silent on US military action in the Caribbean",
+        "topic": "current_affairs",
+        "article": 16,
+        "style": "headline_direct",
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 2
+      },
+      {
+        "answer": "BARCELONA",
+        "clue": "Spanish club where a certain United forward spent time on loan.",
+        "topic": "sports",
+        "article": 1,
+        "style": "article_hint",
         "id": "1D",
         "direction": "down",
         "row": 1,
-        "col": 3
+        "col": 2
       },
       {
-        "answer": "BACKROOMS",
-        "clue": "Liminal-spaces horror project by Kane Parsons",
-        "topic": "entertainment",
-        "article": 8,
-        "style": "article_direct",
+        "answer": "NEWCASTLE",
+        "clue": "Northern track where a young jockey smashed a long-standing riding record.",
+        "topic": "sports",
+        "article": 2,
+        "style": "headline_hint",
         "id": "2D",
         "direction": "down",
         "row": 1,
         "col": 6
       },
       {
-        "answer": "DOWMAN",
-        "clue": "Arsenal's rising youngster nearing seventeen",
-        "topic": "sports",
-        "article": 1,
-        "style": "headline_direct",
+        "answer": "KRAFTWERK",
+        "clue": "Pioneering German electronic band that inspired a Glasgow tour memory.",
+        "topic": "entertainment",
+        "article": 12,
+        "style": "article_hint",
         "id": "3A",
         "direction": "across",
-        "row": 2,
-        "col": 2
-      },
-      {
-        "answer": "HAVANA",
-        "clue": "Capital targeted by recent American missile attacks",
-        "topic": "current_affairs",
-        "article": 19,
-        "style": "article_direct",
-        "id": "4D",
-        "direction": "down",
         "row": 3,
         "col": 1
       },
       {
-        "answer": "BARKLEY",
-        "clue": "Analyst who dubbed Davis 'Street Clothes'",
-        "topic": "sports",
-        "article": 0,
-        "style": "article_hint",
-        "id": "5A",
-        "direction": "across",
-        "row": 4,
-        "col": 3
+        "answer": "ROBOT",
+        "clue": "Mechanical dancer that assaulted an amusement park youngster",
+        "topic": "current_affairs",
+        "article": 22,
+        "style": "headline_hint",
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 8
       },
       {
-        "answer": "ANTHROPIC",
-        "clue": "Firm that disabled its Umber Finch scanning tool",
-        "topic": "current_affairs",
-        "article": 21,
+        "answer": "EFIRA",
+        "clue": "French cinema star Virginie chats about sex scenes and Japanese.",
+        "topic": "entertainment",
+        "article": 8,
         "style": "headline_direct",
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 2
+      },
+      {
+        "answer": "COVENT",
+        "clue": "London district hosting a live experience of a moody Highlands castle.",
+        "topic": "entertainment",
+        "article": 10,
+        "style": "article_direct",
         "id": "6A",
         "direction": "across",
-        "row": 6,
+        "row": 7,
         "col": 1
       },
       {
-        "answer": "DOOM",
-        "clue": "2005 movie starring Dwayne Johnson based on a franchise",
-        "topic": "entertainment",
-        "article": 8,
+        "answer": "CARLSEN",
+        "clue": "World No 1 who triumphed in the open blitz competition in Turkey.",
+        "topic": "sports",
+        "article": 4,
         "style": "article_direct",
         "id": "7A",
         "direction": "across",
-        "row": 8,
-        "col": 3
-      },
-      {
-        "answer": "SKIN",
-        "clue": "Unique binding material used on a 1599 religious tome",
-        "topic": "entertainment",
-        "article": 11,
-        "style": "headline_hint",
-        "id": "8A",
-        "direction": "across",
         "row": 9,
-        "col": 6
+        "col": 1
       }
     ]
   },
@@ -109,190 +109,183 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "DOWMAN",
+          "word": "1A",
+          "guess": "BADENOCH",
           "correct": true,
-          "confidence": 100.0,
-          "why": "article"
-        },
-        {
-          "word": "5A",
-          "guess": "BARKLEY",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "article"
-        },
-        {
-          "word": "6A",
-          "guess": "ANTHROPIC",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "headline"
-        },
-        {
-          "word": "8A",
-          "guess": "SKIN",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "headline"
-        },
-        {
-          "word": "4D",
-          "guess": "HAVANA",
-          "correct": true,
-          "confidence": 85.0,
+          "confidence": 95.0,
           "why": "headline"
         },
         {
           "word": "1D",
-          "guess": "WOMBAT",
+          "guess": "BARCELONA",
           "correct": true,
-          "confidence": 80.0,
-          "why": "headline"
+          "confidence": 95.0,
+          "why": "article"
         },
         {
           "word": "2D",
-          "guess": "BACKROOMS",
+          "guess": "NEWCASTLE",
           "correct": true,
-          "confidence": 80.0,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "5A",
+          "guess": "EFIRA",
+          "correct": true,
+          "confidence": 95.0,
           "why": "headline"
         },
         {
-          "word": "7A",
-          "guess": "DOOM",
-          "correct": true,
-          "confidence": 80.0,
-          "why": "headline"
+          "word": "3A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 8
+      "gave_up": true,
+      "words_solved": 4
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "WOMBAT",
+          "word": "1A",
+          "guess": "BADENOCH",
           "correct": true,
-          "confidence": 100.0,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "5A",
+          "guess": "EFIRA",
+          "correct": true,
+          "confidence": 95.0,
           "why": "article"
         },
         {
           "word": "2D",
-          "guess": "BACKROOMS",
+          "guess": "NEWCASTLE",
           "correct": true,
-          "confidence": 100.0,
-          "why": "article"
+          "confidence": 90.0,
+          "why": "headline"
         },
         {
-          "word": "3A",
-          "guess": "DOWMAN",
+          "word": "4D",
+          "guess": "ROBOT",
           "correct": true,
-          "confidence": 100.0,
+          "confidence": 90.0,
           "why": "headline"
         },
         {
           "word": "6A",
-          "guess": "ANTHROPIC",
+          "guess": "COVENT",
           "correct": true,
-          "confidence": 100.0,
-          "why": "headline"
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "3A",
+          "guess": "KRAFTWERK",
+          "correct": true,
+          "confidence": 85.0,
+          "why": "article"
+        },
+        {
+          "word": "1D",
+          "guess": "BARCELONA",
+          "correct": true,
+          "confidence": 50.0,
+          "why": "letters"
         },
         {
           "word": "7A",
-          "guess": "DOOM",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "article"
-        },
-        {
-          "word": "8A",
-          "guess": "SKIN",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "article"
-        },
-        {
-          "word": "4D",
-          "guess": "HAVANA",
-          "correct": true,
-          "confidence": 80.0,
-          "why": "general"
-        },
-        {
-          "word": "5A",
-          "guess": "BARKLEY",
-          "correct": true,
-          "confidence": 75.0,
-          "why": "general"
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "DOWMAN",
+          "word": "1A",
+          "guess": "BADENOCH",
           "correct": true,
-          "confidence": 100.0,
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "2D",
+          "guess": "NEWCASTLE",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "headline"
+        },
+        {
+          "word": "5A",
+          "guess": "EFIRA",
+          "correct": true,
+          "confidence": 90.0,
           "why": "headline"
         },
         {
           "word": "4D",
-          "guess": "HAVANA",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "article"
-        },
-        {
-          "word": "6A",
-          "guess": "ANTHROPIC",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "article"
-        },
-        {
-          "word": "8A",
-          "guess": "SKIN",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "headline"
-        },
-        {
-          "word": "2D",
-          "guess": "BACKROOMS",
+          "guess": "ROBOT",
           "correct": true,
           "confidence": 80.0,
-          "why": "general"
+          "why": "article"
         },
         {
-          "word": "7A",
-          "guess": "DOOM",
+          "word": "3A",
+          "guess": "KRAFTWERK",
           "correct": true,
-          "confidence": 70.0,
+          "confidence": 50.0,
           "why": "general"
         },
         {
           "word": "1D",
-          "guess": "WOMBAT",
-          "correct": true,
-          "confidence": 80.0,
-          "why": "article"
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
         },
         {
-          "word": "5A",
-          "guess": "BARKLEY",
-          "correct": true,
-          "confidence": 50.0,
-          "why": "general"
+          "word": "6A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 5
     }
   ],
   "info": {
@@ -307,21 +300,22 @@
       "sports/headline_direct": 1
     },
     "recipe_used": {
-      "current_affairs/article_direct": 1,
       "current_affairs/headline_direct": 1,
-      "entertainment/article_direct": 3,
-      "entertainment/headline_hint": 1,
+      "current_affairs/headline_hint": 1,
+      "entertainment/article_direct": 1,
+      "entertainment/article_hint": 1,
+      "entertainment/headline_direct": 1,
+      "sports/article_direct": 1,
       "sports/article_hint": 1,
-      "sports/headline_direct": 1
+      "sports/headline_hint": 1
     },
-    "candidates": 56,
+    "candidates": 43,
     "rejected_by_code": {
-      "clue copies the headline": 6,
-      "bad answer or style": 6,
-      "not in its article": 4,
-      "clue gives it away": 2
+      "clue copies the headline": 4,
+      "bad answer or style": 5,
+      "not in its article": 3
     },
-    "clues_edited": 8,
+    "clues_edited": 0,
     "expected_hit_chance": 0.33
   }
 }

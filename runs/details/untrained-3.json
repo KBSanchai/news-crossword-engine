@@ -1,106 +1,106 @@
 {
   "puzzle": {
     "puzzle_id": "untrained-3",
-    "news_date": "2026-12-31",
+    "news_date": "2027-01-01",
     "grid": [
-      "##J######",
-      "D#I###A##",
-      "R#O#BALI#",
-      "I#S#U#A##",
-      "VETERAN##",
-      "E#A#N####",
-      "R#REHAYEM",
-      "####A####",
-      "####MUDDE"
+      "#HURGHADA",
+      "#A##R####",
+      "EARRINGS#",
+      "#L##F###F",
+      "JAM#F###A",
+      "#N##I###R",
+      "#DYSTONIA",
+      "####H###G",
+      "#SUNSHINE"
     ],
     "words": [
       {
-        "answer": "JIOSTAR",
-        "clue": "Corporate entity formed in a 2024 broadcasting consolidation.",
+        "answer": "HURGHADA",
+        "clue": "Egyptian destination experiencing a boom in bookings while travelers avoid other areas",
+        "topic": "current_affairs",
+        "article": 17,
+        "style": "article_hint",
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 2
+      },
+      {
+        "answer": "HAALAND",
+        "clue": "Manchester City striker topping the Premier League goalscoring leaderboard",
         "topic": "sports",
-        "article": 6,
-        "style": "article_direct",
+        "article": 5,
+        "style": "article_hint",
         "id": "1D",
         "direction": "down",
         "row": 1,
-        "col": 3
+        "col": 2
       },
       {
-        "answer": "DRIVER",
-        "clue": "Star of a gripping new crime thriller.",
-        "topic": "entertainment",
-        "article": 14,
-        "style": "headline_hint",
-        "id": "2D",
-        "direction": "down",
-        "row": 2,
-        "col": 1
-      },
-      {
-        "answer": "ALAN",
-        "clue": "Scottish actor starring alongside McGregor on the stage.",
-        "topic": "entertainment",
-        "article": 12,
-        "style": "headline_hint",
-        "id": "3D",
-        "direction": "down",
-        "row": 2,
-        "col": 7
-      },
-      {
-        "answer": "BALI",
-        "clue": "Indonesian resort island hosting sports board meetings.",
+        "answer": "GRIFFITHS",
+        "clue": "Tottenham educator who praised a young school cricketer's leave shot",
         "topic": "sports",
         "article": 6,
         "style": "article_hint",
-        "id": "4A",
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 5
+      },
+      {
+        "answer": "EARRINGS",
+        "clue": "Extraordinarily oversized accessories worn by Gemma during romantic scenes",
+        "topic": "entertainment",
+        "article": 9,
+        "style": "article_hint",
+        "id": "3A",
         "direction": "across",
         "row": 3,
-        "col": 5
+        "col": 1
       },
       {
-        "answer": "BURNHAM",
-        "clue": "Leader pledging to address financial hardships in a new year message.",
+        "answer": "FARAGE",
+        "clue": "Politician's party ramping up digital advertising after receiving large donations",
         "topic": "current_affairs",
         "article": 16,
-        "style": "headline_direct",
+        "style": "headline_hint",
         "id": "4D",
         "direction": "down",
-        "row": 3,
-        "col": 5
+        "row": 4,
+        "col": 9
       },
       {
-        "answer": "VETERAN",
-        "clue": "Former military serviceman who wrote angry letters about a famous filmmaker.",
+        "answer": "JAM",
+        "clue": "Slang term for a preferred style of music used in a letter headline",
         "topic": "entertainment",
-        "article": 8,
-        "style": "article_hint",
+        "article": 12,
+        "style": "headline_hint",
         "id": "5A",
         "direction": "across",
         "row": 5,
         "col": 1
       },
       {
-        "answer": "REHAYEM",
-        "clue": "Lending company boss addressing unauthorized credit checks.",
-        "topic": "current_affairs",
-        "article": 21,
+        "answer": "DYSTONIA",
+        "clue": "Condition causing involuntary muscle spasms that developed when Birchwood was sixteen",
+        "topic": "entertainment",
+        "article": 11,
         "style": "article_direct",
         "id": "6A",
         "direction": "across",
         "row": 7,
-        "col": 3
+        "col": 2
       },
       {
-        "answer": "MUDDE",
-        "clue": "Writer criticized for seeking political optimism in grim times.",
+        "answer": "SUNSHINE",
+        "clue": "Word preceding Saturday in the title describing a busy period for trip reservations",
         "topic": "current_affairs",
-        "article": 22,
-        "style": "article_hint",
+        "article": 17,
+        "style": "headline_direct",
         "id": "7A",
         "direction": "across",
         "row": 9,
-        "col": 5
+        "col": 2
       }
     ]
   },
@@ -110,189 +110,182 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "JIOSTAR",
+          "guess": "HAALAND",
           "correct": true,
-          "confidence": 95.0,
-          "why": "article"
-        },
-        {
-          "word": "4A",
-          "guess": "BALI",
-          "correct": true,
-          "confidence": 95.0,
+          "confidence": 100.0,
           "why": "article"
         },
         {
           "word": "2D",
-          "guess": "MINNIE",
-          "correct": false,
-          "confidence": 90.0,
-          "why": "headline"
-        },
-        {
-          "word": "4D",
-          "guess": "BURNHAM",
+          "guess": "GRIFFITHS",
           "correct": true,
-          "confidence": 90.0,
-          "why": "headline"
-        },
-        {
-          "word": "3D",
-          "guess": "ALAN",
-          "correct": true,
-          "confidence": 95.0,
+          "confidence": 100.0,
           "why": "article"
         },
         {
           "word": "5A",
-          "guess": "VETERAN",
+          "guess": "JAM",
           "correct": true,
-          "confidence": 80.0,
+          "confidence": 100.0,
           "why": "headline"
         },
         {
-          "word": "6A",
+          "word": "7A",
+          "guess": "SUNSHINE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "1A",
           "guess": "",
           "correct": false,
           "confidence": 0,
           "why": ""
         },
         {
-          "word": "7A",
+          "word": "3A",
           "guess": "",
           "correct": false,
           "confidence": 0,
           "why": ""
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
         }
       ],
-      "gave_up": false,
-      "words_solved": 5
+      "gave_up": true,
+      "words_solved": 4
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "ALAN",
+          "word": "6A",
+          "guess": "DYSTONIA",
           "correct": true,
           "confidence": 95.0,
           "why": "article"
         },
         {
-          "word": "4D",
-          "guess": "BURNHAM",
+          "word": "5A",
+          "guess": "JAM",
+          "correct": true,
+          "confidence": 90.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "SUNSHINE",
           "correct": true,
           "confidence": 90.0,
           "why": "headline"
         },
         {
-          "word": "2D",
-          "guess": "MINNIE",
-          "correct": false,
+          "word": "3A",
+          "guess": "EARRINGS",
+          "correct": true,
           "confidence": 85.0,
           "why": "article"
         },
         {
-          "word": "5A",
-          "guess": "VETERAN",
-          "correct": true,
-          "confidence": 90.0,
-          "why": "article"
-        },
-        {
           "word": "1D",
-          "guess": "",
-          "correct": false,
-          "confidence": 0,
-          "why": "letters"
-        },
-        {
-          "word": "4A",
-          "guess": "BALI",
+          "guess": "HAALAND",
           "correct": true,
-          "confidence": 0.0,
+          "confidence": 100.0,
+          "why": "general"
+        },
+        {
+          "word": "1A",
+          "guess": "HURGHADA",
+          "correct": true,
+          "confidence": 50.0,
           "why": "letters"
         },
         {
-          "word": "6A",
+          "word": "2D",
           "guess": "",
           "correct": false,
           "confidence": 0,
           "why": ""
         },
         {
-          "word": "7A",
-          "guess": "MILNE",
+          "word": "4D",
+          "guess": "",
           "correct": false,
-          "confidence": 0.0,
-          "why": ""
+          "confidence": 0,
+          "why": "headline"
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
+          "word": "1A",
+          "guess": "HURGHADA",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
           "word": "4D",
-          "guess": "BURNHAM",
-          "correct": true,
-          "confidence": 90.0,
-          "why": "article"
-        },
-        {
-          "word": "6A",
-          "guess": "REHAYEM",
-          "correct": true,
-          "confidence": 90.0,
-          "why": "article"
-        },
-        {
-          "word": "7A",
-          "guess": "MUDDE",
-          "correct": true,
-          "confidence": 90.0,
-          "why": "article"
-        },
-        {
-          "word": "2D",
-          "guess": "MINNIE",
+          "guess": "REFORM",
           "correct": false,
-          "confidence": 80.0,
-          "why": "headline"
-        },
-        {
-          "word": "4A",
-          "guess": "BALI",
-          "correct": true,
-          "confidence": 40.0,
-          "why": "general"
-        },
-        {
-          "word": "3D",
-          "guess": "ALAN",
-          "correct": true,
-          "confidence": 40.0,
-          "why": "headline"
+          "confidence": 100.0,
+          "why": "article"
         },
         {
           "word": "5A",
-          "guess": "VETERAN",
+          "guess": "JAM",
           "correct": true,
-          "confidence": 40.0,
-          "why": "general"
+          "confidence": 100.0,
+          "why": "headline"
+        },
+        {
+          "word": "7A",
+          "guess": "SUNSHINE",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
         },
         {
           "word": "1D",
-          "guess": "",
+          "guess": "HAALAND",
+          "correct": true,
+          "confidence": 50.0,
+          "why": "letters"
+        },
+        {
+          "word": "2D",
+          "guess": "GREGORIUS",
           "correct": false,
-          "confidence": 0,
+          "confidence": 0.0,
+          "why": ""
+        },
+        {
+          "word": "3A",
+          "guess": "DAGGERED",
+          "correct": false,
+          "confidence": 0.0,
+          "why": ""
+        },
+        {
+          "word": "6A",
+          "guess": "DYSTONIA",
+          "correct": true,
+          "confidence": 0.0,
           "why": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 5
     }
   ],
   "info": {
@@ -307,18 +300,19 @@
       "sports/headline_direct": 1
     },
     "recipe_used": {
-      "current_affairs/article_direct": 1,
       "current_affairs/article_hint": 1,
       "current_affairs/headline_direct": 1,
+      "current_affairs/headline_hint": 1,
+      "entertainment/article_direct": 1,
       "entertainment/article_hint": 1,
-      "entertainment/headline_hint": 2,
-      "sports/article_direct": 1,
-      "sports/article_hint": 1
+      "entertainment/headline_hint": 1,
+      "sports/article_hint": 2
     },
-    "candidates": 41,
+    "candidates": 40,
     "rejected_by_code": {
-      "bad answer or style": 6,
-      "clue copies the headline": 5
+      "clue copies the headline": 4,
+      "bad answer or style": 5,
+      "not in its article": 3
     },
     "clues_edited": 8,
     "expected_hit_chance": 0.33

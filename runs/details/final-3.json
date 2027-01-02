@@ -1,106 +1,106 @@
 {
   "puzzle": {
     "puzzle_id": "final-3",
-    "news_date": "2026-12-31",
+    "news_date": "2027-01-01",
     "grid": [
-      "##GABRIEL",
-      "####E#R#O",
-      "##VILLA#N",
-      "#H##F#N#D",
-      "#A#BALI#O",
-      "#R##S#A#N",
-      "BRIXTON##",
-      "#I#######",
-      "#S#######"
+      "##C######",
+      "#CHINA#M#",
+      "##E##F#A#",
+      "HARMER#B#",
+      "###O#I#U#",
+      "###R#C#H#",
+      "HURGHADA#",
+      "###A###Y#",
+      "#PUNK####"
     ],
     "words": [
       {
-        "answer": "GABRIEL",
-        "clue": "Teenage forward who departed Old Trafford for the Spanish capital.",
-        "topic": "sports",
-        "article": 5,
-        "style": "headline_direct",
-        "id": "1A",
-        "direction": "across",
+        "answer": "CHER",
+        "clue": "Performer putting fans out of their misery with part two of her autobiography",
+        "topic": "entertainment",
+        "article": 14,
+        "style": "article_hint",
+        "id": "1D",
+        "direction": "down",
         "row": 1,
         "col": 3
       },
       {
-        "answer": "BELFAST",
-        "clue": "Northern Irish city where a music writer catches buses and finds solace in hospital wards.",
-        "topic": "entertainment",
-        "article": 9,
-        "style": "article_direct",
-        "id": "2D",
-        "direction": "down",
-        "row": 1,
-        "col": 5
+        "answer": "CHINA",
+        "clue": "A major Asian power proposed new rules to govern runaway artificial intelligence models.",
+        "topic": "current_affairs",
+        "article": 21,
+        "style": "headline_direct",
+        "id": "2A",
+        "direction": "across",
+        "row": 2,
+        "col": 2
       },
       {
-        "answer": "IRANIAN",
-        "clue": "Pegah Ahangarani directs a powerfully personal documentary about her homeland's troubled history.",
-        "topic": "entertainment",
-        "article": 13,
+        "answer": "AFRICA",
+        "clue": "Southern nation returns to happy hunting ground against England",
+        "topic": "sports",
+        "article": 4,
         "style": "headline_direct",
         "id": "3D",
         "direction": "down",
-        "row": 1,
-        "col": 7
+        "row": 2,
+        "col": 6
       },
       {
-        "answer": "LONDON",
-        "clue": "Huế City was recreated inside an abandoned gasworks in the eastern part of this British capital.",
+        "answer": "MABUHAY",
+        "clue": "San Francisco gardens where Graham watched bands play",
         "topic": "entertainment",
         "article": 8,
-        "style": "article_direct",
+        "style": "article_hint",
         "id": "4D",
         "direction": "down",
-        "row": 1,
-        "col": 9
+        "row": 2,
+        "col": 8
       },
       {
-        "answer": "VILLA",
-        "clue": "Midlands club challenging a defender's dismissal following a fixture against the Reds.",
+        "answer": "HARMER",
+        "clue": "Off-spinner who took 10 wickets when Australia visited in October",
         "topic": "sports",
-        "article": 7,
-        "style": "headline_direct",
+        "article": 4,
+        "style": "article_direct",
         "id": "5A",
         "direction": "across",
-        "row": 3,
-        "col": 3
+        "row": 4,
+        "col": 1
       },
       {
-        "answer": "HARRIS",
-        "clue": "Octogenarian Derek who successfully fought to save his Norfolk village's payphone.",
-        "topic": "current_affairs",
-        "article": 17,
+        "answer": "MORGAN",
+        "clue": "FPL player who selected and captained João Pedro before Chelsea's win over Coventry",
+        "topic": "sports",
+        "article": 3,
         "style": "article_hint",
         "id": "6D",
         "direction": "down",
         "row": 4,
-        "col": 2
-      },
-      {
-        "answer": "BALI",
-        "clue": "Indonesian resort island that hosted ICC board meetings regarding sliding broadcast values.",
-        "topic": "sports",
-        "article": 6,
-        "style": "article_direct",
-        "id": "7A",
-        "direction": "across",
-        "row": 5,
         "col": 4
       },
       {
-        "answer": "BRIXTON",
-        "clue": "South London district where an educational institution improved lunches and grades.",
+        "answer": "HURGHADA",
+        "clue": "Egyptian resort city seeing a notable surge in holiday bookings alongside Sharm el-Sheikh.",
         "topic": "current_affairs",
-        "article": 23,
-        "style": "article_direct",
-        "id": "8A",
+        "article": 17,
+        "style": "article_hint",
+        "id": "7A",
         "direction": "across",
         "row": 7,
         "col": 1
+      },
+      {
+        "answer": "PUNK",
+        "clue": "Golden anniversary of a raw musical rebellion that still echoes loudly today",
+        "topic": "entertainment",
+        "article": 8,
+        "style": "headline_direct",
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 2
       }
     ]
   },
@@ -109,116 +109,179 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "GABRIEL",
+          "word": "2A",
+          "guess": "CHINA",
           "correct": true,
-          "confidence": 100.0,
-          "why": "article"
+          "confidence": 90.0,
+          "why": "headline"
         },
         {
           "word": "5A",
-          "guess": "VILLA",
+          "guess": "HARMER",
           "correct": true,
           "confidence": 100.0,
           "why": "article"
         },
         {
-          "word": "7A",
-          "guess": "BALI",
+          "word": "1D",
+          "guess": "CHER",
           "correct": true,
-          "confidence": 100.0,
+          "confidence": 90.0,
           "why": "article"
         },
         {
           "word": "3D",
-          "guess": "IRANIAN",
+          "guess": "AFRICA",
           "correct": true,
-          "confidence": 80.0,
-          "why": "headline"
+          "confidence": 90.0,
+          "why": "article"
         },
         {
-          "word": "4D",
-          "guess": "LONDON",
+          "word": "7A",
+          "guess": "HURGHADA",
           "correct": true,
-          "confidence": 40.0,
+          "confidence": 70.0,
           "why": "general"
         },
         {
-          "word": "2D",
-          "guess": "",
-          "correct": false,
-          "confidence": 0,
-          "why": ""
+          "word": "8A",
+          "guess": "PUNK",
+          "correct": true,
+          "confidence": 70.0,
+          "why": "headline"
         },
         {
           "word": "6D",
-          "guess": "",
-          "correct": false,
-          "confidence": 0,
-          "why": ""
+          "guess": "MORGAN",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
         },
         {
-          "word": "8A",
+          "word": "4D",
           "guess": "",
           "correct": false,
           "confidence": 0,
           "why": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 5
+      "gave_up": false,
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "GABRIEL",
+          "word": "1D",
+          "guess": "CHER",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "2A",
+          "guess": "CHINA",
           "correct": true,
           "confidence": 100.0,
           "why": "headline"
         },
         {
-          "word": "2D",
-          "guess": "BELFAST",
+          "word": "4D",
+          "guess": "MABUHAY",
+          "correct": true,
+          "confidence": 100.0,
+          "why": "article"
+        },
+        {
+          "word": "8A",
+          "guess": "PUNK",
           "correct": true,
           "confidence": 100.0,
           "why": "article"
         },
         {
           "word": "3D",
-          "guess": "IRANIAN",
+          "guess": "AFRICA",
           "correct": true,
-          "confidence": 100.0,
-          "why": "article"
-        },
-        {
-          "word": "4D",
-          "guess": "LONDON",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "article"
-        },
-        {
-          "word": "5A",
-          "guess": "VILLA",
-          "correct": true,
-          "confidence": 100.0,
+          "confidence": 90.0,
           "why": "headline"
         },
         {
+          "word": "5A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
+          "word": "6D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        },
+        {
           "word": "7A",
-          "guess": "BALI",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "CHINA",
           "correct": true,
-          "confidence": 70.0,
-          "why": "general"
+          "confidence": 95.0,
+          "why": "article"
+        },
+        {
+          "word": "7A",
+          "guess": "HURGHADA",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "article"
         },
         {
           "word": "8A",
-          "guess": "BRIXTON",
+          "guess": "PUNK",
           "correct": true,
-          "confidence": 70.0,
-          "why": "general"
+          "confidence": 85.0,
+          "why": "headline"
+        },
+        {
+          "word": "3D",
+          "guess": "AFRICA",
+          "correct": true,
+          "confidence": 95.0,
+          "why": "headline"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
+        },
+        {
+          "word": "5A",
+          "guess": "",
+          "correct": false,
+          "confidence": 0,
+          "why": "headline"
         },
         {
           "word": "6D",
@@ -229,93 +292,35 @@
         }
       ],
       "gave_up": false,
-      "words_solved": 7
-    },
-    {
-      "persona": "current_affairs_fan",
-      "attempts": [
-        {
-          "word": "1A",
-          "guess": "GABRIEL",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "headline"
-        },
-        {
-          "word": "5A",
-          "guess": "ASTON",
-          "correct": false,
-          "confidence": 100.0,
-          "why": "headline"
-        },
-        {
-          "word": "8A",
-          "guess": "BRIXTON",
-          "correct": true,
-          "confidence": 100.0,
-          "why": "article"
-        },
-        {
-          "word": "6D",
-          "guess": "HARRIS",
-          "correct": true,
-          "confidence": 95.0,
-          "why": "article"
-        },
-        {
-          "word": "3D",
-          "guess": "IRANIAN",
-          "correct": true,
-          "confidence": 40.0,
-          "why": "letters"
-        },
-        {
-          "word": "7A",
-          "guess": "BALI",
-          "correct": true,
-          "confidence": 30.0,
-          "why": "general"
-        },
-        {
-          "word": "2D",
-          "guess": "BELFAST",
-          "correct": true,
-          "confidence": 30.0,
-          "why": "letters"
-        },
-        {
-          "word": "4D",
-          "guess": "LONDON",
-          "correct": true,
-          "confidence": 80.0,
-          "why": "general"
-        }
-      ],
-      "gave_up": false,
-      "words_solved": 7
+      "words_solved": 4
     }
   ],
   "info": {
     "recipe_wanted": {
-      "current_affairs/article_direct": 2,
-      "entertainment/article_direct": 2,
-      "sports/article_direct": 1,
-      "sports/headline_direct": 3
-    },
-    "recipe_used": {
-      "current_affairs/article_direct": 1,
       "current_affairs/article_hint": 1,
-      "entertainment/article_direct": 2,
+      "current_affairs/headline_direct": 1,
+      "current_affairs/headline_hint": 1,
+      "entertainment/article_hint": 1,
       "entertainment/headline_direct": 1,
-      "sports/article_direct": 1,
+      "sports/article_hint": 1,
       "sports/headline_direct": 2
     },
-    "candidates": 48,
-    "rejected_by_code": {
-      "bad answer or style": 3,
-      "not in its article": 3
+    "recipe_used": {
+      "current_affairs/article_hint": 1,
+      "current_affairs/headline_direct": 1,
+      "entertainment/article_hint": 2,
+      "entertainment/headline_direct": 1,
+      "sports/article_direct": 1,
+      "sports/article_hint": 1,
+      "sports/headline_direct": 1
     },
-    "clues_edited": 5,
-    "expected_hit_chance": 0.62
+    "candidates": 40,
+    "rejected_by_code": {
+      "clue copies the headline": 7,
+      "bad answer or style": 3,
+      "not in its article": 2
+    },
+    "clues_edited": 2,
+    "expected_hit_chance": 0.64
   }
 }

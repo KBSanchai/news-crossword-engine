@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "extra-1-trained",
+  "news_date": "2026-12-21",
+  "grid": [
+    "B#####R#C",
+    "I###FIONA",
+    "R#U#R#O#R",
+    "DONCASTER",
+    "S#I#N###O",
+    "##T#K###L",
+    "BREXIT##L",
+    "##D#E####",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "BIRDS",
+      "clue": "Animated feathered protagonists tackling a global extinction event in their third film outing",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Angry Birds Movie 3 review – phone game spinoff runs out of gas as it birdsplains climate crisis",
+        "url": "https://www.theguardian.com/film/2026/dec/21/angry-birds-movie-3-review-jason-sudeikis-animation",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "ROOT",
+      "clue": "England batting star closing in on Sachin Tendulkar's run record",
+      "topic": "sports",
+      "source": {
+        "title": "Root closes on run record plus a series-defining face-off: Test match takeaways",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/cricket-south-africa-england-joe-root-record-sachin-tendulkar-first-test",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "CARROLL",
+      "clue": "Micah who leads OpenAI's preparations for recursive self-improvement",
+      "topic": "current_affairs",
+      "source": {
+        "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+        "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "FIONA",
+      "clue": "Gallagher character played by Emmy Rossum for eleven seasons of Shameless",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I clearly blacked out – because I threw a grenade!’ Emmy Rossum on rage, refusing to be nice and her smash-hit TV thriller",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/emmy-rossum-furious-smash-hit-tv-thriller",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "FRANKIE",
+      "clue": "Valli with ten greatest recordings featured in a retrospective",
+      "topic": "entertainment",
+      "source": {
+        "title": "Under our skin: Frankie Valli’s 10 greatest recordings",
+        "url": "https://www.theguardian.com/music/2026/dec/21/under-our-skin-frankie-vallis-10-greatest-recordings",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "UNITED",
+      "clue": "Manchester club told to take heart from past teams at the bottom at Christmas",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United, take heart: the teams bottom on Christmas Day who beat the drop",
+        "url": "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "DONCASTER",
+      "clue": "Beau Greaves first honed her darting skills inside the pubs of this northern town",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves steals the darts spotlight and proves she is world-class, full stop",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/beau-greaves-darts-luke-littler-pdc-world-championship",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BREXIT",
+      "clue": "EU and UK pause an EV tariff cliff-edge originally baked into their 2020 trade agreement",
+      "topic": "current_affairs",
+      "source": {
+        "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+        "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "DONCASTER"
+        },
+        {
+          "word": "2D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "4A",
+          "guess": "FIONA"
+        },
+        {
+          "word": "4D",
+          "guess": "FRANKIE"
+        },
+        {
+          "word": "5D",
+          "guess": "UNITED"
+        },
+        {
+          "word": "1D",
+          "guess": "BIRDS"
+        },
+        {
+          "word": "7A",
+          "guess": "BREXIT"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BIRDS"
+        },
+        {
+          "word": "2D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "4A",
+          "guess": "FIONA"
+        },
+        {
+          "word": "4D",
+          "guess": "FRANKIE"
+        },
+        {
+          "word": "5D",
+          "guess": "UNITED"
+        },
+        {
+          "word": "6A",
+          "guess": "DONCASTER"
+        },
+        {
+          "word": "7A",
+          "guess": "BREXIT"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BIRDS"
+        },
+        {
+          "word": "2D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "4D",
+          "guess": "FRANKIE"
+        },
+        {
+          "word": "5D",
+          "guess": "UNITED"
+        },
+        {
+          "word": "7A",
+          "guess": "BREXIT"
+        },
+        {
+          "word": "4A",
+          "guess": "FIONA"
+        },
+        {
+          "word": "3D",
+          "guess": "CARROLL"
+        },
+        {
+          "word": "6A",
+          "guess": "DONCASTER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}
